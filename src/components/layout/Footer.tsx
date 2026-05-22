@@ -22,11 +22,11 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-[#1a1108] text-cream px-5 pt-10 pb-8 md:px-12 md:pt-16 md:pb-10">
+    <footer className="bg-[#1a1108] text-cream px-5 py-5 md:py-10">
       <div className="max-w-[1200px] mx-auto">
 
         {/* ── Desktop top row: Logo + Social Icons ── */}
-        <div className="hidden md:flex items-center justify-between mb-14 pb-8 border-b border-cream/10">
+        <div className="hidden md:flex items-center justify-between mb-5 pb-5 border-b border-cream/10">
           <Logo className="brightness-0 invert opacity-90 w-[140px]" />
 
           <div className="flex items-center gap-4">
@@ -52,51 +52,51 @@ export function Footer() {
         </div>
 
         {/* ── Desktop nav columns ── */}
-        <div className="hidden md:grid grid-cols-[2fr_1fr_1fr_1fr] gap-14 pb-14">
+        <div className="hidden md:grid grid-cols-[2fr_1fr_1fr_1fr] gap-5">
           {/* Brand blurb */}
           <div>
-            <p className="text-cream/45 text-sm font-light leading-relaxed max-w-[260px]">
-              Safir Hotel — premium hospitality in the heart of Fergana. Experience comfort, elegance, and tradition.
+            <p className="text-cream/45 text-lg font-light leading-relaxed max-w-[260px]">
+              {t("brandBlurb")}
             </p>
           </div>
 
           {/* Explore */}
           <div>
-            <h4 className="font-jost text-[10px] tracking-[4px] uppercase text-gold mb-6 font-normal">
+            <h4 className="font-jost text-lg uppercase text-gold mb-5 font-medium">
               {t("explore")}
             </h4>
-            <ul className="list-none flex flex-col gap-3 m-0 p-0">
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/about">{t("links.about")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/rooms">{t("links.rooms")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/gallery">{t("links.gallery")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services">{t("links.services")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/#location">{t("links.location")}</Link></li>
+            <ul className="list-none flex flex-col gap-2.5 m-0 p-0">
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/about">{t("links.about")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/rooms">{t("links.rooms")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/gallery">{t("links.gallery")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services">{t("links.services")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/#location">{t("links.location")}</Link></li>
             </ul>
           </div>
 
           {/* Services */}
           <div>
-            <h4 className="font-jost text-[10px] tracking-[4px] uppercase text-gold mb-6 font-normal">
+            <h4 className="font-jost text-lg uppercase text-gold mb-5 font-medium">
               {t("services")}
             </h4>
-            <ul className="list-none flex flex-col gap-3 m-0 p-0">
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services/gastrobar">{t("links.gastrobar")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services/spa">{t("links.spa")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services/meetings">{t("links.meetings")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services">{t("links.amenities")}</Link></li>
+            <ul className="list-none flex flex-col gap-2.5 m-0 p-0">
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services/gastrobar">{t("links.gastrobar")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services/spa">{t("links.spa")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services/meetings">{t("links.meetings")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services">{t("links.amenities")}</Link></li>
             </ul>
           </div>
 
           {/* Legal */}
           <div>
-            <h4 className="font-jost text-[10px] tracking-[4px] uppercase text-gold mb-6 font-normal">
+            <h4 className="font-jost text-lg uppercase text-gold mb-5 font-medium">
               {t("legal")}
             </h4>
-            <ul className="list-none flex flex-col gap-3 m-0 p-0">
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/privacy">{t("links.privacy")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/terms">{t("links.terms")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/cookies">{t("links.cookies")}</Link></li>
-              <li><Link className="text-sm text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/cancellation">{t("links.cancellation")}</Link></li>
+            <ul className="list-none flex flex-col gap-2.5 m-0 p-0">
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/privacy">{t("links.privacy")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/terms">{t("links.terms")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/cookies">{t("links.cookies")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/cancellation">{t("links.cancellation")}</Link></li>
             </ul>
           </div>
         </div>
@@ -104,9 +104,9 @@ export function Footer() {
         {/* ── Mobile layout: Logo row + accordion sections ── */}
         <div className="md:hidden">
           {/* Mobile top: logo + socials */}
-          <div className="flex items-center justify-between mb-8 pb-6 border-b border-cream/10">
+          <div className="flex items-center justify-between mb-5 pb-5 border-b border-cream/10">
             <Logo className="brightness-0 invert opacity-90 w-[100px]" />
-            <div className="flex gap-3">
+            <div className="flex gap-2.5">
               <a
                 className="w-9 h-9 border border-cream/20 rounded-full flex items-center justify-center transition-all duration-300 text-cream/50 hover:border-gold hover:text-gold"
                 href="https://www.instagram.com/safir_hotell/"
@@ -165,7 +165,7 @@ export function Footer() {
             <div key={section.key} className="border-b border-cream/5">
               <button
                 onClick={() => toggleSection(section.key)}
-                className="flex items-center justify-between w-full py-4"
+                className="flex items-center justify-between w-full py-5"
               >
                 <h4 className="font-jost text-base tracking-[2px] uppercase text-gold font-normal">
                   {section.label}
@@ -197,8 +197,8 @@ export function Footer() {
       </div>
 
       {/* Bottom copyright */}
-      <div className="max-w-[1200px] mx-auto mt-8 pt-6 border-t border-cream/10 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
-        <p className="text-xs text-cream/35 tracking-[1px]">
+      <div className="max-w-[1200px] mx-auto mt-10 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+        <p className="text-lg text-cream/35 tracking-[1px]">
           &copy; {new Date().getFullYear()} Safir Hotel. {t("rights")}
         </p>
       </div>

@@ -32,7 +32,7 @@ export function Recommendations() {
   );
 
   return (
-    <section className="py-10 md:py-16 px-5 bg-cream">
+    <section className="py-5 md:py-10 px-5 bg-cream">
       <div className="max-w-[1200px] mx-auto">
         <SectionHeader
           label={t("subtitle")}
@@ -146,7 +146,7 @@ export function Recommendations() {
         </div>
 
         {/* Navigation buttons at the bottom */}
-        <div className="flex items-center justify-center gap-4 mt-8">
+        <div className="flex items-center justify-center gap-4 mt-5">
           <button
             onClick={() => swiper?.slidePrev()}
             className="w-12 h-12 flex items-center justify-center rounded-full border border-gold/30 text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 active:scale-95"

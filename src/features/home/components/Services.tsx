@@ -10,7 +10,7 @@ export function Services() {
   return (
     <section
       id="services"
-      className="px-5 py-10 md:px-12 md:py-20 bg-cream relative"
+      className="px-5 py-5 md:py-10 bg-cream relative"
     >
       <div className="max-w-[1200px] mx-auto">
         <SectionHeader

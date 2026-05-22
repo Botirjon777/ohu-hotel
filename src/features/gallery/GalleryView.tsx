@@ -86,7 +86,7 @@ export default function GalleryView() {
       <MobileSidebar />
 
       {/* Header Section */}
-      <section className="pt-24 md:pt-32 pb-16 md:pb-24 px-6 border-b border-gold/10">
+      <section className="pt-20 md:pt-25 pb-10 px-5 border-b border-gold/10">
         <div className="max-w-[1200px] mx-auto">
           <Link
             href="/"
@@ -97,13 +97,13 @@ export default function GalleryView() {
           </Link>
 
           <div className="text-center">
-            <span className="font-jost text-[10px] tracking-[5px] uppercase text-gold block mb-6 animate-[fadeUp_0.8s_ease-out]">
+            <span className="font-jost text-sm tracking-[5px] uppercase text-gold block mb-5 animate-[fadeUp_0.8s_ease-out]">
               {t("title")}
             </span>
-            <h1 className="font-cormorant text-[clamp(48px,8vw,90px)] font-light leading-none text-text-dark mb-8">
+            <h1 className="font-cormorant text-[clamp(50px,8vw,90px)] font-light leading-none text-text-dark mb-5">
               {t("visual")} <span className="italic text-gold">{t("excellence")}</span>
             </h1>
-            <p className="text-text-mid text-[16px] md:text-[18px] font-light leading-relaxed max-w-[600px] mx-auto">
+            <p className="text-text-mid text-md md:text-lg font-light leading-relaxed max-w-[600px] mx-auto">
               {t("subtitle")}
             </p>
           </div>
@@ -111,7 +111,7 @@ export default function GalleryView() {
       </section>
 
       {/* Accordion Sections */}
-      <div className="flex flex-col">
+      <div className="flex flex-col pb-5">
         {gallerySections.map((section) => (
           <div
             key={section.id}
@@ -123,16 +123,16 @@ export default function GalleryView() {
             {/* Sticky Header */}
             <button
               onClick={() => toggleSection(section.id)}
-              className={`sticky top-[64px] md:top-[80px] z-30 w-full px-6 py-8 md:py-12 bg-cream/95 backdrop-blur-md flex items-center justify-between group transition-colors duration-500 ${
+              className={`sticky top-[64px] md:top-[80px] z-30 w-full px-6 py-2.5 md:py-5 bg-cream/95 backdrop-blur-md flex items-center justify-between group transition-colors duration-500 ${
                 expandedSections.includes(section.id) ? "bg-sand/40" : "hover:bg-sand/20"
               }`}
             >
               <div className="max-w-[1400px] mx-auto w-full flex items-center justify-between">
-                <div className="flex items-center gap-6">
-                  <span className="font-jost text-[10px] tracking-[4px] uppercase text-gold/50 group-hover:text-gold transition-colors">
+                <div className="flex items-center gap-5">
+                  <span className="font-jost text-sm tracking-[4px] uppercase text-gold/50 group-hover:text-gold transition-colors">
                     {section.id.padStart(2, "0")}
                   </span>
-                  <h2 className="font-cormorant text-2xl md:text-5xl text-text-dark font-light">
+                  <h2 className="font-cormorant text-xl md:text-3xl text-text-dark font-light">
                     {section.title}
                   </h2>
                 </div>
@@ -154,8 +154,8 @@ export default function GalleryView() {
                   transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                   className="overflow-hidden bg-cream"
                 >
-                  <div className="max-w-[1400px] mx-auto px-6 py-12 md:py-20">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6">
+                  <div className="max-w-[1400px] mx-auto px-5 py-5">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
                       {section.images
                         .filter((src) => src && src.trim() !== "")
                         .map((src, index) => (
@@ -183,8 +183,8 @@ export default function GalleryView() {
                               </div>
                             </div>
 
-                            <div className="absolute bottom-6 left-6 right-6 text-white opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-4 group-hover:translate-y-0">
-                              <span className="text-[9px] tracking-[3px] uppercase text-white/80 block">
+                            <div className="absolute bottom-6 left-6 right-6 text-white opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-5 group-hover:translate-y-0">
+                              <span className="text-sm tracking-[3px] uppercase text-white/80 block">
                                 {section.title}
                               </span>
                             </div>
@@ -198,8 +198,6 @@ export default function GalleryView() {
           </div>
         ))}
       </div>
-
-      <div className="pb-20"></div>
       <Footer />
     </main>
   );

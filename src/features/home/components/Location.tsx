@@ -10,7 +10,7 @@ export function Location() {
   return (
     <section
       id="location"
-      className="px-5 py-10 md:px-12 md:py-20 bg-sand relative overflow-hidden"
+      className="px-5 py-5 md:py-10 bg-sand relative overflow-hidden"
     >
       <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-10 items-start">
         <div>

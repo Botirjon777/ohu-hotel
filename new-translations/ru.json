@@ -10,6 +10,7 @@
     "location": "Локация",
     "reviews": "Отзывы",
     "bookNow": "Забронировать",
+    "menu": "Меню",
     "subLinks": {
       "gastrobar": "Гастробар",
       "fitness & spa": "Фитнес и СПА",
@@ -490,6 +491,7 @@
       "cookies": "Политика Cookie",
       "cancellation": "Отмена бронирования"
     },
+    "brandBlurb": "Safir Hotel — премиальный сервис в самом сердце Ферганы. Ощутите комфорт, элегантность и традиции.",
     "rights": "Все права защищены."
   },
   "ReviewsWidget": {

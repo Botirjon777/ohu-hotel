@@ -13,7 +13,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="px-5 py-10 md:px-6 md:py-20 bg-cream relative overflow-hidden"
+      className="px-5 py-5 md:py-10 bg-cream relative overflow-hidden"
     >
       <div className="max-w-[1200px] mx-auto">
         <SectionHeader
