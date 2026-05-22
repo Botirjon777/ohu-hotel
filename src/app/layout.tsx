@@ -8,6 +8,7 @@ import { BasePopup } from "@/components/ui/BasePopup";
 import { StickyBookingBar } from "@/components/ui/StickyBookingBar";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import ScrollToTop from "@/components/ui/ScrollToTop";
+import { RouteChangeHandler } from "@/components/ui/RouteChangeHandler";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -26,14 +27,24 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://safirhotel.uz"),
   title: {
     default: "Safir Hotel Fergana — Above the Ordinary",
-    template: "%s | Safir Hotel Fergana"
+    template: "%s | Safir Hotel Fergana",
   },
-  description: "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to.",
+  description:
+    "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to.",
   keywords: [
-    "safir hotel", "safir hotel fergana", "hotel fergana", "fergana hotel", 
-    "mehmonxona fargona", "fargona mehmonxona", "гостиница фергана", 
-    "фергана гостиница", "safir mehmonxonasi", "best hotel in fergana", 
-    "luxury accommodation fergana", "гостиница в фергане", "отель фергана"
+    "safir hotel",
+    "safir hotel fergana",
+    "hotel fergana",
+    "fergana hotel",
+    "mehmonxona fargona",
+    "fargona mehmonxona",
+    "гостиница фергана",
+    "фергана гостиница",
+    "safir mehmonxonasi",
+    "best hotel in fergana",
+    "luxury accommodation fergana",
+    "гостиница в фергане",
+    "отель фергана",
   ],
   authors: [{ name: "Safir Hotel" }],
   creator: "Safir Hotel",
@@ -55,7 +66,8 @@ export const metadata: Metadata = {
     url: "https://safirhotel.uz",
     siteName: "Safir Hotel Fergana",
     title: "Safir Hotel — Above the Ordinary",
-    description: "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to.",
+    description:
+      "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to.",
     images: [
       {
         url: "/images/hotel/general/hotel-day.webp",
@@ -68,7 +80,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Safir Hotel — Above the Ordinary",
-    description: "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to.",
+    description:
+      "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to.",
     images: ["/images/hotel/general/hotel-day.webp"],
   },
   alternates: {
@@ -87,6 +100,7 @@ export default function RootLayout({
         <LanguageProvider>
           <PopupProvider>
             <SmoothScroll>
+              <RouteChangeHandler />
               <div className="overflow-x-hidden relative w-full flex flex-col min-h-screen">
                 {children}
                 <BasePopup />
