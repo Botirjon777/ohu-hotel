@@ -10,6 +10,7 @@
     "location": "Location",
     "reviews": "Reviews",
     "bookNow": "Book Now",
+    "menu": "Menu",
     "subLinks": {
       "gastrobar": "Gastrobar",
       "fitness & spa": "Fitness & SPA",
@@ -490,6 +491,7 @@
       "cookies": "Cookie Policy",
       "cancellation": "Cancellation"
     },
+    "brandBlurb": "Safir Hotel — premium hospitality in the heart of Fergana. Experience comfort, elegance, and tradition.",
     "rights": "All rights reserved."
   },
   "ReviewsWidget": {

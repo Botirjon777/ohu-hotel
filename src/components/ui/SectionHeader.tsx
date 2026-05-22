@@ -26,7 +26,7 @@ export function SectionHeader({
 }: SectionHeaderProps & { children?: React.ReactNode }) {
   return (
     <div
-      className={`flex flex-col md:flex-row ${centered ? "md:items-center md:justify-center text-center" : "md:items-end md:justify-between"} gap-5 mb-5 md:mb-16 ${className}`}
+      className={`flex flex-col md:flex-row ${centered ? "md:items-center md:justify-center text-center" : "md:items-end md:justify-between"} gap-5 mb-5 ${className}`}
     >
       <div className={`max-w-[700px] ${centered ? "mx-auto" : ""}`}>
         {label && (
@@ -35,7 +35,7 @@ export function SectionHeader({
           </span>
         )}
 
-        <h2 className="font-cormorant text-[clamp(32px,6vw,60px)] font-light leading-[1.1] text-text-dark mb-6 animate-[fadeUp_1s_ease-out]">
+        <h2 className="font-cormorant text-[clamp(32px,6vw,60px)] font-light leading-[1.1] text-text-dark mb-2.5 md:mb-0 animate-[fadeUp_1s_ease-out]">
           {title}{" "}
           {subtitle && <span className="italic text-gold">{subtitle}</span>}
         </h2>

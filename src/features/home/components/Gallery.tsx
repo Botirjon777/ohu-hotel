@@ -29,7 +29,7 @@ export function Gallery() {
   return (
     <section
       id="gallery"
-      className="px-5 py-10 md:px-12 md:py-20 bg-sand overflow-hidden relative"
+      className="px-5 py-5 md:py-10 bg-sand overflow-hidden relative"
     >
       <div className="max-w-[1200px] mx-auto mb-12">
         <SectionHeader

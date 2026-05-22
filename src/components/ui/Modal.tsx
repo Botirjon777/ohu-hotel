@@ -116,7 +116,7 @@ export function Modal({
       />
       <div
         className={`relative z-10 pointer-events-auto ${animationClass} ${className} ${
-          type === "full" || type === "dropdown" ? "w-full h-full md:h-auto md:w-auto" : ""
+          type === "dropdown" ? "w-full h-full md:h-auto md:w-auto" : "w-full h-full"
         }`}
       >
         {children}

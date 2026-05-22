@@ -59,7 +59,7 @@ export function WelcomePopup() {
             className="object-cover opacity-50"
             priority
           />
-          <div className="absolute inset-0 bg-linear-to-b from-[#1a1108]/90 via-[#1a1108]/40 to-[#1a1108]/95" />
+          <div className="absolute inset-0 bg-linear-to-b from-[#1a1108]/95 via-[#1a1108]/60 to-[#1a1108]/95" />
         </div>
 
         {/* Close Button — high z-index, clearly above everything */}
@@ -73,8 +73,8 @@ export function WelcomePopup() {
 
         {/* Content */}
         <div className="relative z-10 w-full h-full flex flex-col items-center justify-center">
-          <div className="w-full max-w-[420px] mx-auto">
-            <div className="welcome-top-star px-8 py-10 md:px-10 md:py-8 text-center">
+          <div className="w-full max-w-[500px] mx-auto">
+            <div className="welcome-top-star px-5 py-10 md:px-10 md:py-8 text-center">
               <h2 className="text-4xl md:text-5xl font-light text-white mb-2 drop-shadow-lg font-cormorant">
                 {t("title")}
               </h2>
@@ -82,7 +82,7 @@ export function WelcomePopup() {
                 {t("subtitle")}
               </p>
             </div>
-            <div className="px-8 pb-10 md:px-10 md:pb-10">
+            <div className="px-5 pb-10 md:px-10 md:pb-10">
               <p className="text-cream/90 text-[15px] leading-[1.8] font-light text-center mb-7 drop-shadow-md">
                 {t("description")}
               </p>

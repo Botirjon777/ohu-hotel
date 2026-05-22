@@ -10,6 +10,7 @@
     "location": "Manzil",
     "reviews": "Sharhlar",
     "bookNow": "Band qilish",
+    "menu": "Menyu",
     "subLinks": {
       "gastrobar": "Gastrobar",
       "fitness & spa": "Fitness va SPA",
@@ -490,6 +491,7 @@
       "cookies": "Kuki siyosati",
       "cancellation": "Bekor qilish"
     },
+    "brandBlurb": "Safir Hotel — Farg‘ona markazida joylashgan premium mehmondo‘stlik. Qulaylik, nafislik va an’analarni his eting.",
     "rights": "Barcha huquqlar himoyalangan."
   },
   "ReviewsWidget": {

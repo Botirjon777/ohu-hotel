@@ -26,7 +26,7 @@ export default function AboutView() {
       <MobileSidebar />
 
       {/* Hero Section */}
-      <section className="pt-24 md:pt-32 pb-20 px-4 md:px-6 bg-[#1a1108] text-white overflow-hidden relative">
+      <section className="pt-20 md:pt-25 pb-20 px-5 bg-[#1a1108] text-white overflow-hidden relative">
         <div className="absolute inset-0 bg-linear-to-br from-[#1a1108] via-[#2d1f0a] to-[#3d2c12] opacity-50"></div>
         <div className="max-w-[1200px] mx-auto relative z-10">
           <Link
@@ -38,18 +38,17 @@ export default function AboutView() {
           </Link>
 
           <div className="text-center">
-            <h1 className="font-cormorant text-5xl md:text-7xl font-light text-gold mb-6 animate-[fadeUp_0.8s_ease-out]">
+            <h1 className="font-cormorant text-5xl md:text-7xl font-light text-gold animate-[fadeUp_0.8s_ease-out]">
               {t("title")}
             </h1>
-            <div className="w-20 h-px bg-gold/50 mx-auto mb-8"></div>
           </div>
         </div>
       </section>
 
       {/* Welcome & Image Section */}
-      <section className="pt-20 pb-5 px-5 md:px-6 max-w-[1200px] mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center bg-white p-2.5 md:p-5 shadow-[0_20px_80px_rgba(0,0,0,0.05)] rounded-sm -mt-32 relative z-20 border border-sand/20">
-          <div className="relative aspect-video md:aspect-square w-full overflow-hidden rounded-sm">
+      <section className="pt-20 pb-5 px-5 max-w-[1200px] mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-10 items-center bg-white p-2.5 md:p-5 shadow-[0_20px_80px_rgba(0,0,0,0.05)] rounded-sm -mt-32 relative z-20 border border-sand/20">
+          <div className="relative w-full overflow-hidden rounded-sm aspect-[4/3] lg:aspect-square max-h-[320px]">
             <Image
               src="/images/hotel/rooms/lux/king/2.jpg"
               alt="Safir Hotel Interior"
@@ -69,20 +68,20 @@ export default function AboutView() {
       </section>
 
       {/* Terms & Conditions Section */}
-      <section className="py-5 px-5 md:px-6 max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <section className="py-5 px-5 max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
         {/* Check-in / Check-out */}
         <div className="space-y-5 animate-[fadeUp_0.8s_0.2s_forwards] opacity-0">
           <div className="flex items-center gap-4 mb-8">
             <div className="w-12 h-12 bg-gold/10 flex items-center justify-center rounded-full text-gold">
               <FiClock size={24} />
             </div>
-            <h2 className="font-cormorant text-3xl md:text-4xl text-text-dark">
+            <h2 className="font-cormorant text-2xl md:text-4xl text-text-dark">
               {t("termsTitle")}
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-white p-6 border-l-4 border-gold shadow-sm">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div className="bg-white p-5 border-l-4 border-gold shadow-sm">
               <span className="block text-xs uppercase tracking-[2px] text-gold font-bold mb-2">
                 {t("checkInTime")}
               </span>
@@ -90,7 +89,7 @@ export default function AboutView() {
                 {t("checkInValue")}
               </span>
             </div>
-            <div className="bg-white p-6 border-l-4 border-gold shadow-sm">
+            <div className="bg-white p-5 border-l-4 border-gold shadow-sm">
               <span className="block text-xs uppercase tracking-[2px] text-gold font-bold mb-2">
                 {t("checkOutTime")}
               </span>
@@ -100,9 +99,9 @@ export default function AboutView() {
             </div>
           </div>
 
-          <div className="space-y-6 pt-4">
+          <div className="space-y-5">
             <div>
-              <h3 className="text-gold font-jost font-bold uppercase tracking-[1px] text-sm mb-3 flex items-center gap-2">
+              <h3 className="text-gold font-jost font-bold uppercase tracking-[1px] text-sm mb-2.5 flex items-center gap-2">
                 <FiInfo size={16} /> {t("earlyCheckIn")}
               </h3>
               <ul className="space-y-2 text-text-mid font-light text-sm">
@@ -116,7 +115,7 @@ export default function AboutView() {
             </div>
 
             <div>
-              <h3 className="text-gold font-jost font-bold uppercase tracking-[1px] text-sm mb-3 flex items-center gap-2">
+              <h3 className="text-gold font-jost font-bold uppercase tracking-[1px] text-sm mb-2.5 flex items-center gap-2">
                 <FiInfo size={16} /> {t("lateCheckOut")}
               </h3>
               <ul className="space-y-2 text-text-mid font-light text-sm">
@@ -129,7 +128,7 @@ export default function AboutView() {
               </ul>
             </div>
 
-            <p className="text-xs text-text-mid/60 italic pt-4 border-t border-sand/30">
+            <p className="text-xs text-text-mid/60 italic pt-5 border-t border-sand/30">
               {t("contactAdmin")}
             </p>
           </div>
@@ -141,7 +140,7 @@ export default function AboutView() {
             <div className="w-12 h-12 bg-gold/10 flex items-center justify-center rounded-full text-gold">
               <FiFileText size={24} />
             </div>
-            <h2 className="font-cormorant text-3xl md:text-4xl text-text-dark">
+            <h2 className="font-cormorant text-2xl md:text-4xl text-text-dark">
               {t("policyTitle")}
             </h2>
           </div>
@@ -175,8 +174,8 @@ export default function AboutView() {
       </section>
 
       {/* Map Section */}
-      <section className="py-5 md:py-10 px-4 md:px-6 max-w-[1200px] mx-auto">
-        <div className="flex items-center gap-4 mb-10">
+      <section className="py-5 md:py-5 px-5 max-w-[1200px] mx-auto">
+        <div className="flex items-center gap-5 mb-5">
           <div className="w-12 h-12 bg-gold/10 flex items-center justify-center rounded-full text-gold">
             <FiMapPin size={24} />
           </div>
@@ -193,8 +192,6 @@ export default function AboutView() {
           ></iframe>
         </div>
       </section>
-
-      <div className="pb-10"></div>
 
       <Footer />
     </main>

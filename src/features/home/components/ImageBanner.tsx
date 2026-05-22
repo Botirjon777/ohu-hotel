@@ -101,7 +101,7 @@ export function ImageBanner() {
 
   return (
     <section className="bg-cream">
-      <div className="max-w-[1200px] mx-auto px-5 py-5 md:py-10">
+      <div className="max-w-[1200px] mx-auto py-5 px-5 md:px-5 md:py-10">
         <SectionHeader
           label={t("featuredAmenities")}
           title={t("title")}

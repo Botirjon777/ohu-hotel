@@ -83,7 +83,7 @@ export default function ReviewsView() {
       <Navbar />
       <MobileSidebar />
 
-      <section className="pt-24 md:pt-32 pb-10 px-5 md:px-6 max-w-[1200px] mx-auto min-h-[70vh]">
+      <section className="pt-20 md:pt-25 pb-5 px-5 xl:px-0 max-w-[1200px] mx-auto min-h-[70vh]">
         <Link
           href="/"
           className="inline-flex items-center gap-2 text-gold/60 hover:text-gold text-[10px] uppercase tracking-[3px] font-bold mb-5 transition-all group"
@@ -92,8 +92,8 @@ export default function ReviewsView() {
           <span>{tc("backToHome")}</span>
         </Link>
 
-        <div className="text-center mb-5 md:mb-10">
-          <h1 className="font-cormorant text-4xl md:text-6xl font-light text-gold mb-4">
+        <div className="text-center mb-5">
+          <h1 className="font-cormorant text-4xl md:text-6xl font-light text-gold mb-2.5">
             {t("title")}
           </h1>
           <p className="text-white/60 font-jost tracking-widest uppercase text-xs md:text-sm">
@@ -116,14 +116,14 @@ export default function ReviewsView() {
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 items-start">
+          <div className="grid grid-cols-1 gap-5 items-start">
             {/* Summary Sidebar */}
-            <div className="lg:col-span-1">
+            <div className="">
               {summary && <SummaryCard summary={summary} />}
             </div>
 
             {/* Reviews List */}
-            <div className="lg:col-span-2 space-y-5">
+            <div className="">
               {/* Controls Bar */}
               <div className="flex flex-col md:flex-row justify-between items-center gap-4 mb-6 relative">
                 {/* Pagination Info */}
@@ -234,7 +234,7 @@ export default function ReviewsView() {
 
               {/* Pagination UI */}
               {totalPages > 1 && (
-                <div className="flex justify-center items-center gap-2 mt-12 pb-10">
+                <div className="flex justify-center items-center gap-2 mt-5">
                   <button
                     onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
                     disabled={currentPage === 1}

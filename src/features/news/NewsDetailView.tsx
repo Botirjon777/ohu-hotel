@@ -45,7 +45,7 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
       <MobileSidebar />
 
       {/* Hero Section */}
-      <section className="relative h-[60vh] min-h-[400px] flex items-end overflow-hidden">
+      <section className="relative h-[50vh] min-h-[400px] flex items-end overflow-hidden">
         {item.image && (
           <Image
             src={item.image}
@@ -66,7 +66,7 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
             </span>
           </div>
 
-          <h1 className="font-cormorant text-4xl md:text-6xl text-white leading-tight animate-[fadeUp_0.8s_ease-out]">
+          <h1 className="font-cormorant text-4xl md:text-3xl text-white leading-tight animate-[fadeUp_0.8s_ease-out]">
             {t(`items.${item.id}.title`)}
           </h1>
         </div>
@@ -74,14 +74,14 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
 
       {/* Article Content */}
       <section className="py-5 px-5 max-w-[1000px] mx-auto">
-        <div className="bg-white p-5 md:p-10 border border-sand/10 shadow-sm">
+        <div className="bg-white p-5 border border-sand/10 shadow-sm">
           <div className="prose prose-gold max-w-none">
             {t(`items.${item.id}.content`)
               .split("\n\n")
               .map((paragraph, i) => (
                 <p
                   key={i}
-                  className="font-jost text-text-mid text-md leading-relaxed mb-8 last:mb-0 whitespace-pre-line"
+                  className="font-jost text-text-mid text-md leading-relaxed mb-5 last:mb-0 whitespace-pre-line"
                 >
                   {paragraph}
                 </p>
@@ -89,7 +89,7 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
           </div>
 
           {item.pdfUrl && (
-            <div className="mt-8 mb-4">
+            <div className="mt-5">
               <a
                 href={item.pdfUrl}
                 target="_blank"
@@ -103,7 +103,7 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
             </div>
           )}
 
-          <div className="mt-8 pt-5 border-t border-sand/10 flex flex-col md:flex-row justify-center md:items-center gap-2.5">
+          <div className="pt-5 border-t border-sand/10 flex flex-col md:flex-row justify-center md:items-center gap-2.5">
             <Button
               variant="outline"
               size="sm"
