@@ -184,7 +184,7 @@ export function GuestPicker({
           }`}
         >
            {/* Mobile Header */}
-           <div className="md:hidden px-6 py-6 border-b border-gold/20 flex justify-between items-center sticky top-0 bg-inherit z-10">
+           <div className="md:hidden px-2.5 py-2.5 border-b border-gold/20 flex justify-between items-center sticky top-0 bg-inherit z-10">
               <span className="font-bold text-sm tracking-widest uppercase">{label || t("guests")}</span>
               <button onClick={() => setIsOpen(false)} className="text-2xl leading-none">&times;</button>
            </div>

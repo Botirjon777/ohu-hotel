@@ -66,7 +66,7 @@ export function ReviewCard({ review, locale }: ReviewCardProps) {
       }).format(dateObj);
 
   return (
-    <div className="bg-white/5 border border-white/10 p-2.5 md:p-5 rounded-lg flex flex-col gap-5 transition-all hover:border-gold/30">
+    <div className="bg-white border border-sand/30 p-2.5 md:p-5 rounded-lg flex flex-col gap-5 transition-all hover:border-gold/35 hover:shadow-[0_8px_30px_rgba(176,113,55,0.06)] shadow-[0_4px_20px_rgba(176,113,55,0.02)]">
       {/* Top Header */}
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         {/* Stars and Score */}
@@ -75,7 +75,7 @@ export function ReviewCard({ review, locale }: ReviewCardProps) {
             {[...Array(5)].map((_, i) => (
               <FiStar
                 key={i}
-                className={i < stars ? "fill-gold text-gold" : "text-white/20"}
+                className={i < stars ? "fill-gold text-gold" : "text-gold/20"}
                 size={16}
               />
             ))}
@@ -93,10 +93,10 @@ export function ReviewCard({ review, locale }: ReviewCardProps) {
         {/* Author and Language */}
         <div className="flex flex-col items-end gap-1 self-end md:self-auto">
           <div className="flex items-center gap-2.5">
-            <span className="text-white font-medium">
+            <span className="text-text-dark font-medium">
               {review.authorName || "Guest"}
             </span>
-            <div className="flex items-center gap-1.5 bg-white/10 px-2 py-0.5 rounded text-[10px] text-white/70">
+            <div className="flex items-center gap-1.5 bg-sand/20 px-2 py-0.5 rounded text-[10px] text-text-mid font-medium">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={getFlagUrl(review.language)}
@@ -106,17 +106,17 @@ export function ReviewCard({ review, locale }: ReviewCardProps) {
               <span className="uppercase">{review.language}</span>
             </div>
           </div>
-          <div className="text-white/40 text-[11px]">
+          <div className="text-text-mid/60 text-[11px]">
             {formattedDate} {t("onSource", { source: review.source.name })}
           </div>
         </div>
       </div>
 
-      <div className="h-px bg-white/5 w-full" />
+      <div className="h-px bg-sand/20 w-full" />
 
       {/* Review Content */}
       <div className="flex flex-col gap-4">
-        <p className="text-white/80 text-[15px] leading-relaxed whitespace-pre-line font-light">
+        <p className="text-text-dark/90 text-[15px] leading-relaxed whitespace-pre-line font-light">
           {showTranslation && review.translateText
             ? review.translateText
             : review.text}
@@ -125,7 +125,7 @@ export function ReviewCard({ review, locale }: ReviewCardProps) {
         {review.translateText && (
           <button
             onClick={() => setShowTranslation(!showTranslation)}
-            className="text-gold/80 text-xs font-medium underline underline-offset-4 hover:text-gold transition-colors text-left w-fit"
+            className="text-gold/80 text-xs font-medium underline underline-offset-4 hover:text-gold transition-colors text-left w-fit cursor-pointer"
           >
             {showTranslation ? t("showOriginal") : t("showTranslation")}
           </button>
@@ -138,13 +138,13 @@ export function ReviewCard({ review, locale }: ReviewCardProps) {
           {review.reviewResponses.map((response, i) => (
             <div
               key={i}
-              className="bg-[#1f160d] border border-gold/10 p-2.5 md:p-5 rounded-md"
+              className="bg-sand/10 border border-gold/15 p-2.5 md:p-5 rounded-md"
             >
               <div className="flex justify-between items-center mb-3">
                 <span className="text-gold/90 font-bold text-sm tracking-wide uppercase">
                   {t("reviewResponse")}
                 </span>
-                <span className="text-white/30 text-[11px]">
+                <span className="text-text-mid/60 text-[11px]">
                   {(() => {
                     const d = new Date(response.date);
                     return isNaN(d.getTime())
@@ -157,7 +157,7 @@ export function ReviewCard({ review, locale }: ReviewCardProps) {
                   })()}
                 </span>
               </div>
-              <p className="text-white/70 text-sm leading-relaxed font-light italic">
+              <p className="text-text-mid text-sm leading-relaxed font-light italic">
                 {response.text}
               </p>
             </div>

@@ -51,7 +51,7 @@
     "stats": {
       "rooms": "Xonalar va lyukslar",
       "dining": "Ovqatlanish joylari",
-      "years": "Xizmat yillari",
+      "stars": "Yulduzli mehmonxona",
       "views": "Shahar manzaralari"
     },
     "readMore": "Batafsil",
@@ -62,7 +62,7 @@
     "heartOfEverything": "Farg'ona markazida",
     "subtext": "Mehmonxonamiz Farg'ona shahrining qoq markazida, diqqatga sazovor joylar va asosiy transport yo'llari yaqinida joylashgan. Bizga avtomobil, taksi yoki jamoat transportida osonlik bilan yetib kelishingiz mumkin.",
     "address": "Manzil",
-    "addressText": "Farg'ona shahar, Moturudiy ko'chasi, 30V/2 (9Q9P+QP)",
+    "addressText": "Farg'ona shahar, Moturudiy ko'chasi, 30V/2",
     "reservations": "Bron qilish",
     "phone": "+998 94 559 00 77",
     "email": "Email",

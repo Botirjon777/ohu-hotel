@@ -51,7 +51,7 @@
     "stats": {
       "rooms": "Rooms & Suites",
       "dining": "Dining Venues",
-      "years": "Years of Service",
+      "stars": "Star Hotel",
       "views": "City Views"
     },
     "readMore": "Read More",
@@ -62,7 +62,7 @@
     "heartOfEverything": "At the Heart of Fergana",
     "subtext": "Our hotel is conveniently located in the heart of Fergana city, near major attractions and main transport arteries. You can easily reach us by car, taxi or public transport. Use the map to build the most convenient route.",
     "address": "Address",
-    "addressText": "Farg'ona shahar, Moturudiy ko'chasi, 30V/2 (9Q9P+QP)",
+    "addressText": "Farg'ona shahar, Moturudiy ko'chasi, 30V/2",
     "reservations": "Reservations",
     "phone": "+998 94 559 00 77",
     "email": "Email",

@@ -249,7 +249,7 @@ export function CustomDatePicker({
         <div 
           className={`w-full md:w-[680px] h-full md:h-auto rounded-none md:rounded-md border-none md:border ${
             theme === "light" ? "border-gray-200 bg-white" : "border-gold/20 bg-[#1a1108]"
-          } p-5 pb-8 md:pb-5 shadow-2xl overflow-y-auto custom-scrollbar flex flex-col`}
+          } p-5 md:p-5 pb-2.5 md:pb-2.5 shadow-2xl overflow-y-auto custom-scrollbar flex flex-col`}
         >
           {/* Mobile Header with close button */}
           <div className="md:hidden flex justify-between items-center mb-6 pb-2 border-b border-gold/10 shrink-0">
@@ -264,7 +264,7 @@ export function CustomDatePicker({
              </button>
           </div>
 
-          <div className="flex justify-between relative mb-6 shrink-0">
+          <div className="flex justify-between relative mb-2.5 shrink-0">
             <button
               onClick={handlePrevMonth}
               className={`absolute left-0 top-1/2 -translate-y-1/2 z-10 p-1 hover:opacity-50 ${theme === "light" ? "text-gray-400" : "text-gold"}`}

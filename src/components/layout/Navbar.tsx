@@ -15,14 +15,14 @@ export function Navbar() {
   const t = useTranslations("Navbar");
   const router = useRouter();
 
-  const primaryLinkLabels = new Set(["About Us", "Rooms", "Contacts"]);
-  const primaryNavLinks = navLinks.filter((link) => primaryLinkLabels.has(link.label));
+  // const primaryLinkLabels = new Set(["About Us", "Rooms", "Contacts"]);
+  // const primaryNavLinks = navLinks.filter((link) => primaryLinkLabels.has(link.label));
 
   const renderLinkItem = (link: typeof navLinks[number]) => (
     <li key={link.label} className="relative group">
       <Link
         href={link.href}
-        className="text-[13px] font-normal tracking-[2px] uppercase no-underline transition-colors duration-300 flex items-center gap-1 text-text-mid group-hover:text-gold"
+        className="text-[13px] font-normal tracking-[1px] uppercase no-underline transition-colors duration-300 flex items-center gap-1 text-text-mid group-hover:text-gold"
       >
         {t(link.label.toLowerCase())}
         {link.subLinks && (
@@ -38,7 +38,7 @@ export function Navbar() {
               <li key={sub.label}>
                 <Link
                   href={sub.href}
-                  className="block px-6 py-3 text-[12px] tracking-[1px] text-text-mid hover:text-gold hover:bg-cream/30 transition-colors uppercase no-underline"
+                  className="block px-2.5 py-2.5 text-[12px] tracking-[1px] text-text-mid hover:text-gold hover:bg-cream/30 transition-colors uppercase no-underline"
                 >
                   {t(`subLinks.${sub.label.toLowerCase()}`)}
                 </Link>
@@ -57,7 +57,7 @@ export function Navbar() {
     >
       <Logo />
 
-      <ul className="hidden lg:flex items-center gap-9 list-none m-0 p-0">
+      <ul className="hidden lg:flex items-center gap-4 list-none m-0 p-0">
         {navLinks.map(renderLinkItem)}
         <li>
           <LanguageSelector isScrolled={true} />
