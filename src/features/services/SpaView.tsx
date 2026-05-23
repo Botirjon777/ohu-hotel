@@ -67,19 +67,37 @@ export default function SpaView() {
       {/* Content Section 2: Fitness Room */}
       <section className="py-5 px-5 bg-sand/20">
         <div className="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-5 items-center">
-          <div className="relative aspect-square overflow-hidden animate-[fadeUp_0.8s_ease-out_forwards]">
-            <Image
-              src="/images/hotel/general/billiard.webp"
-              alt={t("fitnessTitle")}
-              fill
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover grayscale hover:grayscale-0 transition-all duration-700"
-            />
-            {/* Note: I'm using billiard image as a placeholder for fitness if not specifically available, 
-                but I'll add a label if it looks too much like billiard. 
-                Actually pool is more 'Spa'. I'll check if there's a better one.
-                restaurant-2 looks modern. 
-            */}
+          <div className="grid grid-cols-2 grid-rows-2 gap-3 aspect-square w-full relative animate-[fadeUp_0.8s_ease-out_forwards]">
+            {/* Main large image */}
+            <div className="relative col-span-1 row-span-2 overflow-hidden group">
+              <Image
+                src="/images/hotel/fitnes/1.webp"
+                alt={`${t("fitnessTitle")} 1`}
+                fill
+                sizes="(max-width: 1024px) 50vw, 25vw"
+                className="object-cover transition-all duration-1000 group-hover:scale-105"
+              />
+            </div>
+            {/* Top right image */}
+            <div className="relative col-span-1 overflow-hidden group">
+              <Image
+                src="/images/hotel/fitnes/2.webp"
+                alt={`${t("fitnessTitle")} 2`}
+                fill
+                sizes="(max-width: 1024px) 50vw, 25vw"
+                className="object-cover transition-all duration-1000 group-hover:scale-105"
+              />
+            </div>
+            {/* Bottom right image */}
+            <div className="relative col-span-1 overflow-hidden group">
+              <Image
+                src="/images/hotel/fitnes/3.webp"
+                alt={`${t("fitnessTitle")} 3`}
+                fill
+                sizes="(max-width: 1024px) 50vw, 25vw"
+                className="object-cover transition-all duration-1000 group-hover:scale-105"
+              />
+            </div>
           </div>
           <div className="animate-[fadeUp_0.8s_ease-out_0.2s_forwards] opacity-0">
             <h2 className="font-cormorant text-4xl md:text-5xl text-text-dark mb-5">

@@ -41,7 +41,7 @@ export function Footer() {
             </a>
             <a
               className="w-12 h-12 border border-cream/20 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300 text-cream/60 hover:border-gold hover:text-gold hover:bg-gold/10"
-              href="https://t.me/safir_hotel"
+              href="https://t.me/safirhotell"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Telegram"

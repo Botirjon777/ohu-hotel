@@ -2,7 +2,7 @@ import sharp from 'sharp';
 import fs from 'fs/promises';
 import path from 'path';
 
-const TARGET_DIR = 'public/images/hotel/general';
+const TARGET_DIR = 'public/images/hotel/fitnes';
 const QUALITY = 80;
 
 async function optimizeImages() {

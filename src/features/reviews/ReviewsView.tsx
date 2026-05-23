@@ -79,7 +79,7 @@ export default function ReviewsView() {
   const isInitialLoading = (isLoadingSummary || isLoadingReviews) && !reviewsData;
 
   return (
-    <main className="min-h-screen bg-[#1a1108] text-white">
+    <main className="min-h-screen bg-cream text-text-dark">
       <Navbar />
       <MobileSidebar />
 
@@ -93,10 +93,10 @@ export default function ReviewsView() {
         </Link>
 
         <div className="text-center mb-5">
-          <h1 className="font-cormorant text-4xl md:text-6xl font-light text-gold mb-2.5">
+          <h1 className="font-cormorant text-4xl md:text-6xl font-light text-text-dark mb-2.5">
             {t("title")}
           </h1>
-          <p className="text-white/60 font-jost tracking-widest uppercase text-xs md:text-sm">
+          <p className="text-text-mid font-jost tracking-widest uppercase text-xs md:text-sm">
             {t("subtitle")}
           </p>
         </div>
@@ -107,7 +107,7 @@ export default function ReviewsView() {
           </div>
         ) : errorReviews && !reviewsData ? (
           <div className="text-center py-20">
-            <p className="text-red-400 mb-4">{t("failedToLoad")}</p>
+            <p className="text-red-600 mb-4">{t("failedToLoad")}</p>
             <button 
               onClick={() => window.location.reload()}
               className="px-6 py-2 bg-gold/20 border border-gold/50 text-gold rounded hover:bg-gold/30 transition-all"
@@ -127,9 +127,9 @@ export default function ReviewsView() {
               {/* Controls Bar */}
               <div className="flex flex-col md:flex-row justify-between items-center gap-4 mb-6 relative">
                 {/* Pagination Info */}
-                <div className="w-full md:w-auto text-[10px] md:text-xs text-white/40 uppercase tracking-[2px] font-medium flex justify-between md:justify-start items-center">
+                <div className="w-full md:w-auto text-[10px] md:text-xs text-text-mid/60 uppercase tracking-[2px] font-medium flex justify-between md:justify-start items-center">
                   <div className="flex items-center gap-2">
-                    <span className="text-gold/60">
+                    <span className="text-gold/60 font-bold">
                       {paginatedReviews.length}
                     </span>
                     <span>/</span>
@@ -149,10 +149,10 @@ export default function ReviewsView() {
                         setIsPageSizeOpen(!isPageSizeOpen);
                         setIsSortOpen(false);
                       }}
-                      className="w-full flex items-center justify-between bg-white/5 border border-white/10 px-3 py-2 rounded text-[10px] md:text-xs text-white hover:border-gold/50 transition-colors"
+                      className="w-full flex items-center justify-between bg-white border border-sand/30 px-3 py-2 rounded text-[10px] md:text-xs text-text-dark hover:border-gold/50 transition-colors shadow-xs"
                     >
                       <span className="flex items-center gap-1 md:gap-2">
-                        <span className="text-white/40">{t("show")}</span>
+                        <span className="text-text-mid/60">{t("show")}</span>
                         {pageSize}
                       </span>
                       <FiChevronDown
@@ -160,7 +160,7 @@ export default function ReviewsView() {
                       />
                     </button>
                     {isPageSizeOpen && (
-                      <div className="absolute top-full right-0 left-0 mt-1 bg-[#1f160d] border border-gold/20 rounded shadow-2xl overflow-hidden animate-modal-in">
+                      <div className="absolute top-full right-0 left-0 mt-1 bg-white border border-sand/30 rounded shadow-xl overflow-hidden animate-modal-in">
                         {pageSizeOptions.map((size) => (
                           <button
                             key={size}
@@ -168,7 +168,7 @@ export default function ReviewsView() {
                               setPageSize(size);
                               setIsPageSizeOpen(false);
                             }}
-                            className={`w-full text-left px-4 py-2.5 text-xs transition-colors hover:bg-gold/10 ${pageSize === size ? "text-gold bg-gold/5 font-bold" : "text-white/70"}`}
+                            className={`w-full text-left px-4 py-2.5 text-xs transition-colors hover:bg-sand/20 ${pageSize === size ? "text-gold bg-sand/10 font-bold" : "text-text-dark/80 hover:text-text-dark"}`}
                           >
                             {size} {t("perPage")}
                           </button>
@@ -184,10 +184,10 @@ export default function ReviewsView() {
                         setIsSortOpen(!isSortOpen);
                         setIsPageSizeOpen(false);
                       }}
-                      className="w-full flex items-center justify-between bg-white/5 border border-white/10 px-3 py-2 rounded text-[10px] md:text-xs text-white hover:border-gold/50 transition-colors"
+                      className="w-full flex items-center justify-between bg-white border border-sand/30 px-3 py-2 rounded text-[10px] md:text-xs text-text-dark hover:border-gold/50 transition-colors shadow-xs"
                     >
                       <span className="flex items-center gap-1 md:gap-2 overflow-hidden">
-                        <span className="text-white/40 shrink-0">{t("sort")}</span>
+                        <span className="text-text-mid/60 shrink-0">{t("sort")}</span>
                         <span className="truncate">{currentSortLabel}</span>
                       </span>
                       <FiChevronDown
@@ -196,7 +196,7 @@ export default function ReviewsView() {
                     </button>
 
                     {isSortOpen && (
-                      <div className="absolute top-full right-0 left-0 mt-1 bg-[#1f160d] border border-gold/20 rounded shadow-2xl overflow-hidden animate-modal-in">
+                      <div className="absolute top-full right-0 left-0 mt-1 bg-white border border-sand/30 rounded shadow-xl overflow-hidden animate-modal-in">
                         {sortOptions.map((opt) => (
                           <button
                             key={opt.value}
@@ -204,7 +204,7 @@ export default function ReviewsView() {
                               setSortBy(opt.value);
                               setIsSortOpen(false);
                             }}
-                            className={`w-full text-left px-4 py-2.5 text-xs transition-colors hover:bg-gold/10 ${sortBy === opt.value ? "text-gold bg-gold/5 font-bold" : "text-white/70"}`}
+                            className={`w-full text-left px-4 py-2.5 text-xs transition-colors hover:bg-sand/20 ${sortBy === opt.value ? "text-gold bg-sand/10 font-bold" : "text-text-dark/80 hover:text-text-dark"}`}
                           >
                             {opt.label}
                           </button>
@@ -226,7 +226,7 @@ export default function ReviewsView() {
                 ))}
 
                 {allSortedReviews.length === 0 && (
-                  <div className="text-center py-20 text-white/40">
+                  <div className="text-center py-20 text-text-mid/50">
                     {t("noReviews")}
                   </div>
                 )}
@@ -238,7 +238,7 @@ export default function ReviewsView() {
                   <button
                     onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
                     disabled={currentPage === 1}
-                    className="p-2 border border-white/10 rounded hover:border-gold/50 disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+                    className="p-2 border border-sand/30 bg-white rounded hover:border-gold/50 disabled:opacity-20 disabled:cursor-not-allowed transition-colors"
                   >
                     <FiChevronDown className="rotate-90" />
                   </button>
@@ -255,7 +255,7 @@ export default function ReviewsView() {
                       ) {
                         if (page === 2 || page === totalPages - 1)
                           return (
-                            <span key={page} className="px-1">
+                            <span key={page} className="px-1 text-text-mid/40">
                               ...
                             </span>
                           );
@@ -266,7 +266,7 @@ export default function ReviewsView() {
                         <button
                           key={page}
                           onClick={() => setCurrentPage(page)}
-                          className={`w-10 h-10 rounded border transition-all ${currentPage === page ? "bg-gold/20 border-gold text-gold font-bold" : "border-white/10 text-white/60 hover:border-white/30"}`}
+                          className={`w-10 h-10 rounded border transition-all cursor-pointer ${currentPage === page ? "bg-gold/10 border-gold text-gold font-bold" : "border-sand/30 text-text-mid hover:border-gold/50 hover:text-gold bg-white"}`}
                         >
                           {page}
                         </button>
@@ -279,7 +279,7 @@ export default function ReviewsView() {
                       setCurrentPage((p) => Math.min(totalPages, p + 1))
                     }
                     disabled={currentPage === totalPages}
-                    className="p-2 border border-white/10 rounded hover:border-gold/50 disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+                    className="p-2 border border-sand/30 bg-white rounded hover:border-gold/50 disabled:opacity-20 disabled:cursor-not-allowed transition-colors"
                   >
                     <FiChevronDown className="-rotate-90" />
                   </button>
@@ -303,22 +303,22 @@ function SummaryCard({ summary }: { summary: RateSummary }) {
   const extraCategories = categories.slice(4);
 
   return (
-    <div className="bg-[#1a1108] border border-gold/20 p-2.5 md:p-5 rounded-lg">
+    <div className="bg-white border border-sand/30 p-2.5 md:p-5 rounded-lg shadow-[0_4px_20px_rgba(176,113,55,0.03)]">
       <div className="flex flex-row gap-6 md:gap-12 items-center">
         {/* Left Side: Score */}
-        <div className="shrink-0 border-r border-gold/10 pr-6 md:pr-12">
+        <div className="shrink-0 border-r border-sand/20 pr-6 md:pr-12">
           <div className="flex items-baseline gap-1 md:gap-2 mb-0.5">
             <span className="text-4xl md:text-6xl font-cormorant text-gold leading-none">
               {summary.rate.rate}
             </span>
-            <span className="text-white/30 text-sm md:text-base font-light">
+            <span className="text-text-mid/40 text-sm md:text-base font-light">
               / 10
             </span>
           </div>
-          <div className="text-white text-lg md:text-2xl font-cormorant tracking-wide mb-1 capitalize">
+          <div className="text-text-dark text-lg md:text-2xl font-cormorant tracking-wide mb-1 capitalize">
             {summary.rate.textRate}
           </div>
-          <div className="text-white/40 text-[8px] md:text-[9px] uppercase tracking-[2px] font-medium whitespace-nowrap">
+          <div className="text-text-mid/60 text-[8px] md:text-[9px] uppercase tracking-[2px] font-medium whitespace-nowrap">
             {t("basedOn", { count: summary.reviewsCount })}
           </div>
         </div>
@@ -329,12 +329,12 @@ function SummaryCard({ summary }: { summary: RateSummary }) {
             {visibleCategories.map((cat, i: number) => (
               <div key={i}>
                 <div className="flex justify-between text-[9px] md:text-[10px] mb-1.5 uppercase tracking-widest font-medium">
-                  <span className="text-white/80 truncate pr-2">
+                  <span className="text-text-dark/80 truncate pr-2">
                     {cat.categoryName.replace("_", " ")}
                   </span>
                   <span className="text-gold font-bold">{cat.rate}</span>
                 </div>
-                <div className="h-[1.5px] w-full bg-white/5 relative">
+                <div className="h-[1.5px] w-full bg-sand/30 relative">
                   <div
                     className="h-full bg-gold absolute left-0 top-0 transition-all duration-1000 ease-out"
                     style={{
@@ -359,12 +359,12 @@ function SummaryCard({ summary }: { summary: RateSummary }) {
                 {extraCategories.map((cat, i: number) => (
                   <div key={i}>
                     <div className="flex justify-between text-[9px] md:text-[10px] mb-1.5 uppercase tracking-widest font-medium">
-                      <span className="text-white/80 truncate pr-2">
+                      <span className="text-text-dark/80 truncate pr-2">
                         {cat.categoryName.replace("_", " ")}
                       </span>
                       <span className="text-gold font-bold">{cat.rate}</span>
                     </div>
-                    <div className="h-[1.5px] w-full bg-white/5 relative">
+                    <div className="h-[1.5px] w-full bg-sand/30 relative">
                       <div
                         className="h-full bg-gold absolute left-0 top-0 transition-all duration-1000 ease-out"
                         style={{
@@ -381,7 +381,7 @@ function SummaryCard({ summary }: { summary: RateSummary }) {
           {categories.length > 4 && (
             <button
               onClick={() => setShowAll(!showAll)}
-              className="text-gold/60 hover:text-gold text-[8px] md:text-[9px] uppercase tracking-[2px] font-bold mt-3 transition-all flex items-center gap-2"
+              className="text-gold/60 hover:text-gold text-[8px] md:text-[9px] uppercase tracking-[2px] font-bold mt-3 transition-all flex items-center gap-2 cursor-pointer"
             >
               {showAll ? t("showLess") : t("moreCategories", { count: categories.length - 4 })}
               <FiChevronDown
