@@ -59,6 +59,7 @@ export default function RoomsView() {
                   src={room.mainImage}
                   alt={room.label}
                   fill
+                  priority={index === 0}
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, 320px"
                 />

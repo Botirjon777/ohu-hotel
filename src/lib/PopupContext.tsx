@@ -1,6 +1,6 @@
 "use client";
 
-import React, { createContext, useContext, useState, ReactNode } from "react";
+import React, { createContext, useContext, useState, useCallback, ReactNode } from "react";
 
 type PopupType = "booking-popup" | "confirm-popup" | "service-popup" | "welcome-popup" | "gallery-popup" | "availability-popup" | null;
 
@@ -22,11 +22,11 @@ export function PopupProvider({ children }: { children: ReactNode }) {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [galleryImages, setGalleryImages] = useState<string[]>([]);
 
-  const openPopup = (id: PopupType) => setActivePopup(id);
-  const closePopup = () => setActivePopup(null);
+  const openPopup = useCallback((id: PopupType) => setActivePopup(id), []);
+  const closePopup = useCallback(() => setActivePopup(null), []);
 
-  const openSidebar = () => setIsSidebarOpen(true);
-  const closeSidebar = () => setIsSidebarOpen(false);
+  const openSidebar = useCallback(() => setIsSidebarOpen(true), []);
+  const closeSidebar = useCallback(() => setIsSidebarOpen(false), []);
 
   // Sync scroll locking
   React.useEffect(() => {
