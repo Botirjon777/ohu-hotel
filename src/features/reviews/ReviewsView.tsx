@@ -8,6 +8,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { FiChevronDown, FiArrowLeft } from "react-icons/fi";
 import { ReviewCard } from "./ReviewCard";
 import Link from "next/link";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 type SortType = "date-desc" | "date-asc" | "rate-desc" | "rate-asc";
 
@@ -82,8 +83,9 @@ export default function ReviewsView() {
     <main className="min-h-screen bg-cream text-text-dark">
       <Navbar />
       <MobileSidebar />
-
+      <BeSearchForm extraClass={"block-search--reviews"} />
       <section className="pt-20 md:pt-25 pb-5 px-5 xl:px-0 max-w-[1200px] mx-auto min-h-[70vh]">
+
         <Link
           href="/"
           className="inline-flex items-center gap-2 text-gold/60 hover:text-gold text-[10px] uppercase tracking-[3px] font-bold mb-5 transition-all group"

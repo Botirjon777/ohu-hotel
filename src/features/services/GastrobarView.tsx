@@ -8,6 +8,7 @@ import { useTranslations } from "next-intl";
 import Image from "next/image";
 import { FiArrowLeft } from "react-icons/fi";
 import Link from "next/link";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function GastrobarView() {
   const t = useTranslations("Gastrobar");
@@ -39,7 +40,7 @@ export default function GastrobarView() {
           </div>
         </div>
       </section>
-
+      <BeSearchForm />
       {/* Content Section 1: Buffet Breakfast */}
       <section className="py-5 px-5 max-w-[1200px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-center">

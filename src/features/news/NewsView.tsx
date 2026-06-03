@@ -11,6 +11,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 
 import { useState, useEffect } from "react";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function NewsView() {
   const t = useTranslations("NewsPage");
@@ -54,7 +55,7 @@ export default function NewsView() {
           </div>
         </div>
       </section>
-
+      <BeSearchForm />
       {/* News Grid */}
       <section className="py-5 px-5 md:px-6 max-w-[1200px] mx-auto">
         <div className="flex justify-end mb-6">

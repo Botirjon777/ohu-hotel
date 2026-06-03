@@ -11,6 +11,7 @@ import { roomCategories, generalGallery } from "@/lib/data";
 import { usePopup } from "@/lib/PopupContext";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function GalleryView() {
   const { openPopup, setGalleryImages } = usePopup();
@@ -84,7 +85,7 @@ export default function GalleryView() {
     <main className="bg-cream min-h-screen">
       <Navbar />
       <MobileSidebar />
-
+      <BeSearchForm extraClass={"block-search--reviews"} />
       {/* Header Section */}
       <section className="pt-20 md:pt-25 pb-10 px-5 border-b border-gold/10">
         <div className="max-w-[1200px] mx-auto">

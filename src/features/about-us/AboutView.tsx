@@ -15,6 +15,7 @@ import {
   FiArrowLeft,
 } from "react-icons/fi";
 import Link from "next/link";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function AboutView() {
   const t = useTranslations("AboutPage");
@@ -66,6 +67,8 @@ export default function AboutView() {
           </div>
         </div>
       </section>
+
+      <BeSearchForm />
 
       {/* Terms & Conditions Section */}
       <section className="py-5 px-5 max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">

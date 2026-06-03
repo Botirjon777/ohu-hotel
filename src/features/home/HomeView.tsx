@@ -2,6 +2,7 @@ import dynamic from "next/dynamic";
 import { Hero } from "./components/Hero";
 import { Navbar } from "@/components/layout/Navbar";
 import { MobileSidebar } from "@/components/layout/MobileSidebar";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 const ImageBanner = dynamic(() => import("./components/ImageBanner").then(m => ({ default: m.ImageBanner })));
 const Recommendations = dynamic(() => import("./components/Recommendations").then(m => ({ default: m.Recommendations })));
@@ -21,6 +22,7 @@ export default function HomeView() {
       <MobileSidebar />
 
       <Hero />
+        <BeSearchForm extraClass={"block-search--main"} />
       <ImageBanner />
       <Recommendations />
       <About />

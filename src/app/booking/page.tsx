@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Book Your Stay",
+  title: "Book Your Stay Safir Hotel, Fergana - Official site",
   description: "Secure online booking at Safir Hotel Fergana. Check real-time room availability, best rates, and exclusive booking benefits on our official site.",
   openGraph: {
     title: "Book Your Stay | Safir Hotel Fergana",

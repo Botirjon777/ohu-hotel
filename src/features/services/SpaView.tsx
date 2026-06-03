@@ -9,6 +9,7 @@ import Image from "next/image";
 
 import { FiArrowLeft } from "react-icons/fi";
 import Link from "next/link";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function SpaView() {
   const t = useTranslations("Spa");
@@ -40,7 +41,7 @@ export default function SpaView() {
           </div>
         </div>
       </section>
-
+      <BeSearchForm />
       {/* Content Section 1: Indoor Pool */}
       <section className="py-5 px-5 max-w-[1200px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-center">
