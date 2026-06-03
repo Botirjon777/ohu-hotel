@@ -89,6 +89,37 @@ export const metadata: Metadata = {
   },
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  name: "Safir Hotel Fergana",
+  description:
+    "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana.",
+  url: "https://safirhotel.uz",
+  telephone: "+998945590077",
+  email: "safirhotel2024@gmail.com",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Moturudiy ko'chasi, 30V/2",
+    addressLocality: "Fergana",
+    addressCountry: "UZ",
+  },
+  image: "https://safirhotel.uz/images/hotel/general/hotel-day.webp",
+  starRating: { "@type": "Rating", ratingValue: "5" },
+  priceRange: "$$",
+  sameAs: [
+    "https://www.instagram.com/safir_hotell/",
+    "https://t.me/safirhotell",
+  ],
+  amenityFeature: [
+    { "@type": "LocationFeatureSpecification", name: "Free Wi-Fi", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Restaurant", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Spa", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Fitness Center", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Conference Rooms", value: true },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: {
@@ -96,6 +127,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      </head>
       <body className={`${jost.variable} ${cormorant.variable} antialiased`}>
         <LanguageProvider>
           <PopupProvider>

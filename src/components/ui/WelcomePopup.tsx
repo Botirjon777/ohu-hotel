@@ -9,28 +9,22 @@ import Image from "next/image";
 
 export function WelcomePopup() {
   const { activePopup, openPopup, closePopup } = usePopup();
-  const [hasShown, setHasShown] = useState(false);
   const [mounted, setMounted] = useState(false);
   const router = useRouter();
   const t = useTranslations("Welcome");
 
   useEffect(() => {
     setMounted(true);
-    const isShownSession = sessionStorage.getItem("welcome-popup-shown");
-    if (isShownSession) {
-      setHasShown(true);
-      return;
-    }
+    if (sessionStorage.getItem("welcome-popup-shown")) return;
 
     const timer = setTimeout(() => {
-      if (!hasShown && !activePopup) {
-        openPopup("welcome-popup");
-        setHasShown(true);
-        sessionStorage.setItem("welcome-popup-shown", "true");
-      }
+      openPopup("welcome-popup");
+      sessionStorage.setItem("welcome-popup-shown", "true");
     }, 1800);
     return () => clearTimeout(timer);
-  }, [hasShown, activePopup, openPopup]);
+    // openPopup is stable (useCallback in PopupContext)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const isOpen = activePopup === "welcome-popup";
 
