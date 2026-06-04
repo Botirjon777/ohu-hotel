@@ -61,7 +61,7 @@ export default function MeetingsView() {
       </section>
       <BeSearchForm />
       {/* Introduction */}
-      <section className="py-5 px-5 max-w-[800px] mx-auto text-center">
+      <section className="py-5 px-5 max-w-[1200px] mx-auto text-center">
         <h2 className="font-cormorant text-4xl md:text-5xl text-text-dark mb-5">
           {t("conferenceTitle")}
         </h2>

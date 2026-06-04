@@ -59,7 +59,7 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
         )}
         <div className="absolute inset-0 bg-linear-to-t from-[#1a1108] via-[#1a1108]/50 to-transparent"></div>
 
-        <div className="max-w-[1000px] mx-auto w-full px-5 pb-10 relative z-10">
+        <div className="max-w-[1200px] mx-auto w-full px-5 pb-10 relative z-10">
           <div className="flex items-center gap-3 text-sand/60 mb-2.5">
             <FiCalendar className="w-4 h-4" />
             <span className="text-xs font-medium tracking-[2px] uppercase">
@@ -74,7 +74,7 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
       </section>
       <BeSearchForm />
       {/* Article Content */}
-      <section className="py-5 px-5 max-w-[1000px] mx-auto">
+      <section className="py-5 px-5 max-w-[1200px] mx-auto">
         <div className="bg-white p-5 border border-sand/10 shadow-sm">
           <div className="prose prose-gold max-w-none">
             {t(`items.${item.id}.content`)

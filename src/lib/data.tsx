@@ -21,7 +21,7 @@ export const navLinks = [
   },
   { label: "Gallery", href: "/gallery" },
   { label: "News", href: "/news" },
-  { label: "Contacts", href: "/#location" },
+  { label: "Contacts", href: "/contacts" },
   { label: "Reviews", href: "/reviews" },
 ];
 
