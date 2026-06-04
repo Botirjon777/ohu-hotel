@@ -319,6 +319,7 @@
     "title": "Xizmatlar va qulayliklar",
     "subtitle": "Sizning qulayligingiz — bizning ustuvorligimiz",
     "roomStayTitle": "Yashash davridagi xizmatlar",
+    "learnMore": "Batafsil",
     "laundryTitle": "Kir yuvish xizmati",
     "laundryDesc": "Kiyimlaringizni yuvish va dazmollash xizmatini taqdim etamiz — tez va sifatli. Narxni bilish va buyurtma berish haqida ma'lumot uchun administrator bilan bog'laning.",
     "billiardTitle": "Bilyard",
@@ -439,6 +440,7 @@
     "label": "Biz nima taklif qilamiz",
     "title": "Sifatli",
     "subtitle": "Xizmatlar",
+    "showMore": "Barcha xizmatlar",
     "items": {
       "gastrobar": {
         "title": "Gastrobar",

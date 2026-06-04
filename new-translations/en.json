@@ -319,6 +319,7 @@
     "title": "Services & Amenities",
     "subtitle": "Your Comfort is Our Priority",
     "roomStayTitle": "Services with Room Stay",
+    "learnMore": "Learn More",
     "laundryTitle": "Laundry",
     "laundryDesc": "We offer laundry and ironing services for your convenience. Fast and reliable, so your clothes are always ready when you need them. To place an order and confirm the cost, please contact the administrator.",
     "billiardTitle": "Billiard",
@@ -439,6 +440,7 @@
     "label": "What We Offer",
     "title": "Quality",
     "subtitle": "Services",
+    "showMore": "Show All Services",
     "items": {
       "gastrobar": {
         "title": "Gastrobar",
