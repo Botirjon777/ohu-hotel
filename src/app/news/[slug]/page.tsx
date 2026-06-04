@@ -48,6 +48,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: `${title} | Safir Hotel Fergana`,
       description,
       url: `https://safirhotel.uz/news/${item.id}`,
+      publishedTime: new Date(item.date).toISOString(),
+      authors: ["Safir Hotel Fergana"],
       images: [
         {
           url: imageUrl,

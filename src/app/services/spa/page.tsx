@@ -1,6 +1,16 @@
 import SpaView from "@/features/services/SpaView";
 import type { Metadata } from "next";
 
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://safirhotel.uz" },
+    { "@type": "ListItem", position: 2, name: "Services", item: "https://safirhotel.uz/services" },
+    { "@type": "ListItem", position: 3, name: "Fitness & SPA", item: "https://safirhotel.uz/services/spa" },
+  ],
+};
+
 export const metadata: Metadata = {
   title: "Fitness & SPA Wellness",
   description: "Rejuvenate at the Safir Hotel SPA in Fergana. Enjoy our heated indoor swimming pool, traditional Finnish steam bath, Turkish Hammam, and fully equipped fitness gym.",
@@ -29,5 +39,13 @@ export const metadata: Metadata = {
 };
 
 export default function SpaPage() {
-  return <SpaView />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <SpaView />
+    </>
+  );
 }

@@ -1,6 +1,16 @@
 import MeetingsView from "@/features/services/MeetingsView";
 import type { Metadata } from "next";
 
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://safirhotel.uz" },
+    { "@type": "ListItem", position: 2, name: "Services", item: "https://safirhotel.uz/services" },
+    { "@type": "ListItem", position: 3, name: "Meetings & Events", item: "https://safirhotel.uz/services/meetings" },
+  ],
+};
+
 export const metadata: Metadata = {
   title: "Meetings & Corporate Events",
   description: "Host successful business meetings and conferences at Safir Hotel Fergana. High-tech corporate venues equipped with modern projectors, premium acoustics, and corporate catering options.",
@@ -29,5 +39,13 @@ export const metadata: Metadata = {
 };
 
 export default function MeetingsPage() {
-  return <MeetingsView />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <MeetingsView />
+    </>
+  );
 }
