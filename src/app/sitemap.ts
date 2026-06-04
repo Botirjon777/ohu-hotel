@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/services/meetings`, lastModified: new Date("2025-09-01"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/news`, lastModified: new Date("2026-01-01"), changeFrequency: "weekly", priority: 0.7 },
     { url: `${BASE_URL}/booking`, lastModified: new Date("2025-09-01"), changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/contacts`, lastModified: new Date("2025-09-01"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/reviews`, lastModified: new Date("2025-09-01"), changeFrequency: "weekly", priority: 0.6 },
   ];
 
