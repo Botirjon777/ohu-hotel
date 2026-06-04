@@ -13,6 +13,7 @@ import {
   FiCheckCircle,
   FiMapPin,
   FiArrowLeft,
+  FiExternalLink,
 } from "react-icons/fi";
 import Link from "next/link";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
@@ -193,6 +194,26 @@ export default function AboutView() {
             className="w-full h-full border-none grayscale-[0.2] contrast-[1.1]"
             allowFullScreen={true}
           ></iframe>
+        </div>
+        <div className="flex gap-3 mt-3">
+          <a
+            href="https://www.google.com/maps?q=40.3693934,71.7868168"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 px-4 py-2 bg-white border border-sand text-text-mid text-xs tracking-wide hover:border-gold hover:text-gold transition-colors"
+          >
+            <FiExternalLink className="w-3.5 h-3.5" />
+            Google Maps
+          </a>
+          <a
+            href="https://yandex.com/maps/?pt=71.7868168,40.3693934&z=17&l=map"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 px-4 py-2 bg-white border border-sand text-text-mid text-xs tracking-wide hover:border-gold hover:text-gold transition-colors"
+          >
+            <FiExternalLink className="w-3.5 h-3.5" />
+            Yandex Maps
+          </a>
         </div>
       </section>
 
