@@ -44,12 +44,14 @@ export function About() {
               ))}
             </div>
 
-            <Link
-              href="/about"
-              className="inline-flex items-center justify-center px-5 py-2.5 border border-gold/30 text-gold text-sm tracking-[4px] font-bold hover:bg-gold hover:text-white transition-all duration-500"
-            >
-              {t("readMore")}
-            </Link>
+            <div className="flex justify-center">
+              <Link
+                href="/about"
+                className="inline-flex items-center justify-center px-5 py-2.5 border border-gold/30 text-gold text-sm tracking-[4px] font-bold hover:bg-gold hover:text-white transition-all duration-500"
+              >
+                {t("readMore")}
+              </Link>
+            </div>
           </div>
 
           {/* Right: Image — hidden on mobile */}
