@@ -2,7 +2,7 @@
 
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { useTranslations } from "next-intl";
-import { FiMapPin, FiPhone, FiMail, FiClock } from "react-icons/fi";
+import { FiMapPin, FiPhone, FiMail, FiClock, FiExternalLink } from "react-icons/fi";
 
 export function Location() {
   const t = useTranslations("Location");
@@ -83,19 +83,42 @@ export function Location() {
             </div>
           </div>
         </div>
-        <div className="w-full aspect-4/3 bg-[#e8e0d0] relative overflow-hidden shadow-[0_8px_40px_rgba(176,113,55,0.12)]">
-          <iframe
-            suppressHydrationWarning
-            src="https://www.google.com/maps?q=40.3693934,71.7868168&hl=en&z=17&output=embed"
-            className="w-full h-full border-none sepia-[0.1] contrast-[1.1] grayscale-[0.2]"
-            allowFullScreen={false}
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          ></iframe>
-          <div className="absolute top-5 left-5 bg-cream px-5 py-3 shadow-[0_8px_40px_rgba(176,113,55,0.12)]">
-            <p className="text-[11px] tracking-[2px] uppercase text-gold m-0">
-              Safir Hotel
-            </p>
+        <div className="flex flex-col gap-3">
+          <div className="w-full aspect-4/3 bg-[#e8e0d0] relative overflow-hidden shadow-[0_8px_40px_rgba(176,113,55,0.12)]">
+            <iframe
+              suppressHydrationWarning
+              src="https://www.google.com/maps?q=40.3693934,71.7868168&hl=en&z=17&output=embed"
+              title="Safir Hotel Fergana location on Google Maps"
+              className="w-full h-full border-none sepia-[0.1] contrast-[1.1] grayscale-[0.2]"
+              allowFullScreen={false}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div className="absolute top-5 left-5 bg-cream px-5 py-3 shadow-[0_8px_40px_rgba(176,113,55,0.12)]">
+              <p className="text-[11px] tracking-[2px] uppercase text-gold m-0">
+                Safir Hotel
+              </p>
+            </div>
+          </div>
+          <div className="flex gap-3">
+            <a
+              href="https://www.google.com/maps?q=40.3693934,71.7868168"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 px-4 py-2 bg-white border border-sand text-text-mid text-xs tracking-wide hover:border-gold hover:text-gold transition-colors"
+            >
+              <FiExternalLink className="w-3.5 h-3.5" />
+              Google Maps
+            </a>
+            <a
+              href="https://yandex.com/maps/?pt=71.7868168,40.3693934&z=17&l=map"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 px-4 py-2 bg-white border border-sand text-text-mid text-xs tracking-wide hover:border-gold hover:text-gold transition-colors"
+            >
+              <FiExternalLink className="w-3.5 h-3.5" />
+              Yandex Maps
+            </a>
           </div>
         </div>
       </div>

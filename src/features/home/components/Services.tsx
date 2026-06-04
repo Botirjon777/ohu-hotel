@@ -4,6 +4,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { servicesItems } from "@/lib/data";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { FiArrowRight } from "react-icons/fi";
 
 export function Services() {
   const t = useTranslations("Services");
@@ -40,6 +41,15 @@ export function Services() {
               </span>
             </Link>
           ))}
+        </div>
+        <div className="flex justify-center mt-8">
+          <Link
+            href="/services"
+            className="inline-flex items-center gap-3 px-8 py-3 border border-gold/30 text-gold text-[11px] tracking-[3px] uppercase font-medium hover:bg-gold hover:text-white transition-all duration-500"
+          >
+            {t("showMore")}
+            <FiArrowRight className="w-4 h-4" />
+          </Link>
         </div>
       </div>
     </section>
