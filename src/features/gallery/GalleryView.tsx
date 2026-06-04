@@ -85,13 +85,13 @@ export default function GalleryView() {
     <main className="bg-cream min-h-screen">
       <Navbar />
       <MobileSidebar />
-      <BeSearchForm extraClass={"block-search--reviews"} />
-      {/* Header Section */}
-      <section className="pt-20 md:pt-25 pb-10 px-5 border-b border-gold/10">
-        <div className="max-w-[1200px] mx-auto">
+
+      {/* Hero Section */}
+      <section className="pt-24 md:pt-32 pb-10 px-6 bg-[#1a1108] text-white relative overflow-hidden">
+        <div className="max-w-[1200px] mx-auto relative z-10">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-gold/60 hover:text-gold text-[10px] uppercase tracking-[3px] font-bold mb-10 transition-all group"
+            className="inline-flex items-center gap-2 text-gold/60 hover:text-gold text-[10px] uppercase tracking-[3px] font-bold mb-8 transition-all group"
           >
             <FiArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
             <span>{tc("backToHome")}</span>
@@ -101,15 +101,16 @@ export default function GalleryView() {
             <span className="font-jost text-sm tracking-[5px] uppercase text-gold block mb-5 animate-[fadeUp_0.8s_ease-out]">
               {t("title")}
             </span>
-            <h1 className="font-cormorant text-[clamp(50px,8vw,90px)] font-light leading-none text-text-dark mb-5">
-              {t("visual")} <span className="italic text-gold">{t("excellence")}</span>
+            <h1 className="font-cormorant text-5xl md:text-8xl font-light text-gold mb-6 animate-[fadeUp_0.8s_ease-out]">
+              {t("visual")} <span className="italic">{t("excellence")}</span>
             </h1>
-            <p className="text-text-mid text-md md:text-lg font-light leading-relaxed max-w-[600px] mx-auto">
+            <p className="font-jost text-sand/70 tracking-[2px] uppercase text-xs md:text-sm max-w-2xl mx-auto">
               {t("subtitle")}
             </p>
           </div>
         </div>
       </section>
+      <BeSearchForm />
 
       {/* Accordion Sections */}
       <div className="flex flex-col pb-5">
@@ -128,7 +129,7 @@ export default function GalleryView() {
                 expandedSections.includes(section.id) ? "bg-sand/40" : "hover:bg-sand/20"
               }`}
             >
-              <div className="max-w-[1400px] mx-auto w-full flex items-center justify-between">
+              <div className="max-w-[1200px] mx-auto w-full flex items-center justify-between">
                 <div className="flex items-center gap-5">
                   <span className="font-jost text-sm tracking-[4px] uppercase text-gold/50 group-hover:text-gold transition-colors">
                     {section.id.padStart(2, "0")}
@@ -155,7 +156,7 @@ export default function GalleryView() {
                   transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                   className="overflow-hidden bg-cream"
                 >
-                  <div className="max-w-[1400px] mx-auto px-5 py-5">
+                  <div className="max-w-[1200px] mx-auto px-5 py-5">
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
                       {section.images
                         .filter((src) => src && src.trim() !== "")
