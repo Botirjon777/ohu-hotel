@@ -2,6 +2,7 @@
 
 import { useLanguageStore } from "@/store/useLanguageStore";
 import { useState, useRef, useEffect } from "react";
+import Image from "next/image";
 
 const languages: { code: string; label: string; flag: string }[] = [
   { code: "en", label: "EN", flag: "https://flagcdn.com/w20/gb.png" },
@@ -54,13 +55,7 @@ export default function LanguageSelector({
         onClick={() => setIsOpen(!isOpen)}
         className={`flex items-center gap-2 px-3 py-2 text-xs font-medium transition-colors duration-300 ${isScrolled ? "text-text-mid" : "text-cream"} hover:text-gold`}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={currentLang.flag}
-          alt={currentLang.label}
-          width={20}
-          height={15}
-        />
+        <Image src={currentLang.flag} alt={currentLang.label} width={20} height={15} style={{ height: "auto" }} />
         <span>{currentLang.label}</span>
         <svg
           className={`w-4 h-4 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
@@ -88,8 +83,7 @@ export default function LanguageSelector({
                   locale === lang.code ? "bg-sand font-bold" : ""
                 }`}
               >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={lang.flag} alt={lang.label} width={20} height={15} />
+                <Image src={lang.flag} alt={lang.label} width={20} height={15} />
                 <span>{lang.label}</span>
               </button>
             ))}
