@@ -21,6 +21,7 @@ import {
   FiCloud,
   FiChevronDown,
   FiArrowLeft,
+  FiArrowRight,
 } from "react-icons/fi";
 import Link from "next/link";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
@@ -134,6 +135,12 @@ export default function GeneralServicesView() {
                   <p className="font-jost text-[11px] md:text-sm text-text-mid leading-relaxed line-clamp-3">
                     {service.desc}
                   </p>
+                  {service.link && (
+                    <span className="inline-flex items-center gap-1.5 mt-3 text-[10px] tracking-[2px] uppercase text-gold font-medium group-hover:gap-2.5 transition-all duration-300">
+                      {t("learnMore")}
+                      <FiArrowRight className="w-3 h-3" />
+                    </span>
+                  )}
                 </div>
               </>
             );
