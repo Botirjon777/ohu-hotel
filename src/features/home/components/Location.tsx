@@ -88,6 +88,7 @@ export function Location() {
             <iframe
               suppressHydrationWarning
               src="https://www.google.com/maps?q=40.3693934,71.7868168&hl=en&z=17&output=embed"
+              title="Safir Hotel Fergana location on Google Maps"
               className="w-full h-full border-none sepia-[0.1] contrast-[1.1] grayscale-[0.2]"
               allowFullScreen={false}
               loading="lazy"

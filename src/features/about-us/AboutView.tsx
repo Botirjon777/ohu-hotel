@@ -191,6 +191,7 @@ export default function AboutView() {
         <div className="w-full aspect-video md:aspect-21/9 bg-[#e8e0d0] relative overflow-hidden shadow-[0_20px_80px_rgba(0,0,0,0.1)] border border-sand/20">
           <iframe
             src="https://www.google.com/maps?q=40.3693934,71.7868168&hl=en&z=17&output=embed"
+            title="Safir Hotel Fergana location on Google Maps"
             className="w-full h-full border-none grayscale-[0.2] contrast-[1.1]"
             allowFullScreen={true}
           ></iframe>
