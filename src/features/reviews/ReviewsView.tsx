@@ -83,25 +83,31 @@ export default function ReviewsView() {
     <main className="min-h-screen bg-cream text-text-dark">
       <Navbar />
       <MobileSidebar />
-      <BeSearchForm extraClass={"block-search--reviews"} />
-      <section className="pt-20 md:pt-25 pb-5 px-5 xl:px-0 max-w-[1200px] mx-auto min-h-[70vh]">
 
-        <Link
-          href="/"
-          className="inline-flex items-center gap-2 text-gold/60 hover:text-gold text-[10px] uppercase tracking-[3px] font-bold mb-5 transition-all group"
-        >
-          <FiArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
-          <span>{tc("backToHome")}</span>
-        </Link>
-
-        <div className="text-center mb-5">
-          <h1 className="font-cormorant text-4xl md:text-6xl font-light text-text-dark mb-2.5">
-            {t("title")}
-          </h1>
-          <p className="text-text-mid font-jost tracking-widest uppercase text-xs md:text-sm">
-            {t("subtitle")}
-          </p>
+      {/* Hero */}
+      <section className="pt-24 md:pt-32 pb-10 px-6 bg-[#1a1108] text-white relative overflow-hidden">
+        <div className="max-w-[1200px] mx-auto relative z-10">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2 text-gold/60 hover:text-gold text-[10px] uppercase tracking-[3px] font-bold mb-8 transition-all group"
+          >
+            <FiArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
+            <span>{tc("backToHome")}</span>
+          </Link>
+          <div className="text-center">
+            <h1 className="font-cormorant text-5xl md:text-8xl font-light text-gold mb-6 animate-[fadeUp_0.8s_ease-out]">
+              {t("title")}
+            </h1>
+            <p className="font-jost text-sand/70 tracking-[2px] uppercase text-xs md:text-sm max-w-2xl mx-auto">
+              {t("subtitle")}
+            </p>
+          </div>
         </div>
+      </section>
+
+      <BeSearchForm />
+
+      <section className="py-5 px-5 xl:px-0 max-w-[1200px] mx-auto min-h-[70vh]">
 
         {isInitialLoading ? (
           <div className="flex justify-center items-center h-40">

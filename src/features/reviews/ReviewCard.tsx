@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Review } from "@/hooks/useReviews";
 import { FiStar } from "react-icons/fi";
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 
 interface ReviewCardProps {
   review: Review;
@@ -97,11 +98,12 @@ export function ReviewCard({ review, locale }: ReviewCardProps) {
               {review.authorName || "Guest"}
             </span>
             <div className="flex items-center gap-1.5 bg-sand/20 px-2 py-0.5 rounded text-[10px] text-text-mid font-medium">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <Image
                 src={getFlagUrl(review.language)}
-                alt={review.language}
-                className="w-4 h-auto rounded-sm object-cover"
+                alt={review.language ?? "flag"}
+                width={20}
+                height={15}
+                style={{ height: "auto" }}
               />
               <span className="uppercase">{review.language}</span>
             </div>
