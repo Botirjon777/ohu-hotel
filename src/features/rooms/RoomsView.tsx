@@ -6,14 +6,16 @@ import { Footer } from "@/components/layout/Footer";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
 import { roomCategories } from "@/lib/data";
-import { FiWifi, FiArrowRight } from "react-icons/fi";
+import { FiWifi, FiArrowRight, FiArrowLeft } from "react-icons/fi";
 import { LuBath, LuBed, LuWind } from "react-icons/lu";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function RoomsView() {
   const t = useTranslations("RoomsPage");
+  const tc = useTranslations("Common");
   const router = useRouter();
 
   // We only want rooms, not conference halls for this page
@@ -35,18 +37,27 @@ export default function RoomsView() {
       {/* Hero Section */}
       <section className="pt-24 md:pt-32 pb-10 px-6 bg-[#1a1108] text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-linear-to-b from-black/40 to-transparent"></div>
-        <div className="max-w-[1200px] mx-auto relative z-10 text-center">
-          <h1 className="font-cormorant text-5xl md:text-8xl font-light text-gold mb-6 animate-[fadeUp_0.8s_ease-out]">
-            {t("title")}
-          </h1>
-          <p className="font-jost text-sand/70 tracking-[2px] uppercase text-xs md:text-sm max-w-2xl mx-auto">
-            {t("subtitle")}
-          </p>
+        <div className="max-w-[1200px] mx-auto relative z-10">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2 text-gold/60 hover:text-gold text-[10px] uppercase tracking-[3px] font-bold mb-8 transition-all group"
+          >
+            <FiArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
+            <span>{tc("backToHome")}</span>
+          </Link>
+          <div className="text-center">
+            <h1 className="font-cormorant text-5xl md:text-8xl font-light text-gold mb-6 animate-[fadeUp_0.8s_ease-out]">
+              {t("title")}
+            </h1>
+            <p className="font-jost text-sand/70 tracking-[2px] uppercase text-xs md:text-sm max-w-2xl mx-auto">
+              {t("subtitle")}
+            </p>
+          </div>
         </div>
       </section>
       <BeSearchForm />
       {/* Rooms List */}
-      <section className="py-5 px-4 md:px-6 max-w-[1100px] mx-auto space-y-6">
+      <section className="py-5 px-4 md:px-6 max-w-[1200px] mx-auto space-y-6">
         {rooms.map((room, index) => (
           <div
             key={room.id}
