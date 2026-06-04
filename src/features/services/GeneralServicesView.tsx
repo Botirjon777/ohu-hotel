@@ -23,6 +23,7 @@ import {
   FiArrowLeft,
 } from "react-icons/fi";
 import Link from "next/link";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function GeneralServicesView() {
   const [showAllAmenities, setShowAllAmenities] = useState(false);
@@ -101,7 +102,7 @@ export default function GeneralServicesView() {
           </div>
         </div>
       </section>
-
+      <BeSearchForm />
       {/* Services with Room Stay */}
       <section className="py-5 px-5 max-w-[1200px] mx-auto">
         <h2 className="font-cormorant text-4xl md:text-5xl text-text-dark mb-5 text-center">

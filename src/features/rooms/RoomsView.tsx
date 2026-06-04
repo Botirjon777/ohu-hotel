@@ -10,6 +10,7 @@ import { FiWifi, FiArrowRight } from "react-icons/fi";
 import { LuBath, LuBed, LuWind } from "react-icons/lu";
 import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/Button";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function RoomsView() {
   const t = useTranslations("RoomsPage");
@@ -43,7 +44,7 @@ export default function RoomsView() {
           </p>
         </div>
       </section>
-
+      <BeSearchForm />
       {/* Rooms List */}
       <section className="py-5 px-4 md:px-6 max-w-[1100px] mx-auto space-y-6">
         {rooms.map((room, index) => (

@@ -16,6 +16,7 @@ import { notFound } from "next/navigation";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/Button";
 import { useRouter } from "next/navigation";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 interface NewsDetailViewProps {
   id: string;
@@ -71,7 +72,7 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
           </h1>
         </div>
       </section>
-
+      <BeSearchForm />
       {/* Article Content */}
       <section className="py-5 px-5 max-w-[1000px] mx-auto">
         <div className="bg-white p-5 border border-sand/10 shadow-sm">

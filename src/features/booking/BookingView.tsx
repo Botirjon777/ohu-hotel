@@ -9,8 +9,11 @@ import { useBookingStore } from "@/store/useBookingStore";
 import { useLocale } from "next-intl";
 
 import { useSearchParams } from "next/navigation";
+import { useTranslations } from "next-intl";
+import BeBookingForm from "@/components/be-forms/BeBookingForm";
 
 export default function BookingView() {
+  const t = useTranslations("Booking");
   const { checkIn, checkOut, adults, childrenAges } = useBookingStore();
   const locale = useLocale();
   const searchParams = useSearchParams();
@@ -61,23 +64,25 @@ export default function BookingView() {
       <section className="pt-[80px] flex-1 flex flex-col">
         <div className="w-full flex-1 flex flex-col">
           <div className="bg-white overflow-hidden flex-1 min-h-[70vh] flex flex-col">
-            {iframeUrl ? (
-              <iframe 
-                src={iframeUrl}
-                className="w-full h-full flex-1 border-none"
-                title="Booking Engine"
-                allow="payment"
-              />
-            ) : (
-              <div className="flex-1 flex justify-center items-center">
-                <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-gold"></div>
-              </div>
-            )}
+            {/*{iframeUrl ? (*/}
+            {/*  <iframe */}
+            {/*    src={iframeUrl}*/}
+            {/*    className="w-full h-full flex-1 border-none"*/}
+            {/*    title="Booking Engine"*/}
+            {/*    allow="payment"*/}
+            {/*  />*/}
+            {/*) : (*/}
+            {/*  <div className="flex-1 flex justify-center items-center">*/}
+            {/*    <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-gold"></div>*/}
+            {/*  </div>*/}
+            {/*)}*/}
+            <h2 className="font-cormorant text-2xl md:text-4xl text-text-dark text-center mt-5 mb-5">{t("bookYourStay")}</h2>
+            <BeBookingForm />
           </div>
         </div>
       </section>
 
-      <Footer />
+      <Footer/>
 
     </main>
   );

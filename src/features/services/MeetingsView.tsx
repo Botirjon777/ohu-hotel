@@ -9,6 +9,7 @@ import Image from "next/image";
 
 import { FiArrowLeft } from "react-icons/fi";
 import Link from "next/link";
+import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function MeetingsView() {
   const t = useTranslations("Meetings");
@@ -58,7 +59,7 @@ export default function MeetingsView() {
           </div>
         </div>
       </section>
-
+      <BeSearchForm />
       {/* Introduction */}
       <section className="py-5 px-5 max-w-[800px] mx-auto text-center">
         <h2 className="font-cormorant text-4xl md:text-5xl text-text-dark mb-5">

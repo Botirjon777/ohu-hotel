@@ -142,7 +142,7 @@ export default function RootLayout({
                 {children}
                 <BasePopup />
                 <GalleryPopup />
-                <StickyBookingBar />
+                {/*<StickyBookingBar />*/}
                 <ScrollToTop />
               </div>
             </SmoothScroll>
