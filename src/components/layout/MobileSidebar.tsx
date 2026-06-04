@@ -6,10 +6,9 @@ import Link from "next/link";
 import { useState } from "react";
 import { FiChevronDown } from "react-icons/fi";
 import { IoIosClose } from "react-icons/io";
-import { Button } from "@/components/ui/Button";
 
 export function MobileSidebar() {
-  const { isSidebarOpen, closeSidebar, openPopup } = usePopup();
+  const { isSidebarOpen, closeSidebar } = usePopup();
   const t = useTranslations("Navbar");
   const [openSubMenu, setOpenSubMenu] = useState<string | null>(null);
 
@@ -99,19 +98,6 @@ export function MobileSidebar() {
           })}
         </ul>
 
-        <div
-          className={`mt-auto pt-8 border-t border-gold/5 transition-all duration-700 delay-500 ${isSidebarOpen ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`}
-        >
-          <Button
-            onClick={() => {
-              closeSidebar();
-              openPopup("availability-popup");
-            }}
-            fullWidth
-          >
-            {t("bookNow")}
-          </Button>
-        </div>
       </div>
     </>
   );
