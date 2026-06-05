@@ -50,7 +50,7 @@ export function Hero() {
     <section
       id="hero"
       aria-label="Hero"
-      className="h-screen min-h-[700px] md:min-h-[800px] relative flex flex-col items-center justify-center"
+      className="h-[75vh] md:h-screen min-h-[520px] md:min-h-[800px] relative flex flex-col items-center justify-center"
     >
       <div className="absolute inset-0 bg-linear-to-br from-[#1a1108] via-[#2d1f0a] to-[#3d2c12] hero-orb-1 hero-orb-2 overflow-hidden"></div>
       <div
@@ -81,7 +81,7 @@ export function Hero() {
 
         {/* Integrated Booking Form - Positioned after text with 3D effect */}
         <div className="w-full opacity-0 animate-[fadeUp_0.8s_0.9s_forwards]">
-          <div className="max-w-[1200px] mx-auto group">
+          <div className="max-w-[1160px] mx-auto group">
             {/*<div className="bg-white shadow-[0_20px_40px_rgba(0,0,0,0.4)] md:shadow-[0_50px_100px_rgba(26,17,8,0.6)] px-2.5 py-2.5 md:p-5 flex gap-2.5 md:gap-5 items-end flex-col lg:flex-row transition-all duration-500 hover:-translate-y-2 relative">*/}
             {/*  <CustomDatePicker*/}
             {/*    label={`${tb("checkIn")} — ${tb("checkOut")}`}*/}

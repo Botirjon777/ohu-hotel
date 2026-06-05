@@ -22,7 +22,7 @@ export function Navbar() {
     <li key={link.label} className="relative group">
       <Link
         href={link.href}
-        className="relative text-[13px] font-normal tracking-[1px] uppercase no-underline transition-colors duration-300 flex items-center gap-1 text-text-mid group-hover:text-gold pb-1"
+        className="relative text-[13px] font-normal tracking-[1px] uppercase no-underline transition-colors duration-300 flex items-center gap-1 text-text-mid group-hover:text-gold"
       >
         {t(link.label.toLowerCase())}
         {link.subLinks && (

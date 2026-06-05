@@ -11,12 +11,11 @@ import {
   MdOutlineLocalBar,
   MdEvStation,
 } from "react-icons/md";
-import { FiWifi, FiTruck } from "react-icons/fi";
+import { FiWifi, FiTruck, FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import type { Swiper as SwiperType } from "swiper";
-import { SwiperNavButtons } from "@/components/ui/SwiperNavButtons";
 import Link from "next/link";
 
 const images = [
@@ -175,12 +174,24 @@ export function ImageBanner() {
           ))}
         </Swiper>
 
-        {/* Custom Navigation Buttons - Inside the banner container */}
-        <SwiperNavButtons
-          swiper={swiper}
-          variant="glass"
-          className="absolute left-6 md:left-20 bottom-8 z-30 flex justify-start gap-5 pointer-events-none group-hover:opacity-100 transition-opacity duration-300 max-md:opacity-100 [&_button]:pointer-events-auto"
-        />
+      </div>
+
+      {/* Navigation Buttons */}
+      <div className="flex items-center justify-center gap-4 py-6">
+        <button
+          onClick={() => swiper?.slidePrev()}
+          className="w-12 h-12 flex items-center justify-center rounded-full border border-gold/60 bg-white text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 active:scale-95"
+          aria-label="Previous slide"
+        >
+          <FiChevronLeft className="w-5 h-5" />
+        </button>
+        <button
+          onClick={() => swiper?.slideNext()}
+          className="w-12 h-12 flex items-center justify-center rounded-full border border-gold/60 bg-white text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 active:scale-95"
+          aria-label="Next slide"
+        >
+          <FiChevronRight className="w-5 h-5" />
+        </button>
       </div>
     </section>
   );

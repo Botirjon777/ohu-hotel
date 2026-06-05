@@ -149,14 +149,14 @@ export function Recommendations() {
         <div className="flex items-center justify-center gap-4 mt-5">
           <button
             onClick={() => swiper?.slidePrev()}
-            className="w-12 h-12 flex items-center justify-center rounded-full border border-gold/30 text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 active:scale-95"
+            className="w-12 h-12 flex items-center justify-center rounded-full border border-gold/60 bg-white text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 active:scale-95"
             aria-label="Previous slide"
           >
             <FiChevronLeft className="w-5 h-5" />
           </button>
           <button
             onClick={() => swiper?.slideNext()}
-            className="w-12 h-12 flex items-center justify-center rounded-full border border-gold/30 text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 active:scale-95"
+            className="w-12 h-12 flex items-center justify-center rounded-full border border-gold/60 bg-white text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 active:scale-95"
             aria-label="Next slide"
           >
             <FiChevronRight className="w-5 h-5" />
