@@ -57,7 +57,10 @@ export default function BeSearchForm({ extraClass }: { extraClass?: string }) {
   return (
       <div id="block-search" className={`block-search ${extraClass || ""}`}>
         <div id="be-search-form" className="be-container">
-          <a href="https://exely.com/" rel="nofollow" target="_blank">Hotel management software</a>
+          <div className="flex items-center justify-center py-5">
+            <div className="w-7 h-7 rounded-full border-2 border-gold/20 border-t-gold animate-spin" />
+          </div>
+          <a href="https://exely.com/" rel="nofollow" target="_blank" className="sr-only">Hotel management software</a>
         </div>
       </div>
   )

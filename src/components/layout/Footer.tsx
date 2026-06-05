@@ -23,7 +23,7 @@ export function Footer() {
 
   return (
     <footer className="bg-[#1a1108] text-cream px-5 py-5 md:py-10">
-      <div className="max-w-[1200px] mx-auto">
+      <div className="max-w-[1160px] mx-auto">
 
         {/* ── Desktop top row: Logo + Social Icons ── */}
         <div className="hidden md:flex items-center justify-between mb-5 pb-5 border-b border-cream/10">
@@ -197,7 +197,7 @@ export function Footer() {
       </div>
 
       {/* Bottom copyright */}
-      <div className="max-w-[1200px] mx-auto mt-10 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+      <div className="max-w-[1160px] mx-auto mt-10 flex justify-center items-center gap-4 text-center">
         <p className="text-lg text-cream/35 tracking-[1px]">
           &copy; {new Date().getFullYear()} Safir Hotel. {t("rights")}
         </p>

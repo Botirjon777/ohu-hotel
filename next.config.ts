@@ -16,6 +16,16 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "flagcdn.com" },
     ],
   },
+  async redirects() {
+    return [
+      { source: "/uz-latn-uz", destination: "/", permanent: true },
+      { source: "/uz-latn-uz/:path*", destination: "/:path*", permanent: true },
+      { source: "/ru-ru", destination: "/", permanent: true },
+      { source: "/ru-ru/:path*", destination: "/:path*", permanent: true },
+      { source: "/en-gb", destination: "/", permanent: true },
+      { source: "/en-gb/:path*", destination: "/:path*", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

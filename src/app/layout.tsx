@@ -6,9 +6,9 @@ import LanguageProvider from "@/components/providers/LanguageProvider";
 import GalleryPopup from "@/components/ui/GalleryPopup";
 import { BasePopup } from "@/components/ui/BasePopup";
 import { StickyBookingBar } from "@/components/ui/StickyBookingBar";
-import SmoothScroll from "@/components/ui/SmoothScroll";
 import ScrollToTop from "@/components/ui/ScrollToTop";
 import { RouteChangeHandler } from "@/components/ui/RouteChangeHandler";
+import HtmlLangUpdater from "@/components/providers/HtmlLangUpdater";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -136,8 +136,8 @@ export default function RootLayout({
       <body className={`${jost.variable} ${cormorant.variable} antialiased`}>
         <LanguageProvider>
           <PopupProvider>
-            <SmoothScroll>
-              <RouteChangeHandler />
+            <HtmlLangUpdater />
+            <RouteChangeHandler />
               <div className="overflow-x-hidden relative w-full flex flex-col min-h-screen">
                 {children}
                 <BasePopup />
@@ -145,7 +145,6 @@ export default function RootLayout({
                 {/*<StickyBookingBar />*/}
                 <ScrollToTop />
               </div>
-            </SmoothScroll>
           </PopupProvider>
         </LanguageProvider>
       </body>

@@ -22,13 +22,14 @@ export function Navbar() {
     <li key={link.label} className="relative group">
       <Link
         href={link.href}
-        className="text-[13px] font-normal tracking-[1px] uppercase no-underline transition-colors duration-300 flex items-center gap-1 text-text-mid group-hover:text-gold"
+        className="relative text-[13px] font-normal tracking-[1px] uppercase no-underline transition-colors duration-300 flex items-center gap-1 text-text-mid group-hover:text-gold"
       >
         {t(link.label.toLowerCase())}
         {link.subLinks && (
           <FiChevronDown className="w-3 h-3 transition-transform duration-300 group-hover:rotate-180" />
         )}
-        <span className="absolute -bottom-1 left-0 right-0 h-1px bg-gold scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100"></span>
+        {/* creative underline: expands from center on hover, desktop only */}
+        <span className="hidden lg:block absolute bottom-0 left-1/2 right-1/2 h-px bg-gold transition-all duration-400 ease-out group-hover:left-0 group-hover:right-0" />
       </Link>
 
       {link.subLinks && (

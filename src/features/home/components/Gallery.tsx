@@ -8,9 +8,8 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import type { Swiper as SwiperType } from "swiper";
-import { FiPlus } from "react-icons/fi";
+import { FiPlus, FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { SectionHeader } from "@/components/ui/SectionHeader";
-import { SwiperNavButtons } from "@/components/ui/SwiperNavButtons";
 
 import Link from "next/link";
 import "swiper/css";
@@ -29,9 +28,10 @@ export function Gallery() {
   return (
     <section
       id="gallery"
+      aria-label="Gallery"
       className="px-5 py-5 md:py-10 bg-sand overflow-hidden relative"
     >
-      <div className="max-w-[1200px] mx-auto mb-12">
+      <div className="max-w-[1160px] mx-auto mb-12">
         <SectionHeader
           label={t("visualJourney")}
           title={t("throughOur")}
@@ -40,7 +40,7 @@ export function Gallery() {
         />
       </div>
 
-      <div className="max-w-[1200px] mx-auto relative px-4 md:px-0 mb-12">
+      <div className="max-w-[1160px] mx-auto px-4 md:px-0 mb-12">
         <Swiper
           onSwiper={setSwiper}
           modules={[Navigation, Autoplay]}
@@ -57,8 +57,12 @@ export function Gallery() {
           {roomCategories.map((item) => (
             <SwiperSlide key={item.id}>
               <div
+                role="button"
+                tabIndex={0}
+                aria-label={`Open ${item.label} gallery`}
                 className="group relative aspect-4/5 cursor-pointer overflow-hidden bg-text-dark"
                 onClick={() => handleOpenGallery(item.images || [])}
+                onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") handleOpenGallery(item.images || []); }}
               >
                 {item.mainImage && (
                   <Image
@@ -103,11 +107,23 @@ export function Gallery() {
           ))}
         </Swiper>
 
-        {/* Custom Navigation Buttons - Reusable */}
-        <SwiperNavButtons
-          swiper={swiper}
-          className="absolute inset-x-[-20px] md:inset-x-[-60px] top-1/2 -translate-y-1/2 z-20 flex justify-between pointer-events-none [&_button]:pointer-events-auto"
-        />
+        {/* Navigation Buttons */}
+        <div className="flex items-center justify-center gap-4 mt-5">
+          <button
+            onClick={() => swiper?.slidePrev()}
+            className="w-12 h-12 flex items-center justify-center rounded-full border border-gold/60 bg-white text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 active:scale-95"
+            aria-label="Previous slide"
+          >
+            <FiChevronLeft className="w-5 h-5" />
+          </button>
+          <button
+            onClick={() => swiper?.slideNext()}
+            className="w-12 h-12 flex items-center justify-center rounded-full border border-gold/60 bg-white text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 active:scale-95"
+            aria-label="Next slide"
+          >
+            <FiChevronRight className="w-5 h-5" />
+          </button>
+        </div>
       </div>
 
       <div className="flex justify-center">

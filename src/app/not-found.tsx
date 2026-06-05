@@ -15,7 +15,7 @@ export default function NotFound() {
       <div className="relative z-10 flex-1 flex flex-col items-center justify-center text-center px-6">
         <div className="animate-[fadeUp_0.8s_ease-out_forwards] flex flex-col items-center">
           <div className="mb-8 relative z-20">
-            <Logo className="[&>div]:w-[120px]! [&>div]:h-[120px]! [&>div]:md:w-[180px]! [&>div]:md:h-[180px]! brightness-0 invert opacity-90 drop-shadow-2xl" />
+            <Logo className="[&>div]:w-[70px]! [&>div]:h-[70px]! [&>div]:md:w-[100px]! [&>div]:md:h-[100px]! brightness-0 invert opacity-90 drop-shadow-2xl" />
           </div>
           <h1 className="font-cormorant text-[clamp(100px,20vw,200px)] font-light leading-none text-gold mb-2 tracking-widest drop-shadow-[0_0_30px_rgba(176,113,55,0.3)]">
             404
@@ -28,7 +28,7 @@ export default function NotFound() {
           </p>
           <Link
             href="/"
-            className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark transition-all duration-300 text-white border-none h-[58px] px-10 font-jost text-[11px] tracking-[4px] uppercase cursor-pointer shadow-xl shadow-gold/20 font-bold active:scale-95 no-underline"
+            className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark transition-all duration-300 text-white border-none h-[44px] px-7 font-jost text-[10px] tracking-[3px] uppercase cursor-pointer shadow-lg shadow-gold/20 font-bold active:scale-95 no-underline"
           >
             {t("returnHome")}
           </Link>

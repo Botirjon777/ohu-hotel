@@ -129,7 +129,7 @@ export default function GalleryView() {
                 expandedSections.includes(section.id) ? "bg-sand/40" : "hover:bg-sand/20"
               }`}
             >
-              <div className="max-w-[1200px] mx-auto w-full flex items-center justify-between">
+              <div className="max-w-[1200px] mx-auto w-full px-5 flex items-center justify-between">
                 <div className="flex items-center gap-5">
                   <span className="font-jost text-sm tracking-[4px] uppercase text-gold/50 group-hover:text-gold transition-colors">
                     {section.id.padStart(2, "0")}
