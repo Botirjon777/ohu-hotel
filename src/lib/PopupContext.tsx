@@ -32,11 +32,11 @@ export function PopupProvider({ children }: { children: ReactNode }) {
   React.useEffect(() => {
     if (typeof document !== 'undefined') {
       if (activePopup || isSidebarOpen) {
-        document.documentElement.classList.add('lenis-stopped', 'no-scroll');
+        document.documentElement.classList.add('no-scroll');
         document.body.classList.add('no-scroll');
         document.body.style.paddingRight = 'var(--scrollbar-width, 0px)';
       } else {
-        document.documentElement.classList.remove('lenis-stopped', 'no-scroll');
+        document.documentElement.classList.remove('no-scroll');
         document.body.classList.remove('no-scroll');
         document.body.style.paddingRight = '';
       }

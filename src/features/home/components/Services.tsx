@@ -10,9 +10,10 @@ export function Services() {
   return (
     <section
       id="services"
+      aria-label="Services"
       className="px-5 py-5 md:py-10 bg-cream relative"
     >
-      <div className="max-w-[1200px] mx-auto">
+      <div className="max-w-[1160px] mx-auto">
         <SectionHeader
           label={t("label")}
           title={t("title")}

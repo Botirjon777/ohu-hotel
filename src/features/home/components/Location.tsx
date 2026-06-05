@@ -10,9 +10,10 @@ export function Location() {
   return (
     <section
       id="location"
+      aria-label="Location & Contact"
       className="px-5 py-5 md:py-10 bg-sand relative overflow-hidden"
     >
-      <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-10 items-start">
+      <div className="max-w-[1160px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-10 items-start">
         <div>
           <SectionHeader
             label={t("findUs")}

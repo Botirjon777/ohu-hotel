@@ -29,9 +29,10 @@ export function Gallery() {
   return (
     <section
       id="gallery"
+      aria-label="Gallery"
       className="px-5 py-5 md:py-10 bg-sand overflow-hidden relative"
     >
-      <div className="max-w-[1200px] mx-auto mb-12">
+      <div className="max-w-[1160px] mx-auto mb-12">
         <SectionHeader
           label={t("visualJourney")}
           title={t("throughOur")}
@@ -40,7 +41,7 @@ export function Gallery() {
         />
       </div>
 
-      <div className="max-w-[1200px] mx-auto relative px-4 md:px-0 mb-12">
+      <div className="max-w-[1160px] mx-auto relative px-4 md:px-0 mb-12">
         <Swiper
           onSwiper={setSwiper}
           modules={[Navigation, Autoplay]}
@@ -57,8 +58,12 @@ export function Gallery() {
           {roomCategories.map((item) => (
             <SwiperSlide key={item.id}>
               <div
+                role="button"
+                tabIndex={0}
+                aria-label={`Open ${item.label} gallery`}
                 className="group relative aspect-4/5 cursor-pointer overflow-hidden bg-text-dark"
                 onClick={() => handleOpenGallery(item.images || [])}
+                onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") handleOpenGallery(item.images || []); }}
               >
                 {item.mainImage && (
                   <Image

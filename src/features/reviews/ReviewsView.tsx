@@ -85,7 +85,7 @@ export default function ReviewsView() {
       <MobileSidebar />
 
       {/* Hero */}
-      <section className="pt-24 md:pt-32 pb-10 px-6 bg-[#1a1108] text-white relative overflow-hidden">
+      <section className="pt-24 md:pt-32 pb-10 px-5 bg-[#1a1108] text-white relative overflow-hidden">
         <div className="max-w-[1200px] mx-auto relative z-10">
           <Link
             href="/"
@@ -107,7 +107,7 @@ export default function ReviewsView() {
 
       <BeSearchForm />
 
-      <section className="py-5 px-5 xl:px-0 max-w-[1200px] mx-auto min-h-[70vh]">
+      <section className="py-5 px-5 max-w-[1200px] mx-auto min-h-[70vh]">
 
         {isInitialLoading ? (
           <div className="flex justify-center items-center h-40">

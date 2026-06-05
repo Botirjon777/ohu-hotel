@@ -32,8 +32,8 @@ export function Recommendations() {
   );
 
   return (
-    <section className="py-5 md:py-10 px-5 bg-cream">
-      <div className="max-w-[1200px] mx-auto">
+    <section id="rooms" aria-label="Rooms" className="py-5 md:py-10 px-5 bg-cream">
+      <div className="max-w-[1160px] mx-auto">
         <SectionHeader
           label={t("subtitle")}
           title={t("title")}

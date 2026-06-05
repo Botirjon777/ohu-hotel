@@ -13,9 +13,10 @@ export function About() {
   return (
     <section
       id="about"
+      aria-label="About Us"
       className="px-5 py-5 md:py-10 bg-cream relative overflow-hidden"
     >
-      <div className="max-w-[1200px] mx-auto">
+      <div className="max-w-[1160px] mx-auto">
         <div className="flex flex-col lg:flex-row gap-10 lg:gap-16 items-center">
           {/* Left: Text content */}
           <div className="flex-1 min-w-0">

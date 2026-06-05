@@ -49,6 +49,7 @@ export function Hero() {
   return (
     <section
       id="hero"
+      aria-label="Hero"
       className="h-screen min-h-[700px] md:min-h-[800px] relative flex flex-col items-center justify-center"
     >
       <div className="absolute inset-0 bg-linear-to-br from-[#1a1108] via-[#2d1f0a] to-[#3d2c12] hero-orb-1 hero-orb-2 overflow-hidden"></div>
@@ -59,7 +60,7 @@ export function Hero() {
       ></div>
 
       {/* Main Content Area */}
-      <div className="relative z-2 text-center px-4 md:px-6 max-w-[1200px] w-full flex flex-col items-center pt-20 md:pt-24 md:mb-35">
+      <div className="relative z-2 text-center px-4 md:px-6 max-w-[1160px] w-full flex flex-col items-center pt-20 md:pt-24 md:mb-35">
         <div className="max-w-[900px] mb-5 md:mb-10">
           <h1 className="font-cormorant text-5xl md:text-[90px] font-light leading-[0.9] text-cream mb-2.5 md:mb-5 opacity-0 animate-[fadeUp_0.8s_0.5s_forwards]">
             {t("titlePart1")}{" "}

@@ -100,7 +100,7 @@ export function ImageBanner() {
   const [swiper, setSwiper] = useState<SwiperType | null>(null);
 
   return (
-    <section className="bg-cream">
+    <section id="amenities" aria-label="Amenities" className="bg-cream">
       <div className="max-w-[1200px] mx-auto py-5 px-5 md:px-5 md:py-10">
         <SectionHeader
           label={t("featuredAmenities")}
