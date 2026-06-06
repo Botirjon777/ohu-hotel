@@ -17,6 +17,7 @@ import {
 } from "react-icons/fi";
 import Link from "next/link";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
+import { HotelMap } from "@/components/ui/HotelMap";
 
 export default function AboutView() {
   const t = useTranslations("AboutPage");
@@ -188,17 +189,12 @@ export default function AboutView() {
           </h2>
         </div>
 
-        <div className="w-full aspect-video md:aspect-21/9 bg-[#e8e0d0] relative overflow-hidden shadow-[0_20px_80px_rgba(0,0,0,0.1)] border border-sand/20">
-          <iframe
-            src="https://www.google.com/maps?q=40.3693934,71.7868168&hl=en&z=17&output=embed"
-            title="Safir Hotel Fergana location on Google Maps"
-            className="w-full h-full border-none grayscale-[0.2] contrast-[1.1]"
-            allowFullScreen={true}
-          ></iframe>
+        <div className="w-full aspect-video md:aspect-21/9 bg-[#e8e0d0] relative z-0 overflow-hidden shadow-[0_20px_80px_rgba(0,0,0,0.1)] border border-sand/20">
+          <HotelMap />
         </div>
         <div className="flex gap-3 mt-3">
           <a
-            href="https://www.google.com/maps?q=40.3693934,71.7868168"
+            href="https://maps.app.goo.gl/ZARm4dxEuKgBvWki8"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-4 py-2 bg-white border border-sand text-text-mid text-xs tracking-wide hover:border-gold hover:text-gold transition-colors"
@@ -207,7 +203,7 @@ export default function AboutView() {
             Google Maps
           </a>
           <a
-            href="https://yandex.com/maps/?pt=71.7868168,40.3693934&z=17&l=map"
+            href="https://yandex.uz/maps/-/CPdmnJjk"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-4 py-2 bg-white border border-sand text-text-mid text-xs tracking-wide hover:border-gold hover:text-gold transition-colors"

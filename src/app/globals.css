@@ -207,9 +207,40 @@
 .banner-swiper .swiper-slide:not(.swiper-slide-active) .banner-img {
   transform: scale(1);
 }
-@keyframes scroll-pulse {  
-  0% { transform: scaleY(0); transform-origin: top; opacity: 0; }  
-  50% { transform: scaleY(1); transform-origin: top; opacity: 1; }  
-  51% { transform: scaleY(1); transform-origin: bottom; opacity: 1; }  
-  100% { transform: scaleY(0); transform-origin: bottom; opacity: 0; }  
-} 
+@keyframes scroll-pulse {
+  0% { transform: scaleY(0); transform-origin: top; opacity: 0; }
+  50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+  51% { transform: scaleY(1); transform-origin: bottom; opacity: 1; }
+  100% { transform: scaleY(0); transform-origin: bottom; opacity: 0; }
+}
+
+/* Leaflet hotel map */
+.hotel-map .leaflet-tile-pane {
+  filter: sepia(0.1) contrast(1.05) grayscale(0.2);
+}
+
+.hotel-map-popup .leaflet-popup-content-wrapper {
+  border-radius: 0;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.25);
+}
+
+.hotel-map-popup .leaflet-popup-content {
+  margin: 10px;
+  font-family: inherit;
+  line-height: inherit;
+}
+
+@media (min-width: 640px) {
+  .hotel-map-popup .leaflet-popup-content {
+    margin: 16px;
+  }
+}
+
+.hotel-map-popup .leaflet-popup-content p {
+  margin: 0;
+}
+
+.hotel-map-popup .leaflet-popup-tip {
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+}
+

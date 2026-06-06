@@ -68,7 +68,9 @@
     "email": "Email",
     "emailAddress": "safirhotel2024@gmail.com",
     "checkInOut": "Check-in / Check-out",
-    "checkInOutValue": "From 14:00 / Until 12:00"
+    "checkInOutValue": "From 14:00 / Until 12:00",
+    "fromPrice": "from <b>{price} UZS</b>",
+    "bookNow": "Book Now"
   },
   "ImageBanner": {
     "featuredAmenities": "Featured Amenities",
