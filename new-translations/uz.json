@@ -68,7 +68,9 @@
     "email": "Email",
     "emailAddress": "safirhotel2024@gmail.com",
     "checkInOut": "Kirish / Chiqish",
-    "checkInOutValue": "14:00 dan / 12:00 gacha"
+    "checkInOutValue": "14:00 dan / 12:00 gacha",
+    "fromPrice": "<b>{price} UZS</b> dan",
+    "bookNow": "Bron qilish"
   },
   "ImageBanner": {
     "featuredAmenities": "Asosiy qulayliklar",

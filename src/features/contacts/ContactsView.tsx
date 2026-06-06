@@ -7,6 +7,7 @@ import { useTranslations } from "next-intl";
 import { FiMapPin, FiPhone, FiMail, FiClock, FiArrowLeft, FiExternalLink } from "react-icons/fi";
 import Link from "next/link";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
+import { HotelMap } from "@/components/ui/HotelMap";
 
 export default function ContactsView() {
   const t = useTranslations("Location");
@@ -115,22 +116,12 @@ export default function ContactsView() {
 
           {/* Right: map */}
           <div className="flex flex-col gap-3">
-            <div className="w-full aspect-4/3 bg-[#e8e0d0] relative overflow-hidden shadow-[0_8px_40px_rgba(176,113,55,0.12)]">
-              <iframe
-                src="https://www.google.com/maps?q=40.3693934,71.7868168&hl=en&z=17&output=embed"
-                title="Safir Hotel Fergana location on Google Maps"
-                className="w-full h-full border-none sepia-[0.1] contrast-[1.1] grayscale-[0.2]"
-                allowFullScreen={false}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-              <div className="absolute top-5 left-5 bg-cream px-5 py-3 shadow-[0_8px_40px_rgba(176,113,55,0.12)]">
-                <p className="text-[11px] tracking-[2px] uppercase text-gold m-0">Safir Hotel</p>
-              </div>
+            <div className="w-full aspect-4/3 bg-[#e8e0d0] relative z-0 overflow-hidden shadow-[0_8px_40px_rgba(176,113,55,0.12)]">
+              <HotelMap />
             </div>
             <div className="flex gap-3">
               <a
-                href="https://www.google.com/maps?q=40.3693934,71.7868168"
+                href="https://maps.app.goo.gl/ZARm4dxEuKgBvWki8"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-4 py-2 bg-white border border-sand text-text-mid text-xs tracking-wide hover:border-gold hover:text-gold transition-colors"
@@ -139,7 +130,7 @@ export default function ContactsView() {
                 Google Maps
               </a>
               <a
-                href="https://yandex.com/maps/?pt=71.7868168,40.3693934&z=17&l=map"
+                href="https://yandex.uz/maps/-/CPdmnJjk"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-4 py-2 bg-white border border-sand text-text-mid text-xs tracking-wide hover:border-gold hover:text-gold transition-colors"

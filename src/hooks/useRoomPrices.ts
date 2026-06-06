@@ -30,12 +30,14 @@ export function useRoomPrices() {
   useEffect(() => {
     const fetchPrices = async () => {
       try {
+        // Look 30 days ahead — the next few days may have no availability,
+        // in which case a short window returns no room types at all
         const today = new Date();
-        const nextWeek = new Date(today);
-        nextWeek.setDate(today.getDate() + 7);
+        const rangeEnd = new Date(today);
+        rangeEnd.setDate(today.getDate() + 30);
 
         const startDate = today.toISOString().split('T')[0];
-        const endDate = nextWeek.toISOString().split('T')[0];
+        const endDate = rangeEnd.toISOString().split('T')[0];
 
         const res = await fetch(`https://uz-ibe.hopenapi.com/ApiWebDistribution/AvailabilityCalendar/room_type_availability_2?aggregate_dates=false&currency=UZS&end_date=${endDate}&hotel=506781&max_nights=1&start_date=${startDate}&shared=false`);
         const data = (await res.json()) as RoomPricesApiResponse;

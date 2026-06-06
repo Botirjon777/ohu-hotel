@@ -142,7 +142,7 @@ fergana-hotel/
     │
     ├── hooks/
     │   ├── useAvailability.ts  # Fetch availability calendar from Hope API
-    │   ├── useRoomPrices.ts    # Fetch room prices for next 7 days
+    │   ├── useRoomPrices.ts    # Fetch room prices for next 30 days
     │   └── useReviews.ts       # Fetch ratings & reviews (1-hour localStorage cache)
     │
     ├── lib/

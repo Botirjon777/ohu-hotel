@@ -68,7 +68,9 @@
     "email": "Email",
     "emailAddress": "safirhotel2024@gmail.com",
     "checkInOut": "Заезд / Выезд",
-    "checkInOutValue": "С 14:00 / До 12:00"
+    "checkInOutValue": "С 14:00 / До 12:00",
+    "fromPrice": "от <b>{price} UZS</b>",
+    "bookNow": "Забронировать"
   },
   "ImageBanner": {
     "featuredAmenities": "Основные удобства",
