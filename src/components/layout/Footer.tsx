@@ -93,10 +93,8 @@ export function Footer() {
               {t("legal")}
             </h4>
             <ul className="list-none flex flex-col gap-2.5 m-0 p-0">
-              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/privacy">{t("links.privacy")}</Link></li>
-              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/terms">{t("links.terms")}</Link></li>
-              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/cookies">{t("links.cookies")}</Link></li>
-              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/cancellation">{t("links.cancellation")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/about#terms-of-stay">{t("links.terms")}</Link></li>
+              <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/about#cancellation-policy">{t("links.cancellation")}</Link></li>
             </ul>
           </div>
         </div>
@@ -118,7 +116,7 @@ export function Footer() {
               </a>
               <a
                 className="w-9 h-9 border border-cream/20 rounded-full flex items-center justify-center transition-all duration-300 text-cream/50 hover:border-gold hover:text-gold"
-                href="https://t.me/safir_hotel"
+                href="https://t.me/safirhotell"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Telegram"
@@ -138,7 +136,7 @@ export function Footer() {
                 { href: "/rooms", label: t("links.rooms") },
                 { href: "/gallery", label: t("links.gallery") },
                 { href: "/services", label: t("links.services") },
-                { href: "/#location", label: t("links.location") },
+                { href: "/location", label: t("links.location") },
               ],
             },
             {
@@ -155,10 +153,8 @@ export function Footer() {
               key: "legal",
               label: t("legal"),
               links: [
-                { href: "/privacy", label: t("links.privacy") },
-                { href: "/terms", label: t("links.terms") },
-                { href: "/cookies", label: t("links.cookies") },
-                { href: "/cancellation", label: t("links.cancellation") },
+                { href: "/about#terms-of-stay", label: t("links.terms") },
+                { href: "/about#cancellation-policy", label: t("links.cancellation") },
               ],
             },
           ].map((section) => (

@@ -17,6 +17,14 @@
 @layer base {
   html {
     @apply overflow-x-hidden max-w-[100vw];
+    scroll-behavior: smooth;
+    /* fixed navbar: 64px mobile / 80px desktop + breathing room */
+    scroll-padding-top: 80px;
+  }
+  @media (min-width: 768px) {
+    html {
+      scroll-padding-top: 96px;
+    }
   }
   body {
     @apply font-jost bg-cream text-text-dark overflow-x-hidden max-w-[100vw];
