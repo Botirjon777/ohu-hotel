@@ -7,8 +7,22 @@ const NAVBAR_DESKTOP = 80;
 const NAVBAR_MOBILE = 64;
 const GAP = 16;
 
-function getScrollOffset() {
-  return (window.innerWidth >= 768 ? NAVBAR_DESKTOP : NAVBAR_MOBILE) + GAP;
+function getScrollOffset(target: HTMLElement) {
+  let offset = (window.innerWidth >= 768 ? NAVBAR_DESKTOP : NAVBAR_MOBILE) + GAP;
+  // On wide screens the booking search bar fixes itself under the navbar
+  // once scrolled past — include its height when the target sits below it
+  const blockSearch = document.getElementById("block-search");
+  if (blockSearch && window.innerWidth >= 1200) {
+    const targetTop = target.getBoundingClientRect().top + window.scrollY;
+    const blockTop = blockSearch.getBoundingClientRect().top + window.scrollY;
+    if (
+      blockSearch.classList.contains("block-search--fixed") ||
+      targetTop > blockTop
+    ) {
+      offset += blockSearch.offsetHeight;
+    }
+  }
+  return offset;
 }
 
 export function RouteChangeHandler() {
@@ -30,7 +44,7 @@ export function RouteChangeHandler() {
     history.replaceState(null, "", window.location.pathname + window.location.search);
 
     const targetTop = () =>
-      el.getBoundingClientRect().top + window.scrollY - getScrollOffset();
+      el.getBoundingClientRect().top + window.scrollY - getScrollOffset(el);
 
     let cancelled = false;
     const cancel = () => {
