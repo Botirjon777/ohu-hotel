@@ -32,16 +32,28 @@ export default function BeSearchForm({ extraClass }: { extraClass?: string }) {
   }, [locale]);
 
   useEffect(() => {
-    const blockSearch = document.querySelector('#block-search');
+    const blockSearch = document.querySelector('#block-search') as HTMLElement | null;
     if (!blockSearch) return;
-    const elemTop = blockSearch.getBoundingClientRect().top + window.scrollY;
+    // Placeholder keeps the layout height when the form goes fixed,
+    // so the page below it doesn't jump up/down on toggle
+    const placeholder = document.createElement('div');
+    blockSearch.parentNode?.insertBefore(placeholder, blockSearch);
     const scrollFix = () => {
-      if (
-          window.scrollY >= elemTop &&
-          window.innerWidth >= 1200
-      ) {
+      const isFixed = blockSearch.classList.contains('block-search--fixed');
+      // Measure the anchor from the element that is currently in normal flow
+      const anchor = isFixed ? placeholder : blockSearch;
+      const anchorTop = anchor.getBoundingClientRect().top + window.scrollY;
+      const shouldFix = window.scrollY >= anchorTop && window.innerWidth >= 1200;
+      if (shouldFix && !isFixed) {
+        const styles = window.getComputedStyle(blockSearch);
+        placeholder.style.height = `${
+          blockSearch.offsetHeight +
+          parseFloat(styles.marginTop) +
+          parseFloat(styles.marginBottom)
+        }px`;
         blockSearch.classList.add('block-search--fixed');
-      } else {
+      } else if (!shouldFix && isFixed) {
+        placeholder.style.height = '0px';
         blockSearch.classList.remove('block-search--fixed');
       }
     };
@@ -49,6 +61,7 @@ export default function BeSearchForm({ extraClass }: { extraClass?: string }) {
     window.addEventListener('scroll', scrollFix);
     window.addEventListener('resize', scrollFix);
     return () => {
+      placeholder.remove();
       window.removeEventListener('scroll', scrollFix);
       window.removeEventListener('resize', scrollFix);
     };
