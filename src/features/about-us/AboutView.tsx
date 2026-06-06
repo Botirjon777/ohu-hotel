@@ -74,7 +74,7 @@ export default function AboutView() {
       {/* Terms & Conditions Section */}
       <section className="py-5 px-5 max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
         {/* Check-in / Check-out */}
-        <div className="space-y-5 animate-[fadeUp_0.8s_0.2s_forwards] opacity-0">
+        <div id="terms-of-stay" className="space-y-5 animate-[fadeUp_0.8s_0.2s_forwards] opacity-0">
           <div className="flex items-center gap-4 mb-8">
             <div className="w-12 h-12 bg-gold/10 flex items-center justify-center rounded-full text-gold">
               <FiClock size={24} />
@@ -139,7 +139,7 @@ export default function AboutView() {
         </div>
 
         {/* Cancellation & Policies */}
-        <div className="space-y-5 animate-[fadeUp_0.8s_0.4s_forwards] opacity-0">
+        <div id="cancellation-policy" className="space-y-5 animate-[fadeUp_0.8s_0.4s_forwards] opacity-0">
           <div className="flex items-center gap-4 mb-5">
             <div className="w-12 h-12 bg-gold/10 flex items-center justify-center rounded-full text-gold">
               <FiFileText size={24} />
