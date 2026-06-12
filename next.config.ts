@@ -18,14 +18,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // www → non-www (canonical domain)
-      {
-        source: "/:path*",
-        has: [{ type: "host", value: "www.safirhotel.uz" }],
-        destination: "https://safirhotel.uz/:path*",
-        permanent: true,
-      },
-      { source: "/uz-latn-uz", destination: "/", permanent: true },
+{ source: "/uz-latn-uz", destination: "/", permanent: true },
       { source: "/uz-latn-uz/:path*", destination: "/:path*", permanent: true },
       { source: "/ru-ru", destination: "/", permanent: true },
       { source: "/ru-ru/:path*", destination: "/:path*", permanent: true },
