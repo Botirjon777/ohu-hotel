@@ -193,9 +193,20 @@ export function Footer() {
       </div>
 
       {/* Bottom copyright */}
-      <div className="max-w-[1160px] mx-auto mt-10 flex justify-center items-center gap-4 text-center">
+      <div className="max-w-[1160px] mx-auto mt-10 flex flex-col items-center gap-2 text-center">
         <p className="text-lg text-cream/35 tracking-[1px]">
           &copy; {new Date().getFullYear()} Safir Hotel. {t("rights")}
+        </p>
+        <p className="text-sm text-cream/55 tracking-[0.5px]">
+          Created by{" "}
+          <a
+            href="https://t.me/botirjon_sh"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-cream/70 hover:text-gold transition-colors duration-300 no-underline"
+          >
+            @botirjon_sh
+          </a>
         </p>
       </div>
     </footer>
