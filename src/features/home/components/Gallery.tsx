@@ -11,7 +11,7 @@ import type { Swiper as SwiperType } from "swiper";
 import { FiPlus, FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import "swiper/css";
 
 export function Gallery() {

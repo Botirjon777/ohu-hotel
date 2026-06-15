@@ -2,7 +2,7 @@
 
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { servicesItems } from "@/lib/data";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 
 export function Services() {

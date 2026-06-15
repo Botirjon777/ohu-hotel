@@ -7,7 +7,7 @@ import { useTranslations } from "next-intl";
 import Image from "next/image";
 import { newsItems } from "@/lib/data";
 import { FiCalendar, FiArrowRight, FiArrowLeft } from "react-icons/fi";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/Button";
 
 import { useState, useEffect } from "react";

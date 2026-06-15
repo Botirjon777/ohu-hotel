@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 import { usePopup } from "@/lib/PopupContext";
 import { FiArrowRight } from "react-icons/fi";
 import { roomCategories } from "@/lib/data";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { useState } from "react";
 import type { Swiper as SwiperType } from "swiper";

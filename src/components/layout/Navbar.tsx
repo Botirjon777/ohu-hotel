@@ -4,9 +4,9 @@ import Logo from "@/components/ui/Logo";
 import { navLinks } from "@/lib/data";
 import { usePopup } from "@/lib/PopupContext";
 import { useTranslations } from "next-intl";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import LanguageSelector from "@/components/ui/LanguageSelector";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/i18n/navigation";
 import { FiChevronDown, FiMenu } from "react-icons/fi";
 import { Button } from "@/components/ui/Button";
 
