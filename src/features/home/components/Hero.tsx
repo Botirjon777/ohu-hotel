@@ -6,7 +6,7 @@ import { CustomDatePicker } from "@/components/ui/form/CustomDatePicker";
 import { GuestPicker } from "@/components/ui/form/GuestPicker";
 import { useBookingStore } from "@/store/useBookingStore";
 import { ReviewsWidget } from "@/components/ui/ReviewsWidget";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/i18n/navigation";
 
 export function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);

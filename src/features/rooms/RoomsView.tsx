@@ -9,7 +9,7 @@ import { roomCategories } from "@/lib/data";
 import { FiWifi, FiArrowRight, FiArrowLeft } from "react-icons/fi";
 import { LuBath, LuBed, LuWind } from "react-icons/lu";
 import { useRouter } from "next/navigation";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/Button";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
 

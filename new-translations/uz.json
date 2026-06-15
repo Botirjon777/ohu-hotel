@@ -419,7 +419,15 @@
       "Noyabr",
       "Dekabr"
     ],
-    "weekDays": ["Du", "Se", "Ch", "Pa", "Ju", "Sh", "Ya"],
+    "weekDays": [
+      "Du",
+      "Se",
+      "Ch",
+      "Pa",
+      "Ju",
+      "Sh",
+      "Ya"
+    ],
     "checkInOut": "Kirish — Chiqish",
     "selectDates": "Sanalarni tanlang",
     "chooseStayDates": "Yashash sanalarini tanlang",
@@ -531,5 +539,31 @@
     "title": "Sahifa topilmadi",
     "desc": "Siz qidirayotgan sahifa mavjud emas. Bosh sahifaga qaytishingizga yordam beramiz.",
     "returnHome": "Bosh sahifaga qaytish"
+  },
+  "Meta": {
+    "homeTitle": "Safir Hotel Farg'ona — Farg'ona shahridagi zamonaviy mehmonxona",
+    "homeDesc": "Farg'ona markazidagi Safir Hotelda haqiqiy mehmon kutish, premium xonalar va yuqori darajali xizmatdan bahramand bo'ling. Isitilgan bassein, gastrobar va qulay joylashuv.",
+    "aboutTitle": "Biz haqimizda — Safir Hotel Farg'ona",
+    "aboutDesc": "Safir Hotel Farg'ona haqida ko'proq bilib oling: mehmondo'stlik standartlari, kirish-chiqish siyosati va joylashuv.",
+    "roomsTitle": "Xonalar va lyukslar — Safir Hotel Farg'ona",
+    "roomsDesc": "Safir Hotel Farg'onadagi 63 ta premium xona va lyuksni ko'ring. Individual iqlim nazorati, ortopedik to'shak va tez Wi-Fi.",
+    "galleryTitle": "Fotogalereya — Safir Hotel Farg'ona",
+    "galleryDesc": "Safir Hotel Farg'onaning xonalari, isitilgan basseini, gastrobari va konferens-zallarining foto-ekskursiyasini ko'ring.",
+    "servicesTitle": "Xizmatlar va qulayliklar — Safir Hotel Farg'ona",
+    "servicesDesc": "Safir Hotel Farg'onadagi premium xizmatlarni kashf eting: isitilgan bassein, SPA-hammom va faqat mehmonlar uchun eksklyuziv gastrobar.",
+    "gastrobarTitle": "Gastrobar — Safir Hotel Farg'ona",
+    "gastrobarDesc": "Safir Hotel Farg'onadagi eksklyuziv gastrobarda ajoyib taomlar va qulay muhitdan bahramand bo'ling.",
+    "spaTitle": "Fitnes va SPA — Safir Hotel Farg'ona",
+    "spaDesc": "Safir Hotel Farg'onadagi zamonaviy fitnes markazi va an'anaviy hammom-SPAda dam oling va kuchingizni tiklang.",
+    "meetingsTitle": "Konferenslar va tadbirlar — Safir Hotel Farg'ona",
+    "meetingsDesc": "Safir Hotel Farg'onadagi zamonaviy konferens-zallar va har qanday tadbir uchun professional maydonlarni band qiling.",
+    "bookingTitle": "Xona band qilish — Safir Hotel Farg'ona",
+    "bookingDesc": "Safir Hotel Farg'onadagi rasmiy saytda xona band qiling. Eng yaxshi narxlar kafolatlanadi.",
+    "contactsTitle": "Aloqa — Safir Hotel Farg'ona",
+    "contactsDesc": "Manzil: Moturudiy ko'chasi 30V/2, Farg'ona. Tel: +998 94 559 00 77. Kirish 14:00, chiqish 12:00.",
+    "reviewsTitle": "Mehmonlar sharhlari — Safir Hotel Farg'ona",
+    "reviewsDesc": "Safir Hotel Farg'onada tunagan mehmonlarning haqiqiy sharhlarini o'qing: xizmat, tozalik, joylashuv va qulaylik.",
+    "newsTitle": "Yangiliklar — Safir Hotel Farg'ona",
+    "newsDesc": "Safir Hotel Farg'onaning eng so'nggi yangiliklari, yutuqlari va e'lonlari."
   }
 }

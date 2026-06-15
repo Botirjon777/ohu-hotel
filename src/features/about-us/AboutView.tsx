@@ -15,7 +15,7 @@ import {
   FiArrowLeft,
   FiExternalLink,
 } from "react-icons/fi";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
 import { HotelMap } from "@/components/ui/HotelMap";
 

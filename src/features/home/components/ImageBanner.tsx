@@ -16,7 +16,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import type { Swiper as SwiperType } from "swiper";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 
 const images = [
   {

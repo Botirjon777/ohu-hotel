@@ -1,7 +1,7 @@
 "use client";
 import Logo from "@/components/ui/Logo";
 import { FaInstagram, FaTelegram } from "react-icons/fa6";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useState } from "react";
 import { FiChevronDown } from "react-icons/fi";
 import { useTranslations } from "next-intl";

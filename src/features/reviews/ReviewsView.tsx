@@ -7,7 +7,7 @@ import { useDetailedReviews, useRateSummary, Review, RateSummary } from "@/hooks
 import { useLocale, useTranslations } from "next-intl";
 import { FiChevronDown, FiArrowLeft } from "react-icons/fi";
 import { ReviewCard } from "./ReviewCard";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 type SortType = "date-desc" | "date-asc" | "rate-desc" | "rate-asc";

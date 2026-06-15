@@ -23,7 +23,7 @@ import {
   FiArrowLeft,
   FiArrowRight,
 } from "react-icons/fi";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function GeneralServicesView() {
