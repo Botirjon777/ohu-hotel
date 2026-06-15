@@ -16,7 +16,7 @@ export async function generateMetadata({
       title: "Luxury Rooms & Suites | Safir Hotel Fergana",
       description:
         "Explore our collection of 63 premium rooms and suites at Safir Hotel Fergana. Each featuring individual climate control, orthopedic bedding, high-speed Wi-Fi, and sophisticated design.",
-      url: locale === "uz" ? "https://safirhotel.uz/rooms" : `https://safirhotel.uz/${locale}/rooms`,
+      url: `https://safirhotel.uz/${locale}/rooms`,
       images: [
         {
           url: "/images/hotel/rooms/lux/king/2.jpg",

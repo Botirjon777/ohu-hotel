@@ -16,7 +16,7 @@ export async function generateMetadata({
       title: "Contacts | Safir Hotel Fergana",
       description:
         "Find Safir Hotel Fergana. Our address: Moturudiy ko'chasi 30V/2, Fergana. Phone: +998 94 559 00 77.",
-      url: locale === "uz" ? "https://safirhotel.uz/contacts" : `https://safirhotel.uz/${locale}/contacts`,
+      url: `https://safirhotel.uz/${locale}/contacts`,
       images: [
         {
           url: "/images/hotel/general/hotel-day.webp",

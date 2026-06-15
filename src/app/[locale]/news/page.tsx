@@ -16,7 +16,7 @@ export async function generateMetadata({
       title: "News & Events | Safir Hotel Fergana",
       description:
         "Stay updated with the latest news, announcements, special offers, and certifications at Safir Hotel Fergana.",
-      url: locale === "uz" ? "https://safirhotel.uz/news" : `https://safirhotel.uz/${locale}/news`,
+      url: `https://safirhotel.uz/${locale}/news`,
       images: [
         {
           url: "/news/safir-news-3.png",

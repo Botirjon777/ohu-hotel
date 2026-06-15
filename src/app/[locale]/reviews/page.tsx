@@ -16,7 +16,7 @@ export async function generateMetadata({
       title: "Guest Reviews & Ratings | Safir Hotel Fergana",
       description:
         "Read verified reviews from guests who stayed at Safir Hotel Fergana. See our guest ratings for staff service, room cleanliness, location, comfort, and value.",
-      url: locale === "uz" ? "https://safirhotel.uz/reviews" : `https://safirhotel.uz/${locale}/reviews`,
+      url: `https://safirhotel.uz/${locale}/reviews`,
       images: [
         {
           url: "/images/hotel/general/hotel-day.webp",

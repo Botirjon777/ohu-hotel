@@ -26,7 +26,7 @@ export async function generateMetadata({
       title: "Fitness & SPA Wellness | Safir Hotel Fergana",
       description:
         "Rejuvenate at the Safir Hotel SPA in Fergana. Enjoy our heated indoor swimming pool, traditional Finnish steam bath, Turkish Hammam, and fully equipped fitness gym.",
-      url: locale === "uz" ? "https://safirhotel.uz/services/spa" : `https://safirhotel.uz/${locale}/services/spa`,
+      url: `https://safirhotel.uz/${locale}/services/spa`,
       images: [
         {
           url: "/images/hotel/general/pool.webp",

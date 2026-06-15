@@ -16,7 +16,7 @@ export async function generateMetadata({
       title: "About Us | Safir Hotel Fergana",
       description:
         "Learn more about Safir Hotel Fergana. Discover our hospitality standards, check-in policies, guest services, and find our prime location in Fergana.",
-      url: locale === "uz" ? "https://safirhotel.uz/about" : `https://safirhotel.uz/${locale}/about`,
+      url: `https://safirhotel.uz/${locale}/about`,
       images: [
         {
           url: "/images/hotel/general/reception.webp",

@@ -16,7 +16,7 @@ export async function generateMetadata({
       title: "Photo & Video Gallery | Safir Hotel Fergana",
       description:
         "Take a visual tour through Safir Hotel Fergana. View photos of our stylish lobby, premium guest rooms, indoor swimming pool, gastrobar, and modern meeting rooms.",
-      url: locale === "uz" ? "https://safirhotel.uz/gallery" : `https://safirhotel.uz/${locale}/gallery`,
+      url: `https://safirhotel.uz/${locale}/gallery`,
       images: [
         {
           url: "/images/hotel/general/reception-2.webp",

@@ -16,7 +16,7 @@ export async function generateMetadata({
       title: "Safir Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
       description:
         "Experience absolute comfort and premium service at Safir Hotel in Fergana. Book luxurious suites, enjoy our heated indoor pool, and indulge in refined dining.",
-      url: locale === "uz" ? "https://safirhotel.uz" : `https://safirhotel.uz/${locale}`,
+      url: `https://safirhotel.uz/${locale}`,
       images: [
         {
           url: "/images/hotel/general/hotel-day.webp",

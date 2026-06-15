@@ -16,7 +16,7 @@ export async function generateMetadata({
       title: "Services & Amenities | Safir Hotel Fergana",
       description:
         "Discover our premium leisure services at Safir Hotel Fergana. Indulge in our heated indoor pool, relax in our traditional steam spa hammam, or enjoy exquisite dining at our residents-only Gastrobar.",
-      url: locale === "uz" ? "https://safirhotel.uz/services" : `https://safirhotel.uz/${locale}/services`,
+      url: `https://safirhotel.uz/${locale}/services`,
       images: [
         {
           url: "/images/hotel/general/restaurant.webp",

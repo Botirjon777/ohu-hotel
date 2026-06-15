@@ -26,7 +26,7 @@ export async function generateMetadata({
       title: "Gastrobar Dining | Safir Hotel Fergana",
       description:
         "Dine in style at the Safir Hotel Gastrobar in Fergana. Taste exquisite international dishes, enjoy premium buffet breakfasts, and enjoy an exclusive 10% discount for hotel residents.",
-      url: locale === "uz" ? "https://safirhotel.uz/services/gastrobar" : `https://safirhotel.uz/${locale}/services/gastrobar`,
+      url: `https://safirhotel.uz/${locale}/services/gastrobar`,
       images: [
         {
           url: "/images/hotel/general/restaurant-2.webp",

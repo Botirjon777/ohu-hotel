@@ -15,7 +15,7 @@ const jsonLd = {
   name: "Safir Hotel Fergana",
   description:
     "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana.",
-  url: "https://safirhotel.uz",
+  url: "https://safirhotel.uz/uz",
   telephone: "+998945590077",
   email: "safirhotel2024@gmail.com",
   checkinTime: "14:00",

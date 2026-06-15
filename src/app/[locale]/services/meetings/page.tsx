@@ -26,7 +26,7 @@ export async function generateMetadata({
       title: "Meetings & Corporate Events | Safir Hotel Fergana",
       description:
         "Host successful business meetings and conferences at Safir Hotel Fergana. High-tech corporate venues equipped with modern projectors, premium acoustics, and corporate catering options.",
-      url: locale === "uz" ? "https://safirhotel.uz/services/meetings" : `https://safirhotel.uz/${locale}/services/meetings`,
+      url: `https://safirhotel.uz/${locale}/services/meetings`,
       images: [
         {
           url: "/images/hotel/conference-rooms/52-person/1.jpg",

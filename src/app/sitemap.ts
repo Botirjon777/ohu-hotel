@@ -20,7 +20,7 @@ const staticPaths = [
 ];
 
 function localeUrl(locale: string, path: string) {
-  return locale === "uz" ? `${BASE}${path}` : `${BASE}/${locale}${path}`;
+  return `${BASE}/${locale}${path}`;
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -17,7 +17,7 @@ export async function generateMetadata({
       title: "Book Your Stay | Safir Hotel Fergana",
       description:
         "Secure online booking at Safir Hotel Fergana. Check real-time room availability, best rates, and exclusive booking benefits on our official site.",
-      url: locale === "uz" ? "https://safirhotel.uz/booking" : `https://safirhotel.uz/${locale}/booking`,
+      url: `https://safirhotel.uz/${locale}/booking`,
       images: [
         {
           url: "/images/hotel/general/hotel-day.webp",
