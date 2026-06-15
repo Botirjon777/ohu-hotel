@@ -1,5 +1,6 @@
 import RoomsView from "@/features/rooms/RoomsView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -8,14 +9,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "Luxury Rooms & Suites",
-    description:
-      "Explore our collection of 63 premium rooms and suites at Safir Hotel Fergana. Each featuring individual climate control, orthopedic bedding, high-speed Wi-Fi, and sophisticated design.",
+    title: t("roomsTitle"),
+    description: t("roomsDesc"),
     openGraph: {
-      title: "Luxury Rooms & Suites | Safir Hotel Fergana",
-      description:
-        "Explore our collection of 63 premium rooms and suites at Safir Hotel Fergana. Each featuring individual climate control, orthopedic bedding, high-speed Wi-Fi, and sophisticated design.",
+      title: t("roomsTitle"),
+      description: t("roomsDesc"),
       url: `https://safirhotel.uz/${locale}/rooms`,
       images: [
         {
@@ -28,9 +28,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "Luxury Rooms & Suites | Safir Hotel Fergana",
-      description:
-        "Explore our collection of 63 premium rooms and suites at Safir Hotel Fergana. Each featuring individual climate control, orthopedic bedding, high-speed Wi-Fi, and sophisticated design.",
+      title: t("roomsTitle"),
+      description: t("roomsDesc"),
       images: ["/images/hotel/rooms/lux/king/2.jpg"],
     },
     alternates: buildAlternates("/rooms", locale),

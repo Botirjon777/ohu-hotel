@@ -1,5 +1,6 @@
 import NewsView from "@/features/news/NewsView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -8,14 +9,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "News & Events",
-    description:
-      "Stay updated with the latest news, announcements, special offers, and certifications at Safir Hotel Fergana.",
+    title: t("newsTitle"),
+    description: t("newsDesc"),
     openGraph: {
-      title: "News & Events | Safir Hotel Fergana",
-      description:
-        "Stay updated with the latest news, announcements, special offers, and certifications at Safir Hotel Fergana.",
+      title: t("newsTitle"),
+      description: t("newsDesc"),
       url: `https://safirhotel.uz/${locale}/news`,
       images: [
         {
@@ -28,9 +28,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "News & Events | Safir Hotel Fergana",
-      description:
-        "Stay updated with the latest news, announcements, special offers, and certifications at Safir Hotel Fergana.",
+      title: t("newsTitle"),
+      description: t("newsDesc"),
       images: ["/news/safir-news-3.png"],
     },
     alternates: buildAlternates("/news", locale),

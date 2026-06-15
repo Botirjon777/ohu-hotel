@@ -1,5 +1,6 @@
 import MeetingsView from "@/features/services/MeetingsView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 const breadcrumbJsonLd = {
@@ -18,14 +19,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "Meetings & Corporate Events",
-    description:
-      "Host successful business meetings and conferences at Safir Hotel Fergana. High-tech corporate venues equipped with modern projectors, premium acoustics, and corporate catering options.",
+    title: t("meetingsTitle"),
+    description: t("meetingsDesc"),
     openGraph: {
-      title: "Meetings & Corporate Events | Safir Hotel Fergana",
-      description:
-        "Host successful business meetings and conferences at Safir Hotel Fergana. High-tech corporate venues equipped with modern projectors, premium acoustics, and corporate catering options.",
+      title: t("meetingsTitle"),
+      description: t("meetingsDesc"),
       url: `https://safirhotel.uz/${locale}/services/meetings`,
       images: [
         {
@@ -38,9 +38,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "Meetings & Corporate Events | Safir Hotel Fergana",
-      description:
-        "Host successful business meetings and conferences at Safir Hotel Fergana. High-tech corporate venues equipped with modern projectors, premium acoustics, and corporate catering options.",
+      title: t("meetingsTitle"),
+      description: t("meetingsDesc"),
       images: ["/images/hotel/conference-rooms/52-person/1.jpg"],
     },
     alternates: buildAlternates("/services/meetings", locale),

@@ -419,7 +419,15 @@
       "Ноябрь",
       "Декабрь"
     ],
-    "weekDays": ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"],
+    "weekDays": [
+      "Пн",
+      "Вт",
+      "Ср",
+      "Чт",
+      "Пт",
+      "Сб",
+      "Вс"
+    ],
     "checkInOut": "Заезд — Выезд",
     "selectDates": "Выберите даты",
     "chooseStayDates": "Выберите даты проживания",
@@ -531,5 +539,31 @@
     "title": "Страница не найдена",
     "desc": "Страница, которую вы ищете, не существует. Позвольте вернуть вас на главную.",
     "returnHome": "Вернуться на главную"
+  },
+  "Meta": {
+    "homeTitle": "Safir Hotel Fergana — гостиница в центре Ферганы",
+    "homeDesc": "Отдохните с комфортом в отеле Safir в Фергане: уютные номера, подогреваемый бассейн, ресторан и удобное расположение в центре города.",
+    "aboutTitle": "О нас — Safir Hotel Fergana",
+    "aboutDesc": "Узнайте больше об отеле Safir Fergana: история, стандарты гостеприимства, политика заселения и расположение.",
+    "roomsTitle": "Номера и люксы — Safir Hotel Fergana",
+    "roomsDesc": "63 премиальных номера и люкса в Safir Hotel Fergana. Индивидуальный климат-контроль, ортопедические кровати, высокоскоростной Wi-Fi.",
+    "galleryTitle": "Фотогалерея — Safir Hotel Fergana",
+    "galleryDesc": "Виртуальный тур по Safir Hotel Fergana: номера, бассейн, гастробар и конференц-залы.",
+    "servicesTitle": "Услуги и удобства — Safir Hotel Fergana",
+    "servicesDesc": "Премиальные услуги Safir Hotel Fergana: подогреваемый бассейн, SPA-хаммам и эксклюзивный гастробар только для гостей отеля.",
+    "gastrobarTitle": "Гастробар — Safir Hotel Fergana",
+    "gastrobarDesc": "Изысканная кухня и уютная атмосфера в эксклюзивном гастробаре Safir Hotel Fergana.",
+    "spaTitle": "Фитнес и СПА — Safir Hotel Fergana",
+    "spaDesc": "Современный фитнес-центр и традиционный хаммам в Safir Hotel Fergana для полноценного отдыха и восстановления.",
+    "meetingsTitle": "Конференции и мероприятия — Safir Hotel Fergana",
+    "meetingsDesc": "Профессиональные конференц-залы и банкетные помещения для любых мероприятий в Safir Hotel Fergana.",
+    "bookingTitle": "Бронирование — Safir Hotel Fergana",
+    "bookingDesc": "Забронируйте номер онлайн на официальном сайте Safir Hotel Fergana. Лучшие цены гарантированы.",
+    "contactsTitle": "Контакты — Safir Hotel Fergana",
+    "contactsDesc": "Адрес: ул. Мотурудий 30В/2, Фергана. Тел: +998 94 559 00 77. Заезд с 14:00, выезд до 12:00.",
+    "reviewsTitle": "Отзывы гостей — Safir Hotel Fergana",
+    "reviewsDesc": "Читайте реальные отзывы гостей Safir Hotel Fergana: сервис, чистота, расположение, комфорт.",
+    "newsTitle": "Новости — Safir Hotel Fergana",
+    "newsDesc": "Последние новости, достижения и объявления Safir Hotel Fergana."
   }
 }

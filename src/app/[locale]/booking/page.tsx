@@ -1,6 +1,7 @@
 import BookingView from "@/features/booking/BookingView";
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -9,14 +10,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "Book Your Stay — Safir Hotel Fergana",
-    description:
-      "Secure online booking at Safir Hotel Fergana. Check real-time room availability, best rates, and exclusive booking benefits on our official site.",
+    title: t("bookingTitle"),
+    description: t("bookingDesc"),
     openGraph: {
-      title: "Book Your Stay | Safir Hotel Fergana",
-      description:
-        "Secure online booking at Safir Hotel Fergana. Check real-time room availability, best rates, and exclusive booking benefits on our official site.",
+      title: t("bookingTitle"),
+      description: t("bookingDesc"),
       url: `https://safirhotel.uz/${locale}/booking`,
       images: [
         {
@@ -29,9 +29,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "Book Your Stay | Safir Hotel Fergana",
-      description:
-        "Secure online booking at Safir Hotel Fergana. Check real-time room availability, best rates, and exclusive booking benefits on our official site.",
+      title: t("bookingTitle"),
+      description: t("bookingDesc"),
       images: ["/images/hotel/general/hotel-day.webp"],
     },
     alternates: buildAlternates("/booking", locale),

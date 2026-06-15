@@ -1,5 +1,6 @@
 import GastrobarView from "@/features/services/GastrobarView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 const breadcrumbJsonLd = {
@@ -18,14 +19,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "Gastrobar Dining",
-    description:
-      "Dine in style at the Safir Hotel Gastrobar in Fergana. Taste exquisite international dishes, enjoy premium buffet breakfasts, and enjoy an exclusive 10% discount for hotel residents.",
+    title: t("gastrobarTitle"),
+    description: t("gastrobarDesc"),
     openGraph: {
-      title: "Gastrobar Dining | Safir Hotel Fergana",
-      description:
-        "Dine in style at the Safir Hotel Gastrobar in Fergana. Taste exquisite international dishes, enjoy premium buffet breakfasts, and enjoy an exclusive 10% discount for hotel residents.",
+      title: t("gastrobarTitle"),
+      description: t("gastrobarDesc"),
       url: `https://safirhotel.uz/${locale}/services/gastrobar`,
       images: [
         {
@@ -38,9 +38,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "Gastrobar Dining | Safir Hotel Fergana",
-      description:
-        "Dine in style at the Safir Hotel Gastrobar in Fergana. Taste exquisite international dishes, enjoy premium buffet breakfasts, and enjoy an exclusive 10% discount for hotel residents.",
+      title: t("gastrobarTitle"),
+      description: t("gastrobarDesc"),
       images: ["/images/hotel/general/restaurant-2.webp"],
     },
     alternates: buildAlternates("/services/gastrobar", locale),

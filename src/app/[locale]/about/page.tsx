@@ -1,5 +1,6 @@
 import AboutView from "@/features/about-us/AboutView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -8,14 +9,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "About Us",
-    description:
-      "Learn more about Safir Hotel Fergana. Discover our hospitality standards, check-in policies, guest services, and find our prime location in Fergana.",
+    title: t("aboutTitle"),
+    description: t("aboutDesc"),
     openGraph: {
-      title: "About Us | Safir Hotel Fergana",
-      description:
-        "Learn more about Safir Hotel Fergana. Discover our hospitality standards, check-in policies, guest services, and find our prime location in Fergana.",
+      title: t("aboutTitle"),
+      description: t("aboutDesc"),
       url: `https://safirhotel.uz/${locale}/about`,
       images: [
         {
@@ -28,9 +28,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "About Us | Safir Hotel Fergana",
-      description:
-        "Learn more about Safir Hotel Fergana. Discover our hospitality standards, check-in policies, guest services, and find our prime location in Fergana.",
+      title: t("aboutTitle"),
+      description: t("aboutDesc"),
       images: ["/images/hotel/general/reception.webp"],
     },
     alternates: buildAlternates("/about", locale),

@@ -1,5 +1,6 @@
 import ReviewsView from "@/features/reviews/ReviewsView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -8,14 +9,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "Guest Reviews & Ratings",
-    description:
-      "Read verified reviews from guests who stayed at Safir Hotel Fergana. See our guest ratings for staff service, room cleanliness, location, comfort, and value.",
+    title: t("reviewsTitle"),
+    description: t("reviewsDesc"),
     openGraph: {
-      title: "Guest Reviews & Ratings | Safir Hotel Fergana",
-      description:
-        "Read verified reviews from guests who stayed at Safir Hotel Fergana. See our guest ratings for staff service, room cleanliness, location, comfort, and value.",
+      title: t("reviewsTitle"),
+      description: t("reviewsDesc"),
       url: `https://safirhotel.uz/${locale}/reviews`,
       images: [
         {
@@ -28,9 +28,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "Guest Reviews & Ratings | Safir Hotel Fergana",
-      description:
-        "Read verified reviews from guests who stayed at Safir Hotel Fergana. See our guest ratings for staff service, room cleanliness, location, comfort, and value.",
+      title: t("reviewsTitle"),
+      description: t("reviewsDesc"),
       images: ["/images/hotel/general/hotel-day.webp"],
     },
     alternates: buildAlternates("/reviews", locale),

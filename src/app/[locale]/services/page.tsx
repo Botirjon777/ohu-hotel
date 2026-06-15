@@ -1,5 +1,6 @@
 import GeneralServicesView from "@/features/services/GeneralServicesView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -8,14 +9,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "Services & Amenities",
-    description:
-      "Discover our premium leisure services at Safir Hotel Fergana. Indulge in our heated indoor pool, relax in our traditional steam spa hammam, or enjoy exquisite dining at our residents-only Gastrobar.",
+    title: t("servicesTitle"),
+    description: t("servicesDesc"),
     openGraph: {
-      title: "Services & Amenities | Safir Hotel Fergana",
-      description:
-        "Discover our premium leisure services at Safir Hotel Fergana. Indulge in our heated indoor pool, relax in our traditional steam spa hammam, or enjoy exquisite dining at our residents-only Gastrobar.",
+      title: t("servicesTitle"),
+      description: t("servicesDesc"),
       url: `https://safirhotel.uz/${locale}/services`,
       images: [
         {
@@ -28,9 +28,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "Services & Amenities | Safir Hotel Fergana",
-      description:
-        "Discover our premium leisure services at Safir Hotel Fergana. Indulge in our heated indoor pool, relax in our traditional steam spa hammam, or enjoy exquisite dining at our residents-only Gastrobar.",
+      title: t("servicesTitle"),
+      description: t("servicesDesc"),
       images: ["/images/hotel/general/restaurant.webp"],
     },
     alternates: buildAlternates("/services", locale),

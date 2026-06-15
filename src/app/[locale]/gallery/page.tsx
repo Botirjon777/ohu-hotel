@@ -1,5 +1,6 @@
 import GalleryView from "@/features/gallery/GalleryView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -8,14 +9,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "Photo & Video Gallery",
-    description:
-      "Take a visual tour through Safir Hotel Fergana. View photos of our stylish lobby, premium guest rooms, indoor swimming pool, gastrobar, and modern meeting rooms.",
+    title: t("galleryTitle"),
+    description: t("galleryDesc"),
     openGraph: {
-      title: "Photo & Video Gallery | Safir Hotel Fergana",
-      description:
-        "Take a visual tour through Safir Hotel Fergana. View photos of our stylish lobby, premium guest rooms, indoor swimming pool, gastrobar, and modern meeting rooms.",
+      title: t("galleryTitle"),
+      description: t("galleryDesc"),
       url: `https://safirhotel.uz/${locale}/gallery`,
       images: [
         {
@@ -28,9 +28,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "Photo & Video Gallery | Safir Hotel Fergana",
-      description:
-        "Take a visual tour through Safir Hotel Fergana. View photos of our stylish lobby, premium guest rooms, indoor swimming pool, gastrobar, and modern meeting rooms.",
+      title: t("galleryTitle"),
+      description: t("galleryDesc"),
       images: ["/images/hotel/general/reception-2.webp"],
     },
     alternates: buildAlternates("/gallery", locale),

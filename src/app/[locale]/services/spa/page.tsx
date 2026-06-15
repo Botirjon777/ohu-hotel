@@ -1,5 +1,6 @@
 import SpaView from "@/features/services/SpaView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 const breadcrumbJsonLd = {
@@ -18,14 +19,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "Fitness & SPA Wellness",
-    description:
-      "Rejuvenate at the Safir Hotel SPA in Fergana. Enjoy our heated indoor swimming pool, traditional Finnish steam bath, Turkish Hammam, and fully equipped fitness gym.",
+    title: t("spaTitle"),
+    description: t("spaDesc"),
     openGraph: {
-      title: "Fitness & SPA Wellness | Safir Hotel Fergana",
-      description:
-        "Rejuvenate at the Safir Hotel SPA in Fergana. Enjoy our heated indoor swimming pool, traditional Finnish steam bath, Turkish Hammam, and fully equipped fitness gym.",
+      title: t("spaTitle"),
+      description: t("spaDesc"),
       url: `https://safirhotel.uz/${locale}/services/spa`,
       images: [
         {
@@ -38,9 +38,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "Fitness & SPA Wellness | Safir Hotel Fergana",
-      description:
-        "Rejuvenate at the Safir Hotel SPA in Fergana. Enjoy our heated indoor swimming pool, traditional Finnish steam bath, Turkish Hammam, and fully equipped fitness gym.",
+      title: t("spaTitle"),
+      description: t("spaDesc"),
       images: ["/images/hotel/general/pool.webp"],
     },
     alternates: buildAlternates("/services/spa", locale),

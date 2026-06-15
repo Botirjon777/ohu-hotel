@@ -1,5 +1,6 @@
 import HomeView from "@/features/home/HomeView";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -8,14 +9,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: "Safir Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan | Гостиница в Фергане",
-    description:
-      "Experience absolute comfort and premium service at Safir Hotel in Fergana. Book luxurious suites, enjoy our heated indoor pool, and indulge in refined dining.",
+    title: t("homeTitle"),
+    description: t("homeDesc"),
     openGraph: {
-      title: "Safir Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
-      description:
-        "Experience absolute comfort and premium service at Safir Hotel in Fergana. Book luxurious suites, enjoy our heated indoor pool, and indulge in refined dining.",
+      title: t("homeTitle"),
+      description: t("homeDesc"),
       url: `https://safirhotel.uz/${locale}`,
       images: [
         {
@@ -28,9 +28,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: "Safir Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
-      description:
-        "Experience absolute comfort and premium service at Safir Hotel in Fergana. Book luxurious suites, enjoy our heated indoor pool, and indulge in refined dining.",
+      title: t("homeTitle"),
+      description: t("homeDesc"),
       images: ["/images/hotel/general/hotel-day.webp"],
     },
     alternates: buildAlternates("", locale),

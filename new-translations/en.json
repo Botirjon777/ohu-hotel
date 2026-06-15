@@ -419,7 +419,15 @@
       "November",
       "December"
     ],
-    "weekDays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+    "weekDays": [
+      "Mo",
+      "Tu",
+      "We",
+      "Th",
+      "Fr",
+      "Sa",
+      "Su"
+    ],
     "checkInOut": "Check-in — Check-out",
     "selectDates": "Select Dates",
     "chooseStayDates": "Choose your stay dates",
@@ -531,5 +539,31 @@
     "title": "Page not found",
     "desc": "The page you are looking for does not exist. Let us take you back to the homepage.",
     "returnHome": "Return to Homepage"
+  },
+  "Meta": {
+    "homeTitle": "Safir Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
+    "homeDesc": "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — heated indoor pool, fine dining gastrobar, and a perfect central location.",
+    "aboutTitle": "About Us — Safir Hotel Fergana",
+    "aboutDesc": "Learn more about Safir Hotel Fergana. Our hospitality standards, check-in policies, guest services, and prime location in Fergana city.",
+    "roomsTitle": "Luxury Rooms & Suites — Safir Hotel Fergana",
+    "roomsDesc": "Explore our 63 premium rooms and suites. Individual climate control, orthopedic bedding, high-speed Wi-Fi, and sophisticated design.",
+    "galleryTitle": "Photo Gallery — Safir Hotel Fergana",
+    "galleryDesc": "A visual tour of Safir Hotel Fergana: rooms, heated indoor pool, gastrobar, and modern conference facilities.",
+    "servicesTitle": "Services & Amenities — Safir Hotel Fergana",
+    "servicesDesc": "Discover premium leisure at Safir Hotel Fergana: heated indoor pool, traditional steam spa hammam, and an exclusive residents-only gastrobar.",
+    "gastrobarTitle": "Gastrobar — Safir Hotel Fergana",
+    "gastrobarDesc": "Enjoy exquisite cuisine and a relaxed atmosphere at the exclusive Safir Hotel Fergana Gastrobar.",
+    "spaTitle": "Fitness & SPA — Safir Hotel Fergana",
+    "spaDesc": "Unwind and recharge at the modern fitness centre and traditional hammam spa at Safir Hotel Fergana.",
+    "meetingsTitle": "Meetings & Events — Safir Hotel Fergana",
+    "meetingsDesc": "Book professional conference rooms and event spaces for any occasion at Safir Hotel Fergana.",
+    "bookingTitle": "Book Your Stay — Safir Hotel Fergana",
+    "bookingDesc": "Reserve your room on the official Safir Hotel Fergana website. Best rates guaranteed.",
+    "contactsTitle": "Contacts — Safir Hotel Fergana",
+    "contactsDesc": "Safir Hotel Fergana address: Moturudiy ko'chasi 30V/2, Fergana. Phone: +998 94 559 00 77. Check-in from 14:00, check-out by 12:00.",
+    "reviewsTitle": "Guest Reviews & Ratings — Safir Hotel Fergana",
+    "reviewsDesc": "Read verified guest reviews for Safir Hotel Fergana. Ratings for staff service, cleanliness, location, comfort, and value.",
+    "newsTitle": "News & Events — Safir Hotel Fergana",
+    "newsDesc": "Latest news, achievements, and announcements from Safir Hotel Fergana."
   }
 }
