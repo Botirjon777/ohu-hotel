@@ -15,7 +15,7 @@ import {
 import { notFound } from "next/navigation";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/Button";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/i18n/navigation";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 interface NewsDetailViewProps {

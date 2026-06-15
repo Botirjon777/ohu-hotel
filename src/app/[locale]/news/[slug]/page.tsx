@@ -5,8 +5,12 @@ import QualityManagementCert from "@/features/news/articles/QualityManagementCer
 import SmartInRoomService from "@/features/news/articles/SmartInRoomService";
 import { buildAlternates } from "@/lib/seo";
 
+const locales = ["uz", "ru", "en"];
+
 export async function generateStaticParams() {
-  return newsItems.map((item) => ({ slug: item.id }));
+  return locales.flatMap((locale) =>
+    newsItems.map((item) => ({ locale, slug: item.id }))
+  );
 }
 
 export async function generateMetadata({
