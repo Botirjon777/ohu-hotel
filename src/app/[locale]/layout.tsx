@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
+import en from "../../../new-translations/en.json";
+import ru from "../../../new-translations/ru.json";
+import uz from "../../../new-translations/uz.json";
+
+const allMessages = { en, ru, uz };
 import { PopupProvider } from "@/lib/PopupContext";
 import GalleryPopup from "@/components/ui/GalleryPopup";
 import { BasePopup } from "@/components/ui/BasePopup";
@@ -100,7 +104,7 @@ export default async function LocaleLayout({
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
 
-  const messages = await getMessages();
+  const messages = allMessages[locale as keyof typeof allMessages];
 
   return (
     <NextIntlClientProvider locale={locale} messages={messages} timeZone="Asia/Tashkent">
