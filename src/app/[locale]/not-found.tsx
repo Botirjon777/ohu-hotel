@@ -8,10 +8,7 @@ export default function NotFound() {
   const t = useTranslations("NotFound");
   return (
     <main className="min-h-screen bg-[#1a1108] text-cream flex flex-col relative overflow-hidden">
-      {/* Background aesthetic elements */}
       <div className="absolute inset-0 bg-linear-to-br from-[#1a1108] via-[#2d1f0a] to-[#3d2c12] opacity-50 hero-orb-1 hero-orb-2"></div>
-
-      {/* Main 404 content */}
       <div className="relative z-10 flex-1 flex flex-col items-center justify-center text-center px-6">
         <div className="animate-[fadeUp_0.8s_ease-out_forwards] flex flex-col items-center">
           <div className="mb-8 relative z-20">

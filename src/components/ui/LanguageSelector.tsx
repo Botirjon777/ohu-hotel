@@ -1,6 +1,7 @@
 "use client";
 
-import { useLanguageStore } from "@/store/useLanguageStore";
+import { useLocale } from "next-intl";
+import { useRouter, usePathname } from "@/i18n/navigation";
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 
@@ -15,7 +16,9 @@ export default function LanguageSelector({
 }: {
   isScrolled?: boolean;
 }) {
-  const { locale, setLocale } = useLanguageStore();
+  const locale = useLocale();
+  const router = useRouter();
+  const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
@@ -23,7 +26,7 @@ export default function LanguageSelector({
   const currentLang = languages.find((l) => l.code === locale) || languages[0];
 
   const handleLanguageChange = (newLocale: string) => {
-    setLocale(newLocale);
+    router.replace(pathname, { locale: newLocale });
     setIsOpen(false);
   };
 

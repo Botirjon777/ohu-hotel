@@ -1,4 +1,7 @@
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 const securityHeaders = [
   { key: "X-DNS-Prefetch-Control", value: "on" },
@@ -18,7 +21,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-{ source: "/uz-latn-uz", destination: "/", permanent: true },
+      { source: "/uz-latn-uz", destination: "/", permanent: true },
       { source: "/uz-latn-uz/:path*", destination: "/:path*", permanent: true },
       { source: "/ru-ru", destination: "/", permanent: true },
       { source: "/ru-ru/:path*", destination: "/:path*", permanent: true },
@@ -36,4 +39,4 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+export default withNextIntl(nextConfig);
