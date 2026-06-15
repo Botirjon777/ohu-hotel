@@ -2,7 +2,7 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 import { useRateSummary } from '@/hooks/useReviews';
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
 
 export function ReviewsWidget() {
   const locale = useLocale();
