@@ -1,6 +1,6 @@
 # Safir Hotel Fergana — Official Website
 
-> **Above the Ordinary** — Official website for Safir Hotel Fergana. Built with Next.js 16 (App Router), TypeScript, Tailwind CSS v4, and multi-language support.
+> **Above the Ordinary** — Official website for Safir Hotel Fergana. Built with Next.js 16 (App Router), TypeScript, Tailwind CSS v4, and URL-based multi-language routing.
 
 **Live:** [safirhotel.uz](https://safirhotel.uz)
 
@@ -20,6 +20,7 @@
 - [Available Scripts](#available-scripts)
 - [API Integrations](#api-integrations)
 - [Internationalization](#internationalization)
+- [SEO](#seo)
 - [Color Palette](#color-palette)
 - [Features](#features)
 
@@ -33,8 +34,8 @@
 | [React](https://react.dev) | 19.2 | UI library |
 | [TypeScript](https://www.typescriptlang.org) | 5.x | Type safety |
 | [Tailwind CSS](https://tailwindcss.com) | v4 | Utility-first styling |
-| [next-intl](https://next-intl-docs.vercel.app) | 4.x | Internationalization (EN / RU / UZ) |
-| [Zustand](https://zustand-demo.pmnd.rs) | 5.x | Global state management |
+| [next-intl](https://next-intl-docs.vercel.app) | 4.x | URL-based i18n routing (`/uz`, `/ru`, `/en`) |
+| [Zustand](https://zustand-demo.pmnd.rs) | 5.x | Booking form state |
 | [Framer Motion](https://www.framer.com/motion/) | 12.x | Animations |
 | [Swiper.js](https://swiperjs.com) | 12.x | Touch-friendly carousels |
 | [Lenis](https://lenis.darkroom.engineering) | 1.x | Smooth scrolling |
@@ -47,19 +48,17 @@
 ```
 fergana-hotel/
 ├── public/
-│   ├── images/
-│   │   └── hotel/
-│   │       ├── general/        # Lobby, restaurant, pool, etc.
-│   │       ├── rooms/
-│   │       │   ├── deluxe/     # King, Twin, 2-room
-│   │       │   ├── lux/        # King, Twin, Family, 2-room
-│   │       │   └── standart/
-│   │       ├── conference-rooms/
-│   │       └── fitnes/
-│   ├── news/                   # PDFs and news images
-│   └── robots.txt
+│   └── images/
+│       └── hotel/
+│           ├── general/        # Lobby, restaurant, pool, etc.
+│           ├── rooms/
+│           │   ├── deluxe/     # King, Twin, 2-room
+│           │   ├── lux/        # King, Twin, Family, 2-room
+│           │   └── standart/
+│           ├── conference-rooms/
+│           └── fitnes/
 │
-├── new-translations/
+├── new-translations/           # i18n message files
 │   ├── en.json
 │   ├── ru.json
 │   └── uz.json
@@ -67,26 +66,40 @@ fergana-hotel/
 ├── scripts/
 │   └── optimize-images.mjs     # WebP conversion script (Sharp)
 │
+├── middleware.ts               # next-intl locale routing middleware
+│
 └── src/
-    ├── app/                    # Next.js App Router
-    │   ├── layout.tsx          # Root layout: fonts, metadata, JSON-LD, providers
+    ├── app/
+    │   ├── layout.tsx          # Root shell (html/body, fonts, getLocale())
+    │   ├── page.tsx            # / → redirect to /uz
     │   ├── globals.css         # Theme tokens, animations, Swiper overrides
-    │   ├── sitemap.ts          # Dynamic sitemap generator
-    │   ├── page.tsx            # / → HomeView
-    │   ├── about/page.tsx
-    │   ├── booking/page.tsx
-    │   ├── gallery/page.tsx
-    │   ├── news/
-    │   │   ├── page.tsx
-    │   │   └── [slug]/page.tsx
-    │   ├── rooms/page.tsx
-    │   ├── reviews/page.tsx
-    │   ├── services/
-    │   │   ├── page.tsx
-    │   │   ├── gastrobar/page.tsx
-    │   │   ├── spa/page.tsx
-    │   │   └── meetings/page.tsx
-    │   └── not-found.tsx
+    │   ├── not-found.tsx       # Root 404 (no locale context)
+    │   ├── robots.ts           # /robots.txt route handler
+    │   ├── sitemap.ts          # /sitemap.xml — all routes × 3 locales
+    │   │
+    │   └── [locale]/           # Locale segment (uz | ru | en)
+    │       ├── layout.tsx      # Locale layout: NextIntlClientProvider, JSON-LD, providers
+    │       ├── page.tsx        # Home
+    │       ├── not-found.tsx   # Locale 404
+    │       ├── about/page.tsx
+    │       ├── booking/page.tsx
+    │       ├── gallery/page.tsx
+    │       ├── contacts/page.tsx
+    │       ├── reviews/page.tsx
+    │       ├── rooms/page.tsx
+    │       ├── news/
+    │       │   ├── page.tsx
+    │       │   └── [slug]/page.tsx
+    │       └── services/
+    │           ├── page.tsx
+    │           ├── gastrobar/page.tsx
+    │           ├── spa/page.tsx
+    │           └── meetings/page.tsx
+    │
+    ├── i18n/
+    │   ├── routing.ts          # defineRouting — locales, defaultLocale, localePrefix
+    │   ├── request.ts          # getRequestConfig — static message imports (Turbopack compat)
+    │   └── navigation.ts       # createNavigation — locale-aware Link, useRouter, usePathname
     │
     ├── components/
     │   ├── layout/
@@ -94,7 +107,7 @@ fergana-hotel/
     │   │   ├── MobileSidebar.tsx
     │   │   └── Footer.tsx
     │   ├── providers/
-    │   │   └── LanguageProvider.tsx
+    │   │   └── LanguageProvider.tsx  # No-op (kept for compatibility)
     │   └── ui/
     │       ├── form/
     │       │   ├── CustomDatePicker.tsx
@@ -108,7 +121,6 @@ fergana-hotel/
     │       ├── AvailabilityModal.tsx
     │       ├── StickyBookingBar.tsx
     │       ├── FloatBookBtn.tsx
-    │       ├── SmoothScroll.tsx
     │       ├── ScrollToTop.tsx
     │       ├── RouteChangeHandler.tsx
     │       ├── LanguageSelector.tsx
@@ -147,11 +159,11 @@ fergana-hotel/
     │
     ├── lib/
     │   ├── data.tsx            # Static data: nav, rooms, news, stats, gallery
+    │   ├── seo.ts              # buildAlternates() — canonical + hreflang tags
     │   └── PopupContext.tsx    # Modal/popup state (Context API)
     │
     ├── store/
-    │   ├── useBookingStore.ts  # Zustand: check-in/out dates, adults, children
-    │   └── useLanguageStore.ts # Zustand: locale (persisted to localStorage)
+    │   └── useBookingStore.ts  # Zustand: check-in/out dates, adults, children
     │
     └── types/
         └── index.ts
@@ -165,16 +177,17 @@ fergana-hotel/
 graph TB
     subgraph Browser
         UI[React UI]
-        LS[localStorage\ncache + language]
+        LS[localStorage\ncache]
         SS[sessionStorage\npopup state]
     end
 
     subgraph NextJS["Next.js 16 (App Router)"]
+        MW[middleware.ts\nnext-intl locale routing]
         SR[Server Components\nSSG pages]
         CC[Client Components\n'use client']
         IMG[next/image\nWebP + lazy]
         FONT[next/font\nCormorant + Jost]
-        SITEMAP[/sitemap.xml]
+        SITEMAP[/sitemap.xml\n3 locales × all routes]
         ROBOTS[/robots.txt]
     end
 
@@ -184,6 +197,7 @@ graph TB
         FONTS[Google Fonts CDN]
     end
 
+    MW -->|locale prefix| SR
     SR --> CC
     CC --> UI
     UI --> LS
@@ -202,37 +216,28 @@ graph TB
 
 ```mermaid
 graph TD
-    ROOT["RootLayout\n(layout.tsx)"]
-    ROOT --> LP[LanguageProvider]
-    ROOT --> PP[PopupProvider]
-    ROOT --> SS[SmoothScroll]
-    ROOT --> BP[BasePopup]
-    ROOT --> GP[GalleryPopup]
-    ROOT --> SBB[StickyBookingBar]
-    ROOT --> STP[ScrollToTop]
-    ROOT --> RCH[RouteChangeHandler]
+    ROOT["RootLayout\n(app/layout.tsx)\ngetLocale() → html lang"]
+    ROOT --> REDIR["app/page.tsx\nredirect /uz"]
+    ROOT --> LOCALE["[locale]/layout.tsx\nNextIntlClientProvider\nJSON-LD Hotel schema"]
+
+    LOCALE --> PP[PopupProvider]
+    LOCALE --> BP[BasePopup]
+    LOCALE --> GP[GalleryPopup]
+    LOCALE --> STP[ScrollToTop]
+    LOCALE --> RCH[RouteChangeHandler]
 
     PP --> HOME[HomeView]
-    HOME --> NAV[Navbar]
+    HOME --> NAV[Navbar\n▸ LanguageSelector]
     HOME --> MS[MobileSidebar]
-    HOME --> HERO[Hero\n▸ booking form\n▸ ReviewsWidget]
-    HOME --> IB[ImageBanner\n▸ Swiper]
+    HOME --> HERO[Hero\n▸ ReviewsWidget]
+    HOME --> IB[ImageBanner ▸ Swiper]
     HOME --> REC[Recommendations]
-    HOME --> ABT[About\n▸ stats]
-    HOME --> GAL[Gallery\n▸ Swiper]
+    HOME --> ABT[About ▸ stats]
+    HOME --> GAL[Gallery ▸ Swiper]
     HOME --> SVC[Services]
-    HOME --> LOC[Location\n▸ Google Maps]
+    HOME --> LOC[Location ▸ LeafletMap]
     HOME --> FTR[Footer]
     HOME --> FAB[FloatBookBtn]
-    HOME --> SPP[ServicePopup]
-    HOME --> WPP[WelcomePopup]
-
-    HERO --> CDP[CustomDatePicker\n▸ useAvailability]
-    HERO --> GST[GuestPicker]
-
-    BP -->|switch activePopup| WPP2[WelcomePopup]
-    BP -->|switch activePopup| SPP2[ServicePopup]
-    BP -->|switch activePopup| AVM[AvailabilityModal]
 ```
 
 ---
@@ -259,9 +264,9 @@ sequenceDiagram
     API-->>Hook: forbidden dates + lowest prices
     Hook-->>UI: render available/unavailable dates
 
-    User->>UI: Click "Check Availability"
+    User->>UI: Click "Book Now"
     UI->>UI: router.push('/booking')
-    UI->>API: iframe /booking2/hotel/index.html\n(adults, dates, roomType, language)
+    UI->>API: iframe /booking2/hotel/index.html
 
     User->>UI: Visit /reviews
     UI->>Hook: useRateSummary / useDetailedReviews
@@ -278,26 +283,40 @@ sequenceDiagram
 
 ## Page Routing
 
+All pages are nested under the `[locale]` segment. The middleware handles locale detection and redirects.
+
 ```mermaid
 graph LR
-    ROOT["/"] --> HOME[HomeView]
-    ROOT --> ABOUT["/about"]
-    ROOT --> ROOMS["/rooms"]
-    ROOT --> GALLERY["/gallery"]
-    ROOT --> NEWS["/news"]
-    NEWS --> SLUG["/news/[slug]"]
-    SLUG --> ART1["smart-in-room-service"]
-    SLUG --> ART2["quality-management-cert"]
-    SLUG --> ART3["food-safety-cert"]
-    ROOT --> SVC["/services"]
-    SVC --> GASTRO["/services/gastrobar"]
-    SVC --> SPA["/services/spa"]
-    SVC --> MEET["/services/meetings"]
-    ROOT --> BOOK["/booking\niframe → Hope API"]
-    ROOT --> REV["/reviews"]
-    ROOT --> NF["/* → not-found"]
-    ROOT --> SITEMAP["/sitemap.xml"]
+    ROOT["/"] -->|redirect| UZ["/uz"]
+
+    UZ --> HOME["/uz — Home"]
+    UZ --> ABOUT["/uz/about"]
+    UZ --> ROOMS["/uz/rooms"]
+    UZ --> GALLERY["/uz/gallery"]
+    UZ --> NEWS["/uz/news"]
+    NEWS --> SLUG["/uz/news/[slug]"]
+    UZ --> SVC["/uz/services"]
+    SVC --> GASTRO["/uz/services/gastrobar"]
+    SVC --> SPA["/uz/services/spa"]
+    SVC --> MEET["/uz/services/meetings"]
+    UZ --> BOOK["/uz/booking"]
+    UZ --> CONTACTS["/uz/contacts"]
+    UZ --> REV["/uz/reviews"]
+
+    ROOT -->|same structure| RU["/ru/..."]
+    ROOT -->|same structure| EN["/en/..."]
 ```
+
+**Legacy locale redirects** (permanent 301):
+
+| Source | Destination |
+|--------|-------------|
+| `/uz-latn-uz` | `/uz` |
+| `/uz-latn-uz/:path*` | `/uz/:path*` |
+| `/ru-ru` | `/ru` |
+| `/ru-ru/:path*` | `/ru/:path*` |
+| `/en-gb` | `/en` |
+| `/en-gb/:path*` | `/en/:path*` |
 
 ---
 
@@ -307,23 +326,23 @@ graph LR
 graph LR
     subgraph Zustand
         BS[useBookingStore\ncheckIn · checkOut\nadults · childrenAges]
-        LS[useLanguageStore\nlocale: en/ru/uz\npersisted localStorage]
+    end
+
+    subgraph next-intl
+        LOCALE[locale from URL\n/uz · /ru · /en]
+        MSGS[messages\nloaded per locale]
     end
 
     subgraph Context
         PC[PopupContext\nactivePopup\nisSidebarOpen\ngalleryImages]
     end
 
-    subgraph LocalState
-        FD[Form fields\nuseState per component]
-        PG[Pagination\nuseState]
-    end
-
     BS --> Hero
     BS --> StickyBookingBar
     BS --> AvailabilityModal
-    LS --> LanguageProvider
-    LS --> LanguageSelector
+    LOCALE --> LanguageSelector
+    LOCALE --> generateMetadata
+    MSGS --> useTranslations
     PC --> BasePopup
     PC --> GalleryPopup
     PC --> Navbar
@@ -354,15 +373,12 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [http://localhost:3000](http://localhost:3000) — automatically redirects to `/uz`.
 
 ### Build for Production
 
 ```bash
-# Build optimised production bundle
 npm run build
-
-# Start the production server
 npm start
 ```
 
@@ -370,15 +386,15 @@ npm start
 
 ## Environment & Configuration
 
-This project has **no secret environment variables** — all API endpoints are public (Hope API CORS-enabled, no auth required).
+This project has **no secret environment variables** — all API endpoints are public (Hope API is CORS-enabled, no auth required).
 
-The only configuration is in `next.config.ts`:
+The only local configuration needed is in `next.config.ts`:
 
 ```ts
 allowedDevOrigins: ["192.168.1.105", "192.168.0.41"]
 ```
 
-Update these with your local network IP when testing on a mobile device on the same Wi-Fi.
+Update with your local network IP when testing on a mobile device on the same Wi-Fi.
 
 To optimize images (convert JPGs to WebP):
 
@@ -419,30 +435,119 @@ All API calls go to **Hope API** (`uz-ibe.hopenapi.com`) — Property ID `506781
 | Room prices | None (fetched fresh) | — |
 | Availability calendar | Per month view | Component state |
 | Reviews & ratings | 1 hour TTL | `localStorage` |
-| Language preference | Permanent | `localStorage` |
 | Welcome popup shown | Per session | `sessionStorage` |
 
 ---
 
 ## Internationalization
 
-Three languages supported: **English**, **Russian**, **Uzbek**.
+Three locales: **Uzbek** (`uz`, default) · **Russian** (`ru`) · **English** (`en`).
 
-Translation files are in `/new-translations/`:
+### URL structure
 
 ```
-new-translations/
-├── en.json
-├── ru.json
-└── uz.json
+safirhotel.uz/uz/rooms   ← Uzbek
+safirhotel.uz/ru/rooms   ← Russian
+safirhotel.uz/en/rooms   ← English
 ```
 
-Implemented with **next-intl** (`NextIntlClientProvider`) and a **Zustand** language store persisted to `localStorage`. The language selector is in the Navbar and MobileSidebar.
+`localePrefix: "always"` — every locale has an explicit prefix. Visiting `/` redirects to `/uz`.
 
-To add a new translation key:
-1. Add the key to all three JSON files
-2. Use `useTranslations("Namespace")` in the component
+### Key files
+
+| File | Purpose |
+|------|---------|
+| `src/i18n/routing.ts` | `defineRouting` — locales list, defaultLocale, localePrefix |
+| `src/i18n/request.ts` | `getRequestConfig` — static message imports (required for Turbopack) |
+| `src/i18n/navigation.ts` | `createNavigation` — locale-aware `Link`, `useRouter`, `usePathname` |
+| `middleware.ts` | `createMiddleware(routing)` — handles locale prefix on all requests |
+
+### Translation files
+
+Messages live in `/new-translations/*.json`. Namespaces:
+
+```
+Navbar · Hero · Booking · About · Location · ImageBanner · Gallery
+Welcome · GalleryPage · Recommendations · AboutPage · RoomsPage
+NewsPage · Gastrobar · Spa · Meetings · GeneralServices · Services
+Footer · ReviewsWidget · Common · ReviewsPage · NotFound · Meta
+```
+
+The `Meta` namespace holds locale-specific SEO titles and descriptions for every page.
+
+### Adding a translation key
+
+1. Add the key to `en.json`, `ru.json`, and `uz.json`
+2. Use `useTranslations("Namespace")` in a client component, or `getTranslations({ locale, namespace })` in `generateMetadata` / server components
 3. Access with `t("key")`
+
+### Switching locale
+
+`LanguageSelector` uses `useRouter` and `usePathname` from `@/i18n/navigation`:
+
+```ts
+router.replace(pathname, { locale: newLocale });
+```
+
+This keeps the current path and swaps only the locale prefix.
+
+> **Important:** All internal `Link` components and `useRouter` imports must come from `@/i18n/navigation`, not `next/link` / `next/navigation`. The locale-aware wrappers automatically prepend the current locale to every href.
+
+---
+
+## SEO
+
+### Structured data
+
+A Hotel JSON-LD schema is injected in `[locale]/layout.tsx` on every page:
+
+- Name, address, geo coordinates, telephone, email
+- `starRating`, `aggregateRating` (4.8 / 120 reviews)
+- `checkinTime` / `checkoutTime`, `numberOfRooms` (63)
+- `amenityFeature`: Free Wi-Fi, Restaurant, Spa, Indoor Pool, Fitness Center, Conference Rooms, Parking
+- `currenciesAccepted`, `paymentAccepted`
+
+### Hreflang & canonical
+
+`src/lib/seo.ts` exports `buildAlternates(path, locale)` used in every page's `generateMetadata`:
+
+```ts
+alternates: {
+  canonical: "https://safirhotel.uz/ru/rooms",
+  languages: {
+    uz: "https://safirhotel.uz/uz/rooms",
+    ru: "https://safirhotel.uz/ru/rooms",
+    en: "https://safirhotel.uz/en/rooms",
+    "x-default": "https://safirhotel.uz/uz/rooms",
+  }
+}
+```
+
+### Translated metadata
+
+Every page uses `getTranslations({ locale, namespace: "Meta" })` in `generateMetadata` so Google indexes each locale URL with its native-language title and description.
+
+### Sitemap
+
+`src/app/sitemap.ts` generates all routes × 3 locales (45 static URLs + news articles × 3).
+Submit at: Google Search Console → Sitemaps → `sitemap.xml`.
+
+### robots.txt
+
+`src/app/robots.ts` serves `GET /robots.txt`:
+
+```
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Sitemap: https://safirhotel.uz/sitemap.xml
+Host: https://safirhotel.uz
+```
+
+### Domain
+
+Production domain is `safirhotel.uz` (non-www). `www.safirhotel.uz` is configured as a redirect in Vercel settings.
 
 ---
 
@@ -465,10 +570,12 @@ Typography: **Cormorant Garamond** (serif, headings) + **Jost** (sans-serif, UI)
 
 ## Features
 
+- URL-based i18n routing — `/uz`, `/ru`, `/en` with automatic locale detection
 - Fixed navbar with scroll effect, backdrop blur, and Services dropdown
 - Slide-in mobile sidebar with expandable submenus
+- Language selector (flag + code) — switches locale while preserving current path
 - Full-viewport hero with animated particles and ambient orbs
-- Integrated booking form (date picker, guest picker) connected to Hope API
+- Real-time reviews widget in hero (rating badge linking to `/reviews`)
 - Dynamic room pricing (fetched from API, discount detection)
 - Availability calendar with forbidden date highlighting
 - Swiper.js carousels (gallery, image banner) — responsive breakpoints
@@ -477,13 +584,15 @@ Typography: **Cormorant Garamond** (serif, headings) + **Jost** (sans-serif, UI)
 - Service enquiry popup with form validation and mailto integration
 - Booking engine via Hope API iframe
 - Real-time reviews and ratings from Hope reputation API (1-hour cache)
-- Three-language support (EN / RU / UZ) with Zustand persistence
-- Smooth scrolling via Lenis with anchor link offset
-- Google Maps embed with custom hotel overlay
+- Interactive Leaflet map with hotel popup card
 - Sticky booking bar on scroll
 - Floating Book Now button (mobile only)
-- JSON-LD Hotel structured data for Google rich results
-- Dynamic sitemap (`/sitemap.xml`) covering all 18 routes
+- Hotel JSON-LD structured data for Google rich results
+- Translated metadata (title + description) per locale for all pages
+- Hreflang alternate links on every page
+- Dynamic sitemap covering all routes × 3 locales
+- `robots.txt` via Next.js route handler
 - HTTP security headers (X-Frame-Options, HSTS, nosniff, Referrer-Policy)
+- Developer credit in footer linking to [@botirjon_sh](https://t.me/botirjon_sh)
 - Fully responsive for all screen sizes
 - WebP image optimization with Sharp
