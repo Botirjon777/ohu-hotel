@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
+import { headers } from "next/headers";
 import { routing } from "@/i18n/routing";
 import en from "../../../new-translations/en.json";
 import ru from "../../../new-translations/ru.json";
@@ -63,36 +64,62 @@ const jsonLd = {
   ],
 };
 
-export const metadata: Metadata = {
-  title: {
-    default: "Safir Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
-    template: "%s | Safir Hotel Fergana",
-  },
-  description:
-    "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to.",
-  keywords: [
-    "safir hotel",
-    "safir hotel fergana",
-    "hotel fergana",
-    "fergana hotel",
-    "mehmonxona fargona",
-    "fargona mehmonxona",
-    "гостиница фергана",
-    "фергана гостиница",
-    "safir mehmonxonasi",
-    "best hotel in fergana",
-    "luxury accommodation fergana",
-    "гостиница в фергане",
-    "отель фергана",
-  ],
-  authors: [{ name: "Safir Hotel" }],
-  creator: "Safir Hotel",
-  publisher: "Safir Hotel",
-  openGraph: {
-    type: "website",
-    siteName: "Safir Hotel Fergana",
-  },
-};
+const BASE = "https://safirhotel.uz";
+
+/** Strip a leading locale segment so we get the locale-agnostic path (e.g. "/about", "" for home). */
+function getPathWithoutLocale(pathname: string) {
+  const segments = pathname.split("/").filter(Boolean);
+  if (segments.length > 0 && hasLocale(routing.locales, segments[0])) {
+    segments.shift();
+  }
+  return segments.length > 0 ? `/${segments.join("/")}` : "";
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  const headersList = await headers();
+  const pathname = headersList.get("x-pathname") ?? "/";
+  const path = getPathWithoutLocale(pathname);
+
+  return {
+    metadataBase: new URL(BASE),
+    title: {
+      default: "Safir Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
+      template: "%s | Safir Hotel Fergana",
+    },
+    description:
+      "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to.",
+    keywords: [
+      "safir hotel",
+      "safir hotel fergana",
+      "hotel fergana",
+      "fergana hotel",
+      "mehmonxona fargona",
+      "fargona mehmonxona",
+      "гостиница фергана",
+      "фергана гостиница",
+      "safir mehmonxonasi",
+      "best hotel in fergana",
+      "luxury accommodation fergana",
+      "гостиница в фергане",
+      "отель фергана",
+    ],
+    authors: [{ name: "Safir Hotel" }],
+    creator: "Safir Hotel",
+    publisher: "Safir Hotel",
+    alternates: {
+      languages: {
+        uz: `${BASE}/uz${path}`,
+        ru: `${BASE}/ru${path}`,
+        en: `${BASE}/en${path}`,
+        "x-default": `${BASE}/ru${path}`,
+      },
+    },
+    openGraph: {
+      type: "website",
+      siteName: "Safir Hotel Fergana",
+    },
+  };
+}
 
 export default async function LocaleLayout({
   children,

@@ -3,8 +3,8 @@ import { Hero } from "./components/Hero";
 import { Navbar } from "@/components/layout/Navbar";
 import { MobileSidebar } from "@/components/layout/MobileSidebar";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
+import { ImageBanner } from "./components/ImageBanner";
 
-const ImageBanner = dynamic(() => import("./components/ImageBanner").then(m => ({ default: m.ImageBanner })));
 const Recommendations = dynamic(() => import("./components/Recommendations").then(m => ({ default: m.Recommendations })));
 const About = dynamic(() => import("./components/About").then(m => ({ default: m.About })));
 const Gallery = dynamic(() => import("./components/Gallery").then(m => ({ default: m.Gallery })));

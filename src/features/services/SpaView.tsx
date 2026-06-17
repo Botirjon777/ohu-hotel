@@ -5,7 +5,7 @@ import { MobileSidebar } from "@/components/layout/MobileSidebar";
 
 import { Footer } from "@/components/layout/Footer";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 
 import { FiArrowLeft } from "react-icons/fi";
 import { Link } from "@/i18n/navigation";
@@ -54,7 +54,7 @@ export default function SpaView() {
             </p>
           </div>
           <div className="relative aspect-4/3 overflow-hidden animate-[fadeUp_0.8s_ease-out_forwards]">
-            <Image
+            <ResponsiveImage
               src="/images/hotel/general/pool.webp"
               alt={t("poolTitle")}
               fill
@@ -71,7 +71,7 @@ export default function SpaView() {
           <div className="grid grid-cols-2 grid-rows-2 gap-3 aspect-square w-full relative animate-[fadeUp_0.8s_ease-out_forwards]">
             {/* Main large image */}
             <div className="relative col-span-1 row-span-2 overflow-hidden group">
-              <Image
+              <ResponsiveImage
                 src="/images/hotel/fitnes/1.webp"
                 alt={`${t("fitnessTitle")} 1`}
                 fill
@@ -81,7 +81,7 @@ export default function SpaView() {
             </div>
             {/* Top right image */}
             <div className="relative col-span-1 overflow-hidden group">
-              <Image
+              <ResponsiveImage
                 src="/images/hotel/fitnes/2.webp"
                 alt={`${t("fitnessTitle")} 2`}
                 fill
@@ -91,7 +91,7 @@ export default function SpaView() {
             </div>
             {/* Bottom right image */}
             <div className="relative col-span-1 overflow-hidden group">
-              <Image
+              <ResponsiveImage
                 src="/images/hotel/fitnes/3.webp"
                 alt={`${t("fitnessTitle")} 3`}
                 fill

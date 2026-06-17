@@ -4,7 +4,7 @@ import { MobileSidebar } from "@/components/layout/MobileSidebar";
 
 import { Footer } from "@/components/layout/Footer";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { roomCategories } from "@/lib/data";
 import { FiWifi, FiArrowRight, FiArrowLeft } from "react-icons/fi";
 import { LuBath, LuBed, LuWind } from "react-icons/lu";
@@ -67,7 +67,7 @@ export default function RoomsView() {
             {/* Image Section */}
             {room.mainImage && (
               <div className="w-full md:w-[320px] shrink-0 aspect-video md:aspect-auto relative group overflow-hidden">
-                <Image
+                <ResponsiveImage
                   src={room.mainImage}
                   alt={room.label}
                   fill

@@ -4,7 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Autoplay } from "swiper/modules";
 import { roomCategories } from "@/lib/data";
 import { usePopup } from "@/lib/PopupContext";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import type { Swiper as SwiperType } from "swiper";
@@ -65,7 +65,7 @@ export function Gallery() {
                 onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") handleOpenGallery(item.images || []); }}
               >
                 {item.mainImage && (
-                  <Image
+                  <ResponsiveImage
                     src={item.mainImage}
                     alt={item.label}
                     fill

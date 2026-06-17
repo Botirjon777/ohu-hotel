@@ -1,7 +1,7 @@
 "use client";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, EffectFade, Navigation } from "swiper/modules";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { useTranslations } from "next-intl";
 import { usePopup } from "@/lib/PopupContext";
 import { FiArrowRight } from "react-icons/fi";
@@ -78,7 +78,7 @@ export function Recommendations() {
                     >
                       {(room.images || []).map((img, i) => (
                         <SwiperSlide key={i} className="h-full">
-                          <Image
+                          <ResponsiveImage
                             src={img}
                             alt={room.label}
                             fill

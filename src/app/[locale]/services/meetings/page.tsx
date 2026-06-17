@@ -29,7 +29,7 @@ export async function generateMetadata({
       url: `https://safirhotel.uz/${locale}/services/meetings`,
       images: [
         {
-          url: "/images/hotel/conference-rooms/52-person/1.jpg",
+          url: "/images/hotel/conference-rooms/52-person/1.webp",
           width: 1200,
           height: 630,
           alt: "Safir Hotel conference hall and meeting rooms, Fergana",
@@ -40,7 +40,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("meetingsTitle"),
       description: t("meetingsDesc"),
-      images: ["/images/hotel/conference-rooms/52-person/1.jpg"],
+      images: ["/images/hotel/conference-rooms/52-person/1.webp"],
     },
     alternates: buildAlternates("/services/meetings", locale),
   };

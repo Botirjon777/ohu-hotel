@@ -37,5 +37,18 @@ export async function generateMetadata({
 }
 
 export default function Home() {
-  return <HomeView />;
+  return (
+    <>
+      {/* Preload the LCP hero image so the browser fetches it before the
+          dynamically-imported ImageBanner mounts. Homepage-only on purpose. */}
+      <link
+        rel="preload"
+        as="image"
+        href="/images/hotel/general/hotel-day.webp"
+        imageSrcSet="/images/hotel/general/hotel-day-mobile.webp 768w, /images/hotel/general/hotel-day.webp 1920w"
+        imageSizes="(max-width: 768px) 768px, 1920px"
+      />
+      <HomeView />
+    </>
+  );
 }

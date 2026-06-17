@@ -47,7 +47,7 @@ export default function GeneralServicesView() {
     {
       title: t("meetingsTitle"),
       desc: t("meetingsDesc"),
-      image: "/images/hotel/conference-rooms/22-person/1.jpg",
+      image: "/images/hotel/conference-rooms/22-person/1.webp",
       link: "/services/meetings",
     },
     {

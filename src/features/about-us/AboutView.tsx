@@ -5,7 +5,7 @@ import { MobileSidebar } from "@/components/layout/MobileSidebar";
 
 import { Footer } from "@/components/layout/Footer";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import {
   FiClock,
   FiInfo,
@@ -52,8 +52,8 @@ export default function AboutView() {
       <section className="pt-20 pb-5 px-5 max-w-[1200px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-10 items-center bg-white p-2.5 md:p-5 shadow-[0_20px_80px_rgba(0,0,0,0.05)] rounded-sm -mt-32 relative z-20 border border-sand/20">
           <div className="relative w-full overflow-hidden rounded-sm aspect-[4/3] lg:aspect-square max-h-[320px]">
-            <Image
-              src="/images/hotel/rooms/lux/king/2.jpg"
+            <ResponsiveImage
+              src="/images/hotel/rooms/lux/king/2.webp"
               alt="Safir Hotel Interior"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"

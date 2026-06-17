@@ -7,7 +7,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import { LiaTimesSolid } from "react-icons/lia";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { useEffect, useState } from "react";
 import type { Swiper as SwiperType } from "swiper";
 import { SwiperNavButtons } from "@/components/ui/SwiperNavButtons";
@@ -45,7 +45,7 @@ export default function GalleryPopup() {
           {galleryImages.map((src, i) => (
             <SwiperSlide key={i} className="flex items-center justify-center">
               <div className="relative w-full h-full flex items-center justify-center">
-                <Image
+                <ResponsiveImage
                   src={src}
                   alt={`Room image ${i + 1}`}
                   fill

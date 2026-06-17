@@ -4,7 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import {
   MdOutlineBreakfastDining,
   MdOutlineRestaurant,
@@ -79,7 +79,7 @@ function BannerImage({ img, priority }: { img: { src: string; alt: string; id: s
           <div className="w-10 h-10 border-2 border-gold/20 border-t-gold rounded-full animate-spin"></div>
         </div>
       )}
-      <Image
+      <ResponsiveImage
         src={img.src}
         alt={img.alt}
         fill
@@ -87,7 +87,8 @@ function BannerImage({ img, priority }: { img: { src: string; alt: string; id: s
           loading ? "opacity-0" : "opacity-100"
         }`}
         priority={priority}
-        sizes="100vw"
+        quality={75}
+        sizes="(max-width: 768px) 100vw, 100vw"
         onLoad={() => setLoading(false)}
       />
     </div>

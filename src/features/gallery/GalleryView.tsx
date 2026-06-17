@@ -10,7 +10,7 @@ import { Footer } from "@/components/layout/Footer";
 import { roomCategories, generalGallery } from "@/lib/data";
 import { usePopup } from "@/lib/PopupContext";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
 export default function GalleryView() {
@@ -169,7 +169,7 @@ export default function GalleryView() {
                             className="group relative aspect-square cursor-pointer overflow-hidden bg-text-dark"
                             onClick={() => handleOpenGallery(section.images)}
                           >
-                            <Image
+                            <ResponsiveImage
                               src={src}
                               alt={section.title}
                               fill

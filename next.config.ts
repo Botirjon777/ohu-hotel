@@ -27,6 +27,8 @@ const nextConfig: NextConfig = {
       { source: "/ru-ru/:path*", destination: "/ru/:path*", permanent: true },
       { source: "/en-gb", destination: "/en", permanent: true },
       { source: "/en-gb/:path*", destination: "/en/:path*", permanent: true },
+      { source: "/en-gb/guest-account", destination: "/en", permanent: true },
+      { source: "/:lang/guest-account", destination: "/:lang", permanent: true },
     ];
   },
   async headers() {

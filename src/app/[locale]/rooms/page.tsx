@@ -19,7 +19,7 @@ export async function generateMetadata({
       url: `https://safirhotel.uz/${locale}/rooms`,
       images: [
         {
-          url: "/images/hotel/rooms/lux/king/2.jpg",
+          url: "/images/hotel/rooms/lux/king/2.webp",
           width: 1200,
           height: 630,
           alt: "Deluxe King Room at Safir Hotel, Fergana",
@@ -30,7 +30,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("roomsTitle"),
       description: t("roomsDesc"),
-      images: ["/images/hotel/rooms/lux/king/2.jpg"],
+      images: ["/images/hotel/rooms/lux/king/2.webp"],
     },
     alternates: buildAlternates("/rooms", locale),
   };

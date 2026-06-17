@@ -5,7 +5,7 @@ import { MobileSidebar } from "@/components/layout/MobileSidebar";
 
 import { Footer } from "@/components/layout/Footer";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { FiArrowLeft } from "react-icons/fi";
 import { Link } from "@/i18n/navigation";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
@@ -45,7 +45,7 @@ export default function GastrobarView() {
       <section className="py-5 px-5 max-w-[1200px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-center">
           <div className="relative aspect-4/3 overflow-hidden animate-[fadeUp_0.8s_ease-out_forwards]">
-            <Image
+            <ResponsiveImage
               src="/images/hotel/general/breakfast.webp"
               alt={t("breakfastTitle")}
               fill
@@ -84,7 +84,7 @@ export default function GastrobarView() {
             </div>
           </div>
           <div className="order-1 lg:order-2 relative aspect-square overflow-hidden animate-[fadeUp_0.8s_ease-out_forwards]">
-            <Image
+            <ResponsiveImage
               src="/images/hotel/general/restaurant.webp"
               alt="Restaurant"
               fill
@@ -99,7 +99,7 @@ export default function GastrobarView() {
       <section className="py-5 px-5 max-w-[1200px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           <div className="relative aspect-video overflow-hidden">
-            <Image
+            <ResponsiveImage
               src="/images/hotel/general/restaurant-2.webp"
               alt="Gastrobar Interior"
               fill
@@ -108,7 +108,7 @@ export default function GastrobarView() {
             />
           </div>
           <div className="relative aspect-video overflow-hidden">
-            <Image
+            <ResponsiveImage
               src="/images/hotel/general/reception-2.webp"
               alt="Bar Service"
               fill

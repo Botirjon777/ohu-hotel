@@ -3,7 +3,7 @@
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { stats } from "@/lib/data";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 import { Link } from "@/i18n/navigation";
 
 export function About() {
@@ -58,8 +58,8 @@ export function About() {
           {/* Right: Image — hidden on mobile */}
           <div className="hidden lg:block flex-shrink-0 w-[420px] xl:w-[480px]">
             <div className="w-full aspect-4/5 relative overflow-hidden">
-              <Image
-                src="/images/slides/1.jpg"
+              <ResponsiveImage
+                src="/images/slides/1.webp"
                 alt="Safir Hotel Atmosphere"
                 fill
                 className="object-cover"

@@ -5,7 +5,7 @@ import { MobileSidebar } from "@/components/layout/MobileSidebar";
 
 import { Footer } from "@/components/layout/Footer";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 
 import { FiArrowLeft } from "react-icons/fi";
 import { Link } from "@/i18n/navigation";
@@ -19,17 +19,17 @@ export default function MeetingsView() {
     {
       name: t("rooms.executiveSuite"),
       capacity: "22",
-      image: "/images/hotel/conference-rooms/22-person/1.jpg",
+      image: "/images/hotel/conference-rooms/22-person/1.webp",
     },
     {
       name: t("rooms.boardroom"),
       capacity: "32",
-      image: "/images/hotel/conference-rooms/32-person/1.jpg",
+      image: "/images/hotel/conference-rooms/32-person/1.webp",
     },
     {
       name: t("rooms.grandHall"),
       capacity: "52",
-      image: "/images/hotel/conference-rooms/52-person/1.jpg",
+      image: "/images/hotel/conference-rooms/52-person/1.webp",
     },
   ];
 
@@ -76,7 +76,7 @@ export default function MeetingsView() {
           {rooms.map((room, i) => (
             <div key={i} className="group cursor-pointer">
               <div className="relative aspect-4/5 overflow-hidden mb-5">
-                <Image
+                <ResponsiveImage
                   src={room.image}
                   alt={room.name}
                   fill

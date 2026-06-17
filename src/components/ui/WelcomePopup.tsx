@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { useEffect, useState, useCallback } from "react";
 import { Button } from "./Button";
 import { useRouter } from "next/navigation";
-import Image from "next/image";
+import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 
 const STORAGE_KEY = "welcome-popup-shown-at";
 const TTL_DAYS = 7;
@@ -76,7 +76,7 @@ export function WelcomePopup() {
       >
         {/* Background Image */}
         <div className="absolute inset-0 z-0">
-          <Image
+          <ResponsiveImage
             src="/images/hotel/general/reception.webp"
             alt="Welcome to Safir Hotel"
             fill
