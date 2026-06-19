@@ -129,10 +129,11 @@
   "Welcome": {
     "title": "Xush Kelibsiz!",
     "subtitle": "Farg'onada qulaylik va sifatli xizmat",
-    "offer": "To'g'ridan-to'g'ri band qiling — bepul erta kirish",
-    "description": "Safir mehmonxonasi qulay jihozlangan xonalar, e'tiborli xodimlar hamda yoqimli dam olish uchun zarur bo'lgan barcha narsalarni taklif etadi.",
+    "offer": "Faqat rasmiy saytda maxsus taklif",
+    "description": "Rasmiy saytimizdan to'g'ridan-to'g'ri band qiling va darhol <b>10%</b> tejang. Bepul ro'yxatdan o'ting va <b>19% gacha</b> tejang — eng yaxshi narxlar faqat shu yerda.",
+    "disclaimer": "Chegirma saytda band qilishda avtomatik qo'llaniladi.",
     "explore": "Mehmonxonani Ko'rish",
-    "book": "Band Qilish"
+    "book": "Tejab Band Qilish"
   },
   "GalleryPage": {
     "title": "Galereya",
@@ -542,7 +543,7 @@
   },
   "Meta": {
     "homeTitle": "Safir Hotel Farg'ona — Farg'ona shahridagi zamonaviy mehmonxona",
-    "homeDesc": "Farg'ona markazidagi Safir Hotelda haqiqiy mehmon kutish, premium xonalar va yuqori darajali xizmatdan bahramand bo'ling. Isitilgan bassein, gastrobar va qulay joylashuv.",
+    "homeDesc": "Farg'ona markazidagi Safir Hotelda haqiqiy mehmon kutish, premium xonalar va zamonaviy qulaylik. To'g'ridan-to'g'ri band qiling va 19% gacha tejang — isitilgan bassein, gastrobar va qulay joylashuv.",
     "aboutTitle": "Biz haqimizda — Safir Hotel Farg'ona",
     "aboutDesc": "Safir Hotel Farg'ona haqida ko'proq bilib oling: mehmondo'stlik standartlari, kirish-chiqish siyosati va joylashuv.",
     "roomsTitle": "Xonalar va lyukslar — Safir Hotel Farg'ona",
@@ -557,8 +558,8 @@
     "spaDesc": "Safir Hotel Farg'onadagi zamonaviy fitnes markazi va an'anaviy hammom-SPAda dam oling va kuchingizni tiklang.",
     "meetingsTitle": "Konferenslar va tadbirlar — Safir Hotel Farg'ona",
     "meetingsDesc": "Safir Hotel Farg'onadagi zamonaviy konferens-zallar va har qanday tadbir uchun professional maydonlarni band qiling.",
-    "bookingTitle": "Xona band qilish — Safir Hotel Farg'ona",
-    "bookingDesc": "Safir Hotel Farg'onadagi rasmiy saytda xona band qiling. Eng yaxshi narxlar kafolatlanadi.",
+    "bookingTitle": "To'g'ridan-to'g'ri band qiling va 19% gacha tejang — Safir Hotel Farg'ona",
+    "bookingDesc": "Safir Hotel Farg'onaning rasmiy saytida band qiling va darhol 10% tejang — ro'yxatdan o'tib 19% gacha tejang. Eng yaxshi to'g'ridan-to'g'ri narxlar.",
     "contactsTitle": "Aloqa — Safir Hotel Farg'ona",
     "contactsDesc": "Manzil: Moturudiy ko'chasi 30V/2, Farg'ona. Tel: +998 94 559 00 77. Kirish 14:00, chiqish 12:00.",
     "reviewsTitle": "Mehmonlar sharhlari — Safir Hotel Farg'ona",
