@@ -5,7 +5,6 @@ import { useTranslations } from "next-intl";
 import { useEffect, useState, useCallback } from "react";
 import { Button } from "./Button";
 import { useRouter } from "next/navigation";
-import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 
 const STORAGE_KEY = "welcome-popup-shown-at";
 const TTL_DAYS = 7;
@@ -74,18 +73,8 @@ export function WelcomePopup() {
         className={`relative bg-[#1a1108] overflow-hidden w-full h-full md:h-auto md:max-w-[520px] md:mx-4 md:rounded-sm ${isClosing ? "animate-modal-out" : "animate-modal-in"}`}
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Background Image */}
-        <div className="absolute inset-0 z-0">
-          <ResponsiveImage
-            src="/images/hotel/general/reception.webp"
-            alt="Welcome to Safir Hotel"
-            fill
-            sizes="(max-width: 768px) 100vw, 520px"
-            className="object-cover opacity-50"
-            priority
-          />
-          <div className="absolute inset-0 bg-linear-to-b from-[#1a1108]/95 via-[#1a1108]/60 to-[#1a1108]/95" />
-        </div>
+        {/* Background */}
+        <div className="absolute inset-0 z-0 bg-linear-to-b from-[#1a1108] via-[#241608] to-[#1a1108]" />
 
         {/* Close Button */}
         <button
@@ -109,13 +98,18 @@ export function WelcomePopup() {
             </div>
             <div className="px-5 pb-10 md:px-10 md:pb-10">
               {/* Offer banner */}
-              <div className="mb-5 py-2 px-3 border border-gold/40 bg-gold/10 text-center">
+              <div className="mb-4 py-2 px-3 border border-gold/40 bg-gold/10 text-center">
                 <p className="text-gold text-[11px] tracking-[0.5px] uppercase font-medium">
                   {t("offer")}
                 </p>
               </div>
-              <p className="text-cream/90 text-[15px] leading-[1.8] font-light text-center mb-7 drop-shadow-md">
-                {t("description")}
+              <p className="text-cream/90 text-[15px] leading-[1.8] font-light text-center mb-3 drop-shadow-md">
+                {t.rich("description", {
+                  b: (chunks) => <span className="text-gold font-medium">{chunks}</span>,
+                })}
+              </p>
+              <p className="text-cream/55 text-[11px] leading-snug font-light text-center mb-6">
+                {t("disclaimer")}
               </p>
               <div className="flex flex-col md:flex-row gap-3">
                 <Button
