@@ -534,7 +534,10 @@
     "onSource": "on {source}",
     "showOriginal": "Show original",
     "showTranslation": "Show translation",
-    "reviewResponse": "Review response:"
+    "reviewResponse": "Review response:",
+    "writeReviewTitle": "Enjoyed Your Stay?",
+    "writeReviewDesc": "Share your experience and help future guests choose Safir Hotel. Leave a review on your favorite platform.",
+    "writeReviewAction": "Write a review"
   },
   "NotFound": {
     "title": "Page not found",
@@ -563,7 +566,7 @@
     "contactsTitle": "Contacts — Safir Hotel Fergana",
     "contactsDesc": "Safir Hotel Fergana address: Moturudiy ko'chasi 30V/2, Fergana. Phone: +998 94 559 00 77. Check-in from 14:00, check-out by 12:00.",
     "reviewsTitle": "Guest Reviews & Ratings — Safir Hotel Fergana",
-    "reviewsDesc": "Read verified guest reviews for Safir Hotel Fergana. Ratings for staff service, cleanliness, location, comfort, and value.",
+    "reviewsDesc": "Read verified guest reviews for Safir Hotel Fergana — ratings for service, cleanliness, location, comfort, and value. Share your own experience on Google Maps, Yandex Maps, or Tripadvisor.",
     "newsTitle": "News & Events — Safir Hotel Fergana",
     "newsDesc": "Latest news, achievements, and announcements from Safir Hotel Fergana."
   }

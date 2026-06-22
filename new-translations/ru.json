@@ -534,7 +534,10 @@
     "onSource": "на {source}",
     "showOriginal": "Показать оригинал",
     "showTranslation": "Показать перевод",
-    "reviewResponse": "Ответ на отзыв:"
+    "reviewResponse": "Ответ на отзыв:",
+    "writeReviewTitle": "Понравилось пребывание?",
+    "writeReviewDesc": "Поделитесь впечатлениями и помогите будущим гостям выбрать Safir Hotel. Оставьте отзыв на удобной для вас платформе.",
+    "writeReviewAction": "Написать отзыв"
   },
   "NotFound": {
     "title": "Страница не найдена",
@@ -563,7 +566,7 @@
     "contactsTitle": "Контакты — Safir Hotel Fergana",
     "contactsDesc": "Адрес: ул. Мотурудий 30В/2, Фергана. Тел: +998 94 559 00 77. Заезд с 14:00, выезд до 12:00.",
     "reviewsTitle": "Отзывы гостей — Safir Hotel Fergana",
-    "reviewsDesc": "Читайте реальные отзывы гостей Safir Hotel Fergana: сервис, чистота, расположение, комфорт.",
+    "reviewsDesc": "Читайте реальные отзывы гостей Safir Hotel Fergana: сервис, чистота, расположение, комфорт. Оставьте свой отзыв в Google Maps, Яндекс Картах или Tripadvisor.",
     "newsTitle": "Новости — Safir Hotel Fergana",
     "newsDesc": "Последние новости, достижения и объявления Safir Hotel Fergana."
   }

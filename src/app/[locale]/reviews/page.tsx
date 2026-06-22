@@ -36,6 +36,34 @@ export async function generateMetadata({
   };
 }
 
+const reviewsJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  name: "Safir Hotel Fergana",
+  url: "https://safirhotel.uz/reviews",
+  image: "https://safirhotel.uz/images/hotel/general/hotel-day.webp",
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.8",
+    reviewCount: "120",
+    bestRating: "5",
+  },
+  // Review profiles where guests can read and write reviews
+  sameAs: [
+    "https://www.google.com/maps/place//data=!4m3!3m2!1s0x38bb8500207fb19b:0xaf46b23a21e55fb5!12e1",
+    "https://yandex.uz/maps/org/safir_hotel/126362646807/",
+    "https://www.tripadvisor.com/Hotel_Review-g788138-d28863252-Safir_Hotel-Fergana_Fergana_Province.html",
+  ],
+};
+
 export default function ReviewsPage() {
-  return <ReviewsView />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewsJsonLd) }}
+      />
+      <ReviewsView />
+    </>
+  );
 }

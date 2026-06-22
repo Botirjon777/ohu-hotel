@@ -534,7 +534,10 @@
     "onSource": "{source} platformasida",
     "showOriginal": "Asl nusxani ko'rsatish",
     "showTranslation": "Tarjimani ko'rsatish",
-    "reviewResponse": "Sharhga javob:"
+    "reviewResponse": "Sharhga javob:",
+    "writeReviewTitle": "Dam olishingiz yoqdimi?",
+    "writeReviewDesc": "Taassurotlaringiz bilan o'rtoqlashing va kelajakdagi mehmonlarga Safir Hotelni tanlashda yordam bering. O'zingizga qulay platformada sharh qoldiring.",
+    "writeReviewAction": "Sharh qoldirish"
   },
   "NotFound": {
     "title": "Sahifa topilmadi",
@@ -563,7 +566,7 @@
     "contactsTitle": "Aloqa — Safir Hotel Farg'ona",
     "contactsDesc": "Manzil: Moturudiy ko'chasi 30V/2, Farg'ona. Tel: +998 94 559 00 77. Kirish 14:00, chiqish 12:00.",
     "reviewsTitle": "Mehmonlar sharhlari — Safir Hotel Farg'ona",
-    "reviewsDesc": "Safir Hotel Farg'onada tunagan mehmonlarning haqiqiy sharhlarini o'qing: xizmat, tozalik, joylashuv va qulaylik.",
+    "reviewsDesc": "Safir Hotel Farg'onada tunagan mehmonlarning haqiqiy sharhlarini o'qing: xizmat, tozalik, joylashuv va qulaylik. O'z sharhingizni Google Maps, Yandex Xarita yoki Tripadvisor'da qoldiring.",
     "newsTitle": "Yangiliklar — Safir Hotel Farg'ona",
     "newsDesc": "Safir Hotel Farg'onaning eng so'nggi yangiliklari, yutuqlari va e'lonlari."
   }

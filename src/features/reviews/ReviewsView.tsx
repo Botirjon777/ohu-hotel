@@ -6,6 +6,8 @@ import { Footer } from "@/components/layout/Footer";
 import { useDetailedReviews, useRateSummary, Review, RateSummary } from "@/hooks/useReviews";
 import { useLocale, useTranslations } from "next-intl";
 import { FiChevronDown, FiArrowLeft } from "react-icons/fi";
+import { SiGooglemaps, SiTripadvisor } from "react-icons/si";
+import { FaYandex } from "react-icons/fa";
 import { ReviewCard } from "./ReviewCard";
 import { Link } from "@/i18n/navigation";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
@@ -106,6 +108,8 @@ export default function ReviewsView() {
       </section>
 
       <BeSearchForm />
+
+      <WriteReviewCTA />
 
       <section className="py-5 px-5 max-w-[1200px] mx-auto min-h-[70vh]">
 
@@ -300,6 +304,71 @@ export default function ReviewsView() {
 
       <Footer />
     </main>
+  );
+}
+
+function WriteReviewCTA() {
+  const t = useTranslations("ReviewsPage");
+
+  const platforms = [
+    {
+      name: "Google Maps",
+      href: "https://www.google.com/maps/place//data=!4m3!3m2!1s0x38bb8500207fb19b:0xaf46b23a21e55fb5!12e1?source=g.page.m._&laa=merchant-review-solicitation",
+      Icon: SiGooglemaps,
+      color: "#4285F4",
+    },
+    {
+      name: "Yandex Maps",
+      href: "https://yandex.uz/maps/org/safir_hotel/126362646807/reviews/?ll=71.786746%2C40.368405&z=17",
+      Icon: FaYandex,
+      color: "#FC3F1D",
+    },
+    {
+      name: "Tripadvisor",
+      href: "https://www.tripadvisor.com/UserReviewEdit-g788138-d28863252-Safir_Hotel-Fergana_Fergana_Province.html",
+      Icon: SiTripadvisor,
+      color: "#34E0A1",
+    },
+  ];
+
+  return (
+    <section className="px-5 pt-8 pb-2 max-w-[1200px] mx-auto">
+      <div className="bg-white border border-sand/30 rounded-lg p-6 md:p-8 shadow-[0_4px_20px_rgba(176,113,55,0.03)]">
+        <div className="text-center mb-6">
+          <h2 className="font-cormorant text-3xl md:text-4xl text-gold font-light mb-2">
+            {t("writeReviewTitle")}
+          </h2>
+          <p className="font-jost text-text-mid/70 text-sm md:text-base max-w-2xl mx-auto">
+            {t("writeReviewDesc")}
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-4">
+          {platforms.map(({ name, href, Icon, color }) => (
+            <a
+              key={name}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center justify-center gap-3 bg-cream/40 border border-sand/30 rounded-lg px-4 py-4 hover:border-gold/50 hover:bg-cream/70 hover:-translate-y-0.5 transition-all duration-300 shadow-xs"
+            >
+              <Icon
+                className="w-7 h-7 shrink-0 transition-transform duration-300 group-hover:scale-110"
+                style={{ color }}
+              />
+              <span className="flex flex-col items-start leading-tight">
+                <span className="text-[9px] uppercase tracking-[2px] text-text-mid/50 font-medium">
+                  {t("writeReviewAction")}
+                </span>
+                <span className="text-sm md:text-base font-semibold text-text-dark">
+                  {name}
+                </span>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 
