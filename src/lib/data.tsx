@@ -123,16 +123,16 @@ export const roomCategories = [
       "/images/hotel/rooms/standart/1-room/2.webp",
     ],
   },
-  {
-    id: "apartment",
-    label: "Apartment",
-    hopenId: 5039999,
-    mainImage: "/images/hotel/rooms/lux/king/4.webp",
-    images: [
-      "/images/hotel/rooms/lux/king/4.webp",
-      "/images/hotel/rooms/lux/king/5.webp",
-    ],
-  },
+  // {
+  //   id: "apartment",
+  //   label: "Apartment",
+  //   hopenId: 5039999,
+  //   mainImage: "/images/hotel/rooms/lux/king/4.webp",
+  //   images: [
+  //     "/images/hotel/rooms/lux/king/4.webp",
+  //     "/images/hotel/rooms/lux/king/5.webp",
+  //   ],
+  // },
   {
     id: "conference",
     label: "Conference Hall",
