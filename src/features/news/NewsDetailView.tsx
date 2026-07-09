@@ -113,7 +113,7 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
               className="md:w-auto md:min-w-[180px]"
             >
               <FiArrowLeft className="mr-2 w-4 h-4" />
-              All News
+              {t("allNews")}
             </Button>
 
             {nextItem && (
@@ -124,10 +124,13 @@ export default function NewsDetailView({ id }: NewsDetailViewProps) {
                 fullWidth
                 className="md:w-auto md:min-w-[180px]"
               >
-                Next:{" "}
-                {nextItem.id.length > 15
-                  ? nextItem.id.substring(0, 15) + "..."
-                  : nextItem.id}
+                {t("next")}:{" "}
+                {(() => {
+                  const nextTitle = t(`items.${nextItem.id}.title`);
+                  return nextTitle.length > 15
+                    ? nextTitle.substring(0, 15) + "..."
+                    : nextTitle;
+                })()}
                 <FiArrowRight className="ml-2 w-4 h-4" />
               </Button>
             )}
