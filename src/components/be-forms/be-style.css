@@ -2,6 +2,7 @@
     width: 100%;
     max-width: 1200px;
     margin: 10px auto;
+    min-height: 800px;
 }
 
 #tl-booking-cart {
@@ -68,6 +69,7 @@
     max-width: 1260px;
     margin: 0 auto;
     padding: 0 30px;
+    min-height: 153px;
 }
 
 body:has(#be-booking-form) a[href="https://www.instagram.com/safir_hotell/"],
@@ -86,5 +88,10 @@ body:has(#be-booking-form) .scroll-to-top {
     #block-search.block-search--main {
         position: static;
         margin: 10px auto;
+    }
+    
+    .be-container {
+        min-height: 380px;
+        padding: 0 15px;
     }
 }
