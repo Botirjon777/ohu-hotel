@@ -88,7 +88,7 @@ function BannerImage({ img, priority }: { img: { src: string; alt: string; id: s
         }`}
         priority={priority}
         quality={75}
-        sizes="(max-width: 768px) 100vw, 100vw"
+        sizes="(max-width: 768px) 100vw, (max-width: 1440px) 100vw, 1920px"
         onLoad={() => setLoading(false)}
       />
     </div>

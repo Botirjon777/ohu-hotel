@@ -48,7 +48,7 @@ export default function LeafletHotelMap() {
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
       />
-      <Marker position={HOTEL_POSITION} icon={pinIcon} ref={markerRef}>
+      <Marker position={HOTEL_POSITION} icon={pinIcon} ref={markerRef} title="Safir Hotel Map Pin" alt="Safir Hotel Map Pin">
         <Popup className="hotel-map-popup" autoClose={false} closeOnClick={false}>
           <div className="w-[170px] sm:w-[220px]">
             <p className="text-sm sm:text-base text-text-dark font-medium m-0 pr-4">
