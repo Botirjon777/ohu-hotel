@@ -28,6 +28,7 @@ export function MobileSidebar() {
         <button
           className="absolute top-7 right-7 w-12 h-12 cursor-pointer flex items-center justify-center text-gold bg-transparent border-none hover:rotate-90 transition-transform duration-300"
           onClick={closeSidebar}
+          aria-label="Close sidebar"
         >
           <IoIosClose size={40} />
         </button>
@@ -57,6 +58,7 @@ export function MobileSidebar() {
                     <button
                       onClick={() => toggleSubMenu(link.label)}
                       className="p-2 text-gold hover:text-gold-dark transition-colors duration-300"
+                      aria-label="Toggle submenu"
                     >
                       <FiChevronDown
                         className={`w-6 h-6 transition-transform duration-500 ${isOpen ? "rotate-180" : ""}`}

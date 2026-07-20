@@ -13,6 +13,7 @@ export default function Logo({ className = "" }: { className?: string }) {
           fill
           className="object-contain"
           priority
+          fetchPriority="high"
           sizes="(max-width: 768px) 55px, 70px"
         />
       </div>

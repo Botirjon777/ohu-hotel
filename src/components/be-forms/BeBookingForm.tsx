@@ -29,6 +29,29 @@ export default function BeBookingForm() {
 
   useEffect(() => {
     bookingForm(window);
+
+    const observer = new MutationObserver((mutations) => {
+      mutations.forEach((mutation) => {
+        if (mutation.addedNodes.length) {
+          const container = document.getElementById("be-booking-form");
+          if (container) {
+            const iframes = container.getElementsByTagName("iframe");
+            for (let i = 0; i < iframes.length; i++) {
+              if (!iframes[i].hasAttribute("title")) {
+                iframes[i].setAttribute("title", "Booking Engine");
+              }
+            }
+          }
+        }
+      });
+    });
+
+    const targetNode = document.getElementById("be-booking-form");
+    if (targetNode) {
+      observer.observe(targetNode, { childList: true, subtree: true });
+    }
+
+    return () => observer.disconnect();
   }, [locale]);
 
   return (

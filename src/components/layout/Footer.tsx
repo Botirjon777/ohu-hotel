@@ -62,9 +62,9 @@ export function Footer() {
 
           {/* Explore */}
           <div>
-            <h4 className="font-jost text-lg uppercase text-gold mb-5 font-medium">
+            <h3 className="font-jost text-lg uppercase text-gold mb-5 font-medium">
               {t("explore")}
-            </h4>
+            </h3>
             <ul className="list-none flex flex-col gap-2.5 m-0 p-0">
               <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/about">{t("links.about")}</Link></li>
               <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/rooms">{t("links.rooms")}</Link></li>
@@ -76,9 +76,9 @@ export function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="font-jost text-lg uppercase text-gold mb-5 font-medium">
+            <h3 className="font-jost text-lg uppercase text-gold mb-5 font-medium">
               {t("services")}
-            </h4>
+            </h3>
             <ul className="list-none flex flex-col gap-2.5 m-0 p-0">
               <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services/gastrobar">{t("links.gastrobar")}</Link></li>
               <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/services/spa">{t("links.spa")}</Link></li>
@@ -89,9 +89,9 @@ export function Footer() {
 
           {/* Legal */}
           <div>
-            <h4 className="font-jost text-lg uppercase text-gold mb-5 font-medium">
+            <h3 className="font-jost text-lg uppercase text-gold mb-5 font-medium">
               {t("legal")}
-            </h4>
+            </h3>
             <ul className="list-none flex flex-col gap-2.5 m-0 p-0">
               <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/about#terms-of-stay">{t("links.terms")}</Link></li>
               <li><Link className="text-md text-cream/55 no-underline font-light transition-colors duration-300 hover:text-gold" href="/about#cancellation-policy">{t("links.cancellation")}</Link></li>
@@ -163,9 +163,9 @@ export function Footer() {
                 onClick={() => toggleSection(section.key)}
                 className="flex items-center justify-between w-full py-5"
               >
-                <h4 className="font-jost text-base tracking-[2px] uppercase text-gold font-normal">
+                <h3 className="font-jost text-base tracking-[2px] uppercase text-gold font-normal">
                   {section.label}
-                </h4>
+                </h3>
                 <FiChevronDown
                   className={`text-gold transition-transform duration-300 ${openSections[section.key] ? "rotate-180" : ""}`}
                 />

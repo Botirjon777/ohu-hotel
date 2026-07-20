@@ -29,6 +29,29 @@ export default function BeSearchForm({ extraClass }: { extraClass?: string }) {
 
   useEffect(() => {
     searchForm(window);
+
+    const observer = new MutationObserver((mutations) => {
+      mutations.forEach((mutation) => {
+        if (mutation.addedNodes.length) {
+          const container = document.getElementById("be-search-form");
+          if (container) {
+            const iframes = container.getElementsByTagName("iframe");
+            for (let i = 0; i < iframes.length; i++) {
+              if (!iframes[i].hasAttribute("title")) {
+                iframes[i].setAttribute("title", "Search Form");
+              }
+            }
+          }
+        }
+      });
+    });
+
+    const targetNode = document.getElementById("be-search-form");
+    if (targetNode) {
+      observer.observe(targetNode, { childList: true, subtree: true });
+    }
+
+    return () => observer.disconnect();
   }, [locale]);
 
   useEffect(() => {
