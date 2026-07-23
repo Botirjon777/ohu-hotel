@@ -59,8 +59,8 @@ export function About() {
           <div className="hidden lg:block flex-shrink-0 w-[420px] xl:w-[480px]">
             <div className="w-full aspect-4/5 relative overflow-hidden">
               <ResponsiveImage
-                src="/images/slides/1.webp"
-                alt="Ohu Palace Hotel Atmosphere"
+                src="/images/hotel/general/ohu-hotel.webp"
+                alt="Ohu Palace Hotel"
                 fill
                 className="object-cover"
                 sizes="480px"
