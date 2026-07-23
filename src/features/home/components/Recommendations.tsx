@@ -28,7 +28,7 @@ export function Recommendations() {
 
   // Select 3 bestsellers or specific rooms
   const selectedRooms = roomCategories.filter((cat) =>
-    ["deluxe-king", "superior-twin", "superior-family"].includes(cat.id),
+    ["standard-twin", "deluxe-triple", "lux"].includes(cat.id),
   );
 
   return (
@@ -125,7 +125,7 @@ export function Recommendations() {
                 className="flex flex-col bg-gold overflow-hidden group hover:bg-[#b08d4a] transition-all duration-700 w-full h-full p-8 md:p-10 justify-center items-center text-center text-white relative shadow-[0_20px_40px_rgba(176,113,55,0.2)] min-h-[350px] animate-[fadeUp_0.8s_ease-out_forwards]"
                 style={{ animationDelay: `0.6s`, opacity: 0 }}
               >
-                <div className="absolute inset-0 opacity-10 bg-[url('/images/hotel/general/hotel-day.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-1000" />
+                <div className="absolute inset-0 opacity-10 bg-[url('/images/hotel/general/ohu-hotel.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-1000" />
                 <div className="relative z-10">
                   <span className="font-jost text-[10px] tracking-[4px] uppercase block mb-4 opacity-80">
                     {t("subtitle")}

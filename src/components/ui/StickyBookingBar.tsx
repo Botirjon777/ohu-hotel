@@ -72,7 +72,7 @@ export function StickyBookingBar() {
           {/* Mobile: show hotel name, tapping Check Availability opens the full modal */}
           <div className="lg:hidden flex flex-col">
             <span className="text-sm uppercase text-gold font-bold">
-              Safir Hotel
+              Ohu Palace Hotel
             </span>
             <span className="text-white text-[10px] font-light">
               {t("luxurySubtitle")}

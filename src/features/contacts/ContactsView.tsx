@@ -120,6 +120,7 @@ export default function ContactsView() {
               <HotelMap />
             </div>
             <div className="flex gap-3">
+              {/* TODO: update map links to Ohu Palace Hotel location (currently the old Safir pin) */}
               <a
                 href="https://maps.app.goo.gl/ZARm4dxEuKgBvWki8"
                 target="_blank"

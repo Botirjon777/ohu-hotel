@@ -17,13 +17,13 @@ export async function generateMetadata({
     openGraph: {
       title: t("bookingTitle"),
       description: t("bookingDesc"),
-      url: `https://safirhotel.uz/${locale}/booking`,
+      url: `https://ohuhotel.uz/${locale}/booking`,
       images: [
         {
-          url: "/images/hotel/general/hotel-day.webp",
+          url: "/images/hotel/general/ohu-hotel.webp",
           width: 1200,
           height: 630,
-          alt: "Safir Hotel Online Booking",
+          alt: "Ohu Palace Hotel Online Booking",
         },
       ],
     },
@@ -31,7 +31,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("bookingTitle"),
       description: t("bookingDesc"),
-      images: ["/images/hotel/general/hotel-day.webp"],
+      images: ["/images/hotel/general/ohu-hotel.webp"],
     },
     alternates: buildAlternates("/booking", locale),
   };

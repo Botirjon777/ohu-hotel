@@ -17,30 +17,32 @@ import { RouteChangeHandler } from "@/components/ui/RouteChangeHandler";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Hotel",
-  name: "Safir Hotel Fergana",
+  name: "Ohu Palace Hotel Fergana",
   description:
     "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana.",
-  url: "https://safirhotel.uz/uz",
-  telephone: "+998945590077",
-  email: "safirhotel2024@gmail.com",
+  url: "https://ohuhotel.uz/uz",
+  telephone: "+998958161010",
+  email: "ohupalace@gmail.com",
   checkinTime: "14:00",
   checkoutTime: "12:00",
-  numberOfRooms: 63,
+  numberOfRooms: 87,
   currenciesAccepted: "UZS, USD",
   paymentAccepted: "Cash, Credit Card",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Moturudiy ko'chasi, 30V/2",
+    streetAddress: "Mustakillik Street",
+    postalCode: "150100",
     addressLocality: "Fergana",
     addressRegion: "Fergana Region",
     addressCountry: "UZ",
   },
+  // TODO: update to Ohu Palace Hotel's exact coordinates (currently the old Safir location)
   geo: {
     "@type": "GeoCoordinates",
     latitude: "40.3834",
     longitude: "71.7833",
   },
-  image: "https://safirhotel.uz/images/hotel/general/hotel-day.webp",
+  image: "https://ohuhotel.uz/images/hotel/general/ohu-hotel.webp",
   starRating: { "@type": "Rating", ratingValue: "5" },
   aggregateRating: {
     "@type": "AggregateRating",
@@ -49,10 +51,8 @@ const jsonLd = {
     bestRating: "5",
   },
   priceRange: "$$",
-  sameAs: [
-    "https://www.instagram.com/safir_hotell/",
-    "https://t.me/safirhotell",
-  ],
+  // TODO: add Ohu Palace Hotel's Telegram to sameAs when it exists
+  sameAs: ["https://www.instagram.com/ohu_hotel/"],
   amenityFeature: [
     { "@type": "LocationFeatureSpecification", name: "Free Wi-Fi", value: true },
     { "@type": "LocationFeatureSpecification", name: "Restaurant", value: true },
@@ -64,7 +64,7 @@ const jsonLd = {
   ],
 };
 
-const BASE = "https://safirhotel.uz";
+const BASE = "https://ohuhotel.uz";
 
 /** Strip a leading locale segment so we get the locale-agnostic path (e.g. "/about", "" for home). */
 function getPathWithoutLocale(pathname: string) {
@@ -83,29 +83,29 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(BASE),
     title: {
-      default: "Safir Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
-      template: "%s | Safir Hotel Fergana",
+      default: "Ohu Palace Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
+      template: "%s | Ohu Palace Hotel Fergana",
     },
     description:
-      "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to.",
+      "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Ohu Palace Hotel — a place you will want to return to.",
     keywords: [
-      "safir hotel",
-      "safir hotel fergana",
+      "ohu palace hotel",
+      "ohu palace hotel fergana",
       "hotel fergana",
       "fergana hotel",
       "mehmonxona fargona",
       "fargona mehmonxona",
       "гостиница фергана",
       "фергана гостиница",
-      "safir mehmonxonasi",
+      "ohu palace mehmonxonasi",
       "best hotel in fergana",
       "luxury accommodation fergana",
       "гостиница в фергане",
       "отель фергана",
     ],
-    authors: [{ name: "Safir Hotel" }],
-    creator: "Safir Hotel",
-    publisher: "Safir Hotel",
+    authors: [{ name: "Ohu Palace Hotel" }],
+    creator: "Ohu Palace Hotel",
+    publisher: "Ohu Palace Hotel",
     alternates: {
       languages: {
         uz: `${BASE}/uz${path}`,
@@ -116,7 +116,7 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     openGraph: {
       type: "website",
-      siteName: "Safir Hotel Fergana",
+      siteName: "Ohu Palace Hotel Fergana",
     },
   };
 }

@@ -22,7 +22,12 @@ import {
   FiChevronDown,
   FiArrowLeft,
   FiArrowRight,
+  FiClock,
+  FiTruck,
+  FiBell,
+  FiRefreshCw,
 } from "react-icons/fi";
+import { LuApple, LuUtensils } from "react-icons/lu";
 import { Link } from "@/i18n/navigation";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
 
@@ -33,33 +38,29 @@ export default function GeneralServicesView() {
 
   const mainServices = [
     {
-      title: t("gastrobarTitle"),
-      desc: t("gastrobarDesc"),
-      image: "/images/hotel/general/restaurant.webp",
-      link: "/services/gastrobar",
-    },
-    {
-      title: t("spaTitle"),
-      desc: t("spaDesc"),
+      title: t("poolSaunaTitle"),
+      desc: t("poolSaunaDesc"),
       image: "/images/hotel/general/pool.webp",
       link: "/services/spa",
     },
+    {
+      title: t("breakfastTitle"),
+      desc: t("breakfastDesc"),
+      image: "/images/hotel/general/breakfast.webp",
+      link: "/services/gastrobar",
+    },
+    { title: t("dinnerTitle"), desc: t("dinnerDesc"), icon: <LuUtensils /> },
+    { title: t("fruitTitle"), desc: t("fruitDesc"), icon: <LuApple /> },
+    { title: t("transferTitle"), desc: t("transferDesc"), icon: <FiTruck /> },
+    { title: t("reception24Title"), desc: t("reception24Desc"), icon: <FiClock /> },
+    { title: t("conciergeTitle"), desc: t("conciergeDesc"), icon: <FiBell /> },
     {
       title: t("meetingsTitle"),
       desc: t("meetingsDesc"),
       image: "/images/hotel/conference-rooms/22-person/1.webp",
       link: "/services/meetings",
     },
-    {
-      title: t("laundryTitle"),
-      desc: t("laundryDesc"),
-      image: "/images/hotel/general/reception-3.webp",
-    },
-    {
-      title: t("billiardTitle"),
-      desc: t("billiardDesc"),
-      image: "/images/hotel/general/billiard.webp",
-    },
+    { title: t("laundryTitle"), desc: t("laundryDesc"), icon: <FiRefreshCw /> },
     { title: t("wifiTitle"), desc: t("wifiDesc"), icon: <FiWifi /> },
     { title: t("parkingTitle"), desc: t("parkingDesc"), icon: <FiMap /> },
   ];

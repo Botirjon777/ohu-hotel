@@ -1,6 +1,6 @@
 "use client";
 import Logo from "@/components/ui/Logo";
-import { FaInstagram, FaTelegram } from "react-icons/fa6";
+import { FaInstagram } from "react-icons/fa6";
 import { Link } from "@/i18n/navigation";
 import { useState } from "react";
 import { FiChevronDown } from "react-icons/fi";
@@ -32,21 +32,12 @@ export function Footer() {
           <div className="flex items-center gap-4">
             <a
               className="w-12 h-12 border border-cream/20 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300 text-cream/60 hover:border-gold hover:text-gold hover:bg-gold/10"
-              href="https://www.instagram.com/safir_hotell/"
+              href="https://www.instagram.com/ohu_hotel/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
             >
               <FaInstagram className="w-5 h-5" />
-            </a>
-            <a
-              className="w-12 h-12 border border-cream/20 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300 text-cream/60 hover:border-gold hover:text-gold hover:bg-gold/10"
-              href="https://t.me/safirhotell"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Telegram"
-            >
-              <FaTelegram className="w-5 h-5" />
             </a>
           </div>
         </div>
@@ -107,21 +98,12 @@ export function Footer() {
             <div className="flex gap-2.5">
               <a
                 className="w-9 h-9 border border-cream/20 rounded-full flex items-center justify-center transition-all duration-300 text-cream/50 hover:border-gold hover:text-gold"
-                href="https://www.instagram.com/safir_hotell/"
+                href="https://www.instagram.com/ohu_hotel/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
               >
                 <FaInstagram className="w-4 h-4" />
-              </a>
-              <a
-                className="w-9 h-9 border border-cream/20 rounded-full flex items-center justify-center transition-all duration-300 text-cream/50 hover:border-gold hover:text-gold"
-                href="https://t.me/safirhotell"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Telegram"
-              >
-                <FaTelegram className="w-4 h-4" />
               </a>
             </div>
           </div>
@@ -195,7 +177,7 @@ export function Footer() {
       {/* Bottom copyright */}
       <div className="max-w-[1160px] mx-auto mt-10 flex flex-col items-center gap-2 text-center">
         <p className="text-lg text-cream/35 tracking-[1px]">
-          &copy; {new Date().getFullYear()} Safir Hotel. {t("rights")}
+          &copy; {new Date().getFullYear()} Ohu Palace Hotel. {t("rights")}
         </p>
         <p className="text-sm text-cream/55 tracking-[0.5px]">
           Created by{" "}

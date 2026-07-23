@@ -7,9 +7,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://safirhotel.uz" },
-    { "@type": "ListItem", position: 2, name: "Services", item: "https://safirhotel.uz/services" },
-    { "@type": "ListItem", position: 3, name: "Fitness & SPA", item: "https://safirhotel.uz/services/spa" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://ohuhotel.uz" },
+    { "@type": "ListItem", position: 2, name: "Services", item: "https://ohuhotel.uz/services" },
+    { "@type": "ListItem", position: 3, name: "Fitness & SPA", item: "https://ohuhotel.uz/services/spa" },
   ],
 };
 
@@ -26,13 +26,13 @@ export async function generateMetadata({
     openGraph: {
       title: t("spaTitle"),
       description: t("spaDesc"),
-      url: `https://safirhotel.uz/${locale}/services/spa`,
+      url: `https://ohuhotel.uz/${locale}/services/spa`,
       images: [
         {
           url: "/images/hotel/general/pool.webp",
           width: 1200,
           height: 630,
-          alt: "Safir Hotel heated indoor swimming pool and spa, Fergana",
+          alt: "Ohu Palace Hotel heated indoor swimming pool and spa, Fergana",
         },
       ],
     },

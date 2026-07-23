@@ -72,8 +72,7 @@
     min-height: 153px;
 }
 
-body:has(#be-booking-form) a[href="https://www.instagram.com/safir_hotell/"],
-body:has(#be-booking-form) a[href="https://t.me/safirhotell"],
+body:has(#be-booking-form) a[href="https://www.instagram.com/ohu_hotel/"],
 body:has(#be-booking-form) .scroll-to-top {
     display: none;
 }

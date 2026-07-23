@@ -6,8 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { useDetailedReviews, useRateSummary, Review, RateSummary } from "@/hooks/useReviews";
 import { useLocale, useTranslations } from "next-intl";
 import { FiChevronDown, FiArrowLeft } from "react-icons/fi";
-import { SiGooglemaps, SiTripadvisor } from "react-icons/si";
-import { FaYandex } from "react-icons/fa";
+import { SiGooglemaps } from "react-icons/si";
 import { ReviewCard } from "./ReviewCard";
 import { Link } from "@/i18n/navigation";
 import BeSearchForm from "@/components/be-forms/BeSearchForm";
@@ -310,26 +309,10 @@ export default function ReviewsView() {
 function WriteReviewCTA() {
   const t = useTranslations("ReviewsPage");
 
-  const platforms = [
-    {
-      name: "Google Maps",
-      href: "https://www.google.com/maps/place//data=!4m3!3m2!1s0x38bb8500207fb19b:0xaf46b23a21e55fb5!12e1?source=g.page.m._&laa=merchant-review-solicitation",
-      Icon: SiGooglemaps,
-      color: "#4285F4",
-    },
-    {
-      name: "Yandex Maps",
-      href: "https://yandex.uz/maps/org/safir_hotel/126362646807/reviews/?ll=71.786746%2C40.368405&z=17",
-      Icon: FaYandex,
-      color: "#FC3F1D",
-    },
-    {
-      name: "Tripadvisor",
-      href: "https://www.tripadvisor.com/UserReviewEdit-g788138-d28863252-Safir_Hotel-Fergana_Fergana_Province.html",
-      Icon: SiTripadvisor,
-      color: "#34E0A1",
-    },
-  ];
+  // TODO: add Ohu Palace Hotel's review-platform links (Google Maps / Yandex / Tripadvisor) when they exist
+  const platforms: { name: string; href: string; Icon: typeof SiGooglemaps; color: string }[] = [];
+
+  if (platforms.length === 0) return null;
 
   return (
     <section className="px-5 pt-8 pb-2 max-w-[1200px] mx-auto">

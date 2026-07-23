@@ -16,13 +16,13 @@ export async function generateMetadata({
     openGraph: {
       title: t("contactsTitle"),
       description: t("contactsDesc"),
-      url: `https://safirhotel.uz/${locale}/contacts`,
+      url: `https://ohuhotel.uz/${locale}/contacts`,
       images: [
         {
-          url: "/images/hotel/general/hotel-day.webp",
+          url: "/images/hotel/general/ohu-hotel.webp",
           width: 1200,
           height: 630,
-          alt: "Safir Hotel Fergana Exterior View",
+          alt: "Ohu Palace Hotel Fergana Exterior View",
         },
       ],
     },
@@ -30,7 +30,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("contactsTitle"),
       description: t("contactsDesc"),
-      images: ["/images/hotel/general/hotel-day.webp"],
+      images: ["/images/hotel/general/ohu-hotel.webp"],
     },
     alternates: buildAlternates("/contacts", locale),
   };

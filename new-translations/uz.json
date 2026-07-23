@@ -18,12 +18,12 @@
     }
   },
   "Hero": {
-    "titlePart1": "— Safir Hotel —",
+    "titlePart1": "— Ohu Palace Hotel —",
     "titleEm": "qulaylik va nafosat",
     "titlePart2": "uyg'unligi",
     "reserveStay": "Dam olishni band qiling",
     "discoverMore": "Batafsil ma'lumot",
-    "welcomeSub": "Farg'ona markazida chinakam mehmondo'stlik va zamonaviy qulaylik. SAFIR mehmonxonasi — qaytib kelgingiz keladigan joy."
+    "welcomeSub": "Farg'ona markazida chinakam mehmondo'stlik va zamonaviy qulaylik. OHU PALACE mehmonxonasi — qaytib kelgingiz keladigan joy."
   },
   "Booking": {
     "checkIn": "Kirish",
@@ -46,8 +46,8 @@
     "storyTitle1": "Sizning qulayligingiz",
     "storyTitleEm": "uchun",
     "storyTitle2": "qurilgan mehmonxona",
-    "description1": "Safir mehmonxonasi aniq bir maqsad bilan tashkil etilgan: har bir mehmonni iliq qabul qilish, qulay xona va e'tiborli xizmat ko'rsatish. Farg'ona shahrining qulay hududida joylashgan bo'lib, ish safarlari va dam olish uchun bir xil darajada mos keladi.",
-    "description2": "Bizning 63 ta xonamizning har biri did bilan jihozlangan — qulay yotoqlar, sifatli choyshab-ko'rpalar, zamonaviy qulayliklar va tinch muhit, dam olishga va kuchni tiklashga yordam beradi. Safirda biz yaxshi mehmondo'stlik — bu uyda o'zingizni his qilishingizni ta'minlaydigan tafsilotlarga e'tibordan iborat deb hisoblaymiz.",
+    "description1": "Ohu Palace mehmonxonasi aniq bir maqsad bilan tashkil etilgan: har bir mehmonni iliq qabul qilish, qulay xona va e'tiborli xizmat ko'rsatish. Farg'ona shahrining qulay hududida joylashgan bo'lib, ish safarlari va dam olish uchun bir xil darajada mos keladi.",
+    "description2": "Bizning 63 ta xonamizning har biri did bilan jihozlangan — qulay yotoqlar, sifatli choyshab-ko'rpalar, zamonaviy qulayliklar va tinch muhit, dam olishga va kuchni tiklashga yordam beradi. Ohu Palace mehmonxonasida biz yaxshi mehmondo'stlik — bu uyda o'zingizni his qilishingizni ta'minlaydigan tafsilotlarga e'tibordan iborat deb hisoblaymiz.",
     "stats": {
       "rooms": "Xonalar va lyukslar",
       "dining": "Ovqatlanish joylari",
@@ -62,11 +62,11 @@
     "heartOfEverything": "Farg'ona markazida",
     "subtext": "Mehmonxonamiz Farg'ona shahrining qoq markazida, diqqatga sazovor joylar va asosiy transport yo'llari yaqinida joylashgan. Bizga avtomobil, taksi yoki jamoat transportida osonlik bilan yetib kelishingiz mumkin.",
     "address": "Manzil",
-    "addressText": "Farg'ona shahar, Moturudiy ko'chasi, 30V/2",
+    "addressText": "Farg'ona shahar, Mustaqillik ko'chasi, 150100",
     "reservations": "Bron qilish",
-    "phone": "+998 94 559 00 77",
+    "phone": "+998 95 816 10 10",
     "email": "Email",
-    "emailAddress": "safirhotel2024@gmail.com",
+    "emailAddress": "ohupalace@gmail.com",
     "checkInOut": "Kirish / Chiqish",
     "checkInOutValue": "14:00 dan / 12:00 gacha",
     "fromPrice": "<b>{price} UZS</b> dan",
@@ -76,33 +76,25 @@
     "featuredAmenities": "Asosiy qulayliklar",
     "allAmenities": "Barcha qulayliklar",
     "slides": {
-      "hotel-day": {
-        "subtitle": "Safirga xush kelibsiz!",
-        "title": "O'zingizni uydagidek his qiling"
-      },
-      "hotel-night": {
-        "subtitle": "Kechki muhit",
-        "title": "Tinch tungi dam olish"
-      },
-      "reception": {
-        "subtitle": "Birinchi taassurot",
-        "title": "Samimiy qabul"
-      },
-      "restaurant": {
-        "subtitle": "Yaxshi taom — yaxshi kayfiyat",
-        "title": "Har bir ovqatlanishdan zavqlaning"
+      "ohu-hotel": {
+        "subtitle": "Ohu Palace mehmonxonasiga xush kelibsiz",
+        "title": "O'zingizni uyingizdek his eting"
       },
       "pool": {
-        "subtitle": "Hordiq va dam olish",
-        "title": "Yopiq suzish havzasi"
+        "subtitle": "Dam olish va orom",
+        "title": "Basseyn va sauna"
+      },
+      "spa": {
+        "subtitle": "Tana va ruh uyg'unligi",
+        "title": "Sauna va tiklanish"
       },
       "breakfast": {
-        "subtitle": "Yaxshi boshlanish",
+        "subtitle": "Kunning ajoyib boshlanishi",
         "title": "Shved stoli nonushtasi"
       },
-      "billiard": {
-        "subtitle": "Hordiq va o'yin",
-        "title": "Bilyard xonasi"
+      "room": {
+        "subtitle": "Orom va qulaylik",
+        "title": "Shinam xonalar"
       }
     },
     "title": "Sizning",
@@ -145,7 +137,7 @@
     "conference": "Konferensiya",
     "backToHome": "Bosh sahifaga qaytish",
     "sections": {
-      "hotel": "Safir mehmonxonasi",
+      "hotel": "Ohu Palace mehmonxonasi",
       "conference": "Konferensiya zallari",
       "rooms": "Xonalar va lyukslar"
     },
@@ -175,8 +167,8 @@
     "viewRooms": "Xonalarni ko'rish"
   },
   "AboutPage": {
-    "title": "Safir Hotel haqida",
-    "welcome": "Safir mehmonxonasiga xush kelibsiz — qulaylik va uslub yuqori darajadagi xizmat bilan uyg'unlashgan joy. Mehmonxonamiz Farg'ona shahrining qulay hududida joylashgan bo'lib, ish safarlari va dam olish uchun ajoyib tanlovdir. Biz mehmonlarga qulay xonalar, zamonaviy qulayliklar va to'liq dam olishga yordam beradigan muhitni taqdim etamiz. Safir mehmonxonasida biz har bir mehmon haqida qayg'uramiz: bepul Wi-Fi, restoran, 24 soatlik qabulxona va boshqa qulayliklar — hammasi qulay dam olish uchun. Har bir xona did bilan jihozlangan, turli xil tariflarimiz esa har qanday sayohatchiga mos keladi. Biz bilan qoling va Safir mehmonxonasida qolishingizni unutilmas qiladigan mehmondo'stlikdan zavqlaning.",
+    "title": "Ohu Palace Hotel haqida",
+    "welcome": "Ohu Palace mehmonxonasiga xush kelibsiz — qulaylik va uslub yuqori darajadagi xizmat bilan uyg'unlashgan joy. Mehmonxonamiz Farg'ona shahrining qulay hududida joylashgan bo'lib, ish safarlari va dam olish uchun ajoyib tanlovdir. Biz mehmonlarga qulay xonalar, zamonaviy qulayliklar va to'liq dam olishga yordam beradigan muhitni taqdim etamiz. Ohu Palace mehmonxonasida biz har bir mehmon haqida qayg'uramiz: bepul Wi-Fi, restoran, 24 soatlik qabulxona va boshqa qulayliklar — hammasi qulay dam olish uchun. Har bir xona did bilan jihozlangan, turli xil tariflarimiz esa har qanday sayohatchiga mos keladi. Biz bilan qoling va Ohu Palace mehmonxonasida qolishingizni unutilmas qiladigan mehmondo'stlikdan zavqlaning.",
     "termsTitle": "Yashash shartlari",
     "earlyCheckIn": "Erta kirish:",
     "early1": "00:00 dan 05:59 gacha — bir kecha narxining 100% miqdorida qo'shimcha to'lov.",
@@ -195,7 +187,7 @@
   },
   "RoomsPage": {
     "title": "Xonalar va lyukslar",
-    "subtitle": "O'zingizga mos xonani toping — qulay, toza va yaxshi jihozlangan.",
+    "subtitle": "Ohu Palace Hoteldagi har bir xona eng talabchan mehmonlar ehtiyojini qondirish uchun mayda-chuydasigacha o'ylab chiqilgan.",
     "explore": "Xonani ko'rish",
     "from": "dan",
     "bookNow": "Band qilish",
@@ -205,47 +197,35 @@
     "size": "Maydoni",
     "capacity": "Sig'imi",
     "details": {
-      "deluxe-king": {
-        "title": "King-size karavotli Deluxe xona",
-        "description": "Bizning King-size karavotli Deluxe xonamiz juftliklar yoki kenglik va qulaylikni qadrlaydigan mehmonlar uchun ajoyib tanlovdir. Xonada yuqori sifatli choyshab-ko'rpalarga ega 2.00 × 1.90 m o'lchamdagi katta ikki kishilik karavot mavjud.",
-        "capacity": "2 Kattalar",
-        "size": "15m²"
-      },
-      "superior-king": {
-        "title": "King-size karavotli Superior xona",
-        "description": "Superior King xonasi kenglik va qulay muhitni o'zida mujassam etgan. Yuqori sifatli choyshablarga ega 2.00 × 1.80 m o'lchamdagi King Size karavoti yaxshi tungi dam olishni ta'minlaydi, o'ylab jihozlangan interyeri esa qulaylik va uyg'unlik muhitini yaratadi.",
-        "capacity": "2 Kattalar",
-        "size": "25m²"
-      },
-      "superior-twin": {
-        "title": "Ikki kishilik Superior xona",
-        "description": "Bizning Superior Twin xonamiz ikki mehmonning qulayligi uchun mo'ljallangan. Xonada har birining o'lchami 2.00 × 1.00 m bo'lgan ikkita keng bir kishilik karavot mavjud bo'lib, yuqori sifatli choyshab-ko'rpalar bilan ta'minlangan.",
-        "capacity": "2 Kattalar",
-        "size": "22m²"
-      },
-      "deluxe-twin": {
-        "title": "Ikki kishilik Deluxe xona",
-        "description": "Bizning Deluxe Twin xonamiz alohida karavotlarda qolishni afzal ko'radigan do'stlar, hamkasblar yoki oila a'zolari uchun juda mos keladi. Xonada har birining o'lchami 1.90 × 1.00 m bo'lgan ikkita bir kishilik karavot mavjud, yuqori sifatli choyshablar bilan ta'minlangan.",
-        "capacity": "2 Kattalar",
-        "size": "15m²"
-      },
-      "superior-family": {
-        "title": "Superior oilaviy xona",
-        "description": "Superior oilaviy xonasi oilalar uchun amaliy va qulay tanlovdir. Keng xonada bitta King Size karavot (2.10 × 2.00 m) va bitta bir kishilik karavot (2.10 × 1.00 m) mavjud — har bir mehmon uchun o'z joyi bor.",
-        "capacity": "3 Kattalar",
-        "size": "25m²"
-      },
-      "standart": {
+      "standard-single": {
         "title": "Standart bir kishilik xona",
-        "description": "Yolg'iz sayohatchi uchun qulay variant: 2.10 × 1.00 m o'lchamdagi yotoq, tinch dam olish uchun barcha zaruriy jihozlar.",
-        "capacity": "1 Kattalar",
-        "size": "15m²"
+        "description": "Yakka sayohatchilar va ish safaridagi mehmonlar uchun ideal tanlov. Qulay va funksional xona yoqimli istiqomat uchun barcha zarur narsalar bilan jihozlangan: qulay bir kishilik karavot, ish zonasi, tekis ekranli televizor, bepul Wi-Fi va mini-bar. Shinam interyer va puxta o'ylangan makon to'laqonli dam olishni ta'minlaydi.",
+        "size": "1 ta bir kishilik karavot",
+        "capacity": "1 mehmon"
       },
-      "apartment": {
-        "title": "Apartament",
-        "description": "Maksimal qulaylik uchun mo'ljallangan keng uch xonali apartament. Alohida yashash joylari, bir nechta televizor, to'liq jihozlangan oshxona va isitilgan polga ega zamonaviy vanna xonasi.",
-        "capacity": "3 Kattalar",
-        "size": "3 xona"
+      "standard-twin": {
+        "title": "Ikki alohida karavotli standart xona",
+        "description": "Keng va yorug' xona birga sayohat qilayotgan do'stlar yoki hamkasblar uchun juda mos keladi. Xonada ikkita qulay bir kishilik karavot, ish stoli, zamonaviy texnika va barcha zarur qulayliklar mavjud. Nafis dizayn va shinam muhit istiqomatingiz uchun qulay sharoit yaratadi.",
+        "size": "2 ta bir kishilik karavot",
+        "capacity": "2 mehmon"
+      },
+      "standard-triple": {
+        "title": "Standart uch kishilik xona",
+        "description": "Kichik guruhlar yoki oilalar uchun keng variant. Xonada uchta bir kishilik karavot hamda qulay istiqomat uchun barcha zarur texnika va qulayliklar mavjud. Interyer tinch ranglarda bo'lib, gavjum kundan so'ng dam olishga yordam beradi.",
+        "size": "3 ta bir kishilik karavot",
+        "capacity": "3 mehmon"
+      },
+      "deluxe-triple": {
+        "title": "Delyuks uch kishilik xona",
+        "description": "Ushbu xona yuqori darajadagi qulaylik va nafislikni taklif etadi. Keng xona uchta bir kishilik karavot yoki bitta katta va bitta bir kishilik karavot, yumshoq dam olish zonasi va zamonaviy texnika bilan jihozlangan. Mehmonlarga xalat, shippak va premium darajadagi kosmetika buyumlari kabi qo'shimcha imtiyozlar taqdim etiladi.",
+        "size": "3 karavot yoki 1 katta + 1 kichik",
+        "capacity": "3 mehmon"
+      },
+      "lux": {
+        "title": "Lyuks",
+        "description": "Lyuks — nafislik va hashamat timsoli. Keng xonadon katta karavotli alohida yotoqxona va shinam mehmonxona zonasini o'z ichiga oladi. Nafis interyer, yumshoq mebel, ish stoli va zamonaviy jihozlar qulaylik va obro' muhitini yaratadi. Kofe mashinasi, yaxshilangan kosmetika buyumlari va kengaytirilgan xizmat kabi qo'shimcha qulayliklar lyuksda istiqomatni chinakam unutilmas qiladi.",
+        "size": "1 ta katta karavot",
+        "capacity": "2 mehmon"
       }
     }
   },
@@ -261,19 +241,19 @@
     "oldestFirst": "Eng eskilari",
     "items": {
       "food-safety-cert": {
-        "title": "Safir mehmonxonasi restorani oziq-ovqat xavfsizligi bo'yicha xalqaro sertifikat oldi",
-        "excerpt": "Safir mehmonxonasining restorani xalqaro miqyosda tan olingan ISO 22000:2019 oziq-ovqat xavfsizligi menejmenti tizimi sertifikati bilan rasman taqdirlandi.",
-        "content": "Safir mehmonxonasi restoranining xalqaro miqyosda tan olingan ISO 22000:2019 oziq-ovqat xavfsizligi menejmenti tizimi sertifikati bilan rasman taqdirlanganini faxr bilan e'lon qiladi.\n\nSertifikat O'zbekiston Respublikasi Milliy sertifikatlashtirish tizimi doirasida «Turizm xizmatlarini sertifikatlashtirish markazi» qoshidagi Menejment tizimlarini sertifikatlashtirish organi tomonidan berilgan. Sertifikat Safir mehmonxonasidagi restoran faoliyati O'z DSt ISO 22000:2019 standartining qat'iy talablariga javob berishini tasdiqlaydi.\n\nUshbu yutuq mehmonlarga yuqori sifatli ovqatlanish tajribasi, xavfsiz ovqat tayyorlash jarayonlari va professional mehmondo'stlik xizmatlarini taqdim etishga doimiy sadoqatimizni aks ettiradi. Sertifikatlash ovqatlanish xizmatlarini tashkil etishni o'z ichiga oladi: ovqat tayyorlash, saqlash va xizmat ko'rsatish.\n\nSafir mehmonxonasida mehmonlar ehtiyojini qondirish, gigiyena va xizmat ko'rsatish sifati bizning ustuvor vazifamiz bo'lib qoladi. Ushbu sertifikatni olish mehmonlarimiz va hamkorlarimiz bilan ishonchni mustahkamlashda muhim qadam bo'ldi.\n\nUshbu yutuqqa hissa qo'shgan fidoyi jamoamizga chin dildan minnatdorchilik bildiramiz.\n\nKo'proq yangiliklar uchun Safir mehmonxonasi bilan birga qoling."
+        "title": "Ohu Palace mehmonxonasi restorani oziq-ovqat xavfsizligi bo'yicha xalqaro sertifikat oldi",
+        "excerpt": "Ohu Palace mehmonxonasining restorani xalqaro miqyosda tan olingan ISO 22000:2019 oziq-ovqat xavfsizligi menejmenti tizimi sertifikati bilan rasman taqdirlandi.",
+        "content": "Ohu Palace mehmonxonasi restoranining xalqaro miqyosda tan olingan ISO 22000:2019 oziq-ovqat xavfsizligi menejmenti tizimi sertifikati bilan rasman taqdirlanganini faxr bilan e'lon qiladi.\n\nSertifikat O'zbekiston Respublikasi Milliy sertifikatlashtirish tizimi doirasida «Turizm xizmatlarini sertifikatlashtirish markazi» qoshidagi Menejment tizimlarini sertifikatlashtirish organi tomonidan berilgan. Sertifikat Ohu Palace mehmonxonasidagi restoran faoliyati O'z DSt ISO 22000:2019 standartining qat'iy talablariga javob berishini tasdiqlaydi.\n\nUshbu yutuq mehmonlarga yuqori sifatli ovqatlanish tajribasi, xavfsiz ovqat tayyorlash jarayonlari va professional mehmondo'stlik xizmatlarini taqdim etishga doimiy sadoqatimizni aks ettiradi. Sertifikatlash ovqatlanish xizmatlarini tashkil etishni o'z ichiga oladi: ovqat tayyorlash, saqlash va xizmat ko'rsatish.\n\nOhu Palace mehmonxonasida mehmonlar ehtiyojini qondirish, gigiyena va xizmat ko'rsatish sifati bizning ustuvor vazifamiz bo'lib qoladi. Ushbu sertifikatni olish mehmonlarimiz va hamkorlarimiz bilan ishonchni mustahkamlashda muhim qadam bo'ldi.\n\nUshbu yutuqqa hissa qo'shgan fidoyi jamoamizga chin dildan minnatdorchilik bildiramiz.\n\nKo'proq yangiliklar uchun Ohu Palace mehmonxonasi bilan birga qoling."
       },
       "quality-management-cert": {
-        "title": "Safir mehmonxonasi ISO 9001:2015 Sifat menejmenti sertifikatiga ega bo'ldi",
-        "excerpt": "Safir mehmonxonasi xalqaro miqyosda tan olingan ISO 9001:2015 Sifat menejmenti tizimi sertifikatini rasman qabul qildi.",
-        "content": "Safir mehmonxonasi xalqaro miqyosda tan olingan ISO 9001:2015 Sifat menejmenti tizimi sertifikatini rasman olganini mamnuniyat bilan e'lon qiladi.\n\nSertifikat O'zbekiston Respublikasi Milliy sertifikatlashtirish tizimi doirasida «Turizm xizmatlarini sertifikatlashtirish markazi» qoshidagi Menejment tizimlarini sertifikatlashtirish organi tomonidan berilgan. Ushbu e'tirof Safir mehmonxonasining menejment tizimi O'z DSt ISO 9001:2015 tomonidan belgilangan xalqaro standartlarga to'liq mos kelishini tasdiqlaydi.\n\nSertifikat mehmonxonaning mehmondo'stlik xizmatlariga tatbiq etiladi va Safir mehmonxonasining xizmat sifatini barqaror saqlash, samaradorlikni oshirish va mehmonlar tajribasining har bir bosqichida ularni qoniqtirish yo'lidagi sadoqatini namoyish etadi.\n\nISO 9001:2015 sertifikatini olish Safir mehmonxonasi uchun muhim voqea bo'lib, doimiy takomillashtirish, professional boshqaruv va mehmondo'stlik xizmatlarida yuqori standartlarga intilishni aks ettiradi.\n\nUshbu yutuqqa hissa qo'shgan jamoamiz a'zolari va hamkorlarimizga chin dildan minnatdorchilik bildiramiz.\n\nSafir mehmonxonasi har bir mehmon uchun ajoyib qulaylik, ishonchli xizmat va sifatli mehmondo'stlik tajribasini taqdim etishga e'tibor qaratishda davom etmoqda."
+        "title": "Ohu Palace mehmonxonasi ISO 9001:2015 Sifat menejmenti sertifikatiga ega bo'ldi",
+        "excerpt": "Ohu Palace mehmonxonasi xalqaro miqyosda tan olingan ISO 9001:2015 Sifat menejmenti tizimi sertifikatini rasman qabul qildi.",
+        "content": "Ohu Palace mehmonxonasi xalqaro miqyosda tan olingan ISO 9001:2015 Sifat menejmenti tizimi sertifikatini rasman olganini mamnuniyat bilan e'lon qiladi.\n\nSertifikat O'zbekiston Respublikasi Milliy sertifikatlashtirish tizimi doirasida «Turizm xizmatlarini sertifikatlashtirish markazi» qoshidagi Menejment tizimlarini sertifikatlashtirish organi tomonidan berilgan. Ushbu e'tirof Ohu Palace mehmonxonasining menejment tizimi O'z DSt ISO 9001:2015 tomonidan belgilangan xalqaro standartlarga to'liq mos kelishini tasdiqlaydi.\n\nSertifikat mehmonxonaning mehmondo'stlik xizmatlariga tatbiq etiladi va Ohu Palace mehmonxonasining xizmat sifatini barqaror saqlash, samaradorlikni oshirish va mehmonlar tajribasining har bir bosqichida ularni qoniqtirish yo'lidagi sadoqatini namoyish etadi.\n\nISO 9001:2015 sertifikatini olish Ohu Palace mehmonxonasi uchun muhim voqea bo'lib, doimiy takomillashtirish, professional boshqaruv va mehmondo'stlik xizmatlarida yuqori standartlarga intilishni aks ettiradi.\n\nUshbu yutuqqa hissa qo'shgan jamoamiz a'zolari va hamkorlarimizga chin dildan minnatdorchilik bildiramiz.\n\nOhu Palace mehmonxonasi har bir mehmon uchun ajoyib qulaylik, ishonchli xizmat va sifatli mehmondo'stlik tajribasini taqdim etishga e'tibor qaratishda davom etmoqda."
       },
       "smart-in-room-service": {
-        "title": "Safir mehmonxonasi xona xizmati ilovasini taqdim etadi",
-        "excerpt": "Safir mehmonxonasi har bir mehmonning qolishini tezroq, osonroq va qulayroq qilish uchun yaratilgan yangi zamonaviy In-Room Service ilovasini taqdim etishdan faxrlanadi.",
-        "content": "Safir mehmonxonasi raqamli qulaylik va zamonaviy mehmondo'stlik yechimlari orqali har bir mehmonning qolishini tezroq, osonroq va qulayroq qilish uchun yaratilgan yangi zamonaviy In-Room Service ilovasini taqdim etishdan faxrlanadi.\n\nYangi platforma mehmonlarga har bir xonaga joylashtirilgan noyob QR kodni skanerlash orqali to'g'ridan-to'g'ri smartfonlaridan mehmonxona xizmatlaridan foydalanish imkonini beradi. Ilova qulay interfeysga ega bo'lib, dunyoning eng ko'p ishlatiladigan 10 ta tilida mavjud — mahalliy va xalqaro sayohatchilar uchun qulay.\n\nYangi tizim yordamida mehmonlar qabulxonaga qo'ng'iroq qilmasdan xodimlar bilan bog'lanishlari va xizmat so'rashlari mumkin. Ilova quyidagi imkoniyatlarni o'z ichiga oladi:\n- Uyg'otish xizmati – kerakli vaqtni ilova orqali belgilash mumkin.\n- Taksi chaqirish – aeroport transferlari, shahar sayohatlari yoki ishbilarmonlik uchrashuvlari uchun.\n- Muammo haqida xabar berish – qolish davomida yuzaga kelgan muammolarni ilova orqali darhol bildirish.\n- Sharhlar bo'limi – Google, Yandex, TripAdvisor va boshqa platformalarda fikr qoldirish.\n- Qo'shimcha xizmatlar – bolalar beshigi, aeroport transferi, konferensiya zali bron qilish va boshqalar.\n\nPlatformaning asosiy xususiyatlaridan biri kecha-kunduz, 24/7 mavjud bo'lgan raqamli restoran menyusidir. Ilova orqali mehmonlar restoran taklif qiladigan taomlar va ichimliklarning keng tanlovini ko'rishlari mumkin:\n- Yangi salatlar\n- Birinchi taomlar va sho'rvalar\n- Issiq gazaklar\n- Asosiy taomlar\n- Pasta va spagetti\n- Shirinliklar\n- Choy va qahva\n- Gazaklar va tezkor taomlar\n- Moxito va sutli kokteyllar\n- Va boshqa ko'plab mazali taomlar\n\nUshbu platformaning ishga tushirilishi Safir mehmonxonasining innovatsiyalar va xizmat sifatiga sodiqligini aks ettiradi. Mehmonxona har bir mehmon uchun qulayroq va shaxsiylashtirilgan tajriba yaratishni maqsad qiladi."
+        "title": "Ohu Palace mehmonxonasi xona xizmati ilovasini taqdim etadi",
+        "excerpt": "Ohu Palace mehmonxonasi har bir mehmonning qolishini tezroq, osonroq va qulayroq qilish uchun yaratilgan yangi zamonaviy In-Room Service ilovasini taqdim etishdan faxrlanadi.",
+        "content": "Ohu Palace mehmonxonasi raqamli qulaylik va zamonaviy mehmondo'stlik yechimlari orqali har bir mehmonning qolishini tezroq, osonroq va qulayroq qilish uchun yaratilgan yangi zamonaviy In-Room Service ilovasini taqdim etishdan faxrlanadi.\n\nYangi platforma mehmonlarga har bir xonaga joylashtirilgan noyob QR kodni skanerlash orqali to'g'ridan-to'g'ri smartfonlaridan mehmonxona xizmatlaridan foydalanish imkonini beradi. Ilova qulay interfeysga ega bo'lib, dunyoning eng ko'p ishlatiladigan 10 ta tilida mavjud — mahalliy va xalqaro sayohatchilar uchun qulay.\n\nYangi tizim yordamida mehmonlar qabulxonaga qo'ng'iroq qilmasdan xodimlar bilan bog'lanishlari va xizmat so'rashlari mumkin. Ilova quyidagi imkoniyatlarni o'z ichiga oladi:\n- Uyg'otish xizmati – kerakli vaqtni ilova orqali belgilash mumkin.\n- Taksi chaqirish – aeroport transferlari, shahar sayohatlari yoki ishbilarmonlik uchrashuvlari uchun.\n- Muammo haqida xabar berish – qolish davomida yuzaga kelgan muammolarni ilova orqali darhol bildirish.\n- Sharhlar bo'limi – Google, Yandex, TripAdvisor va boshqa platformalarda fikr qoldirish.\n- Qo'shimcha xizmatlar – bolalar beshigi, aeroport transferi, konferensiya zali bron qilish va boshqalar.\n\nPlatformaning asosiy xususiyatlaridan biri kecha-kunduz, 24/7 mavjud bo'lgan raqamli restoran menyusidir. Ilova orqali mehmonlar restoran taklif qiladigan taomlar va ichimliklarning keng tanlovini ko'rishlari mumkin:\n- Yangi salatlar\n- Birinchi taomlar va sho'rvalar\n- Issiq gazaklar\n- Asosiy taomlar\n- Pasta va spagetti\n- Shirinliklar\n- Choy va qahva\n- Gazaklar va tezkor taomlar\n- Moxito va sutli kokteyllar\n- Va boshqa ko'plab mazali taomlar\n\nUshbu platformaning ishga tushirilishi Ohu Palace mehmonxonasining innovatsiyalar va xizmat sifatiga sodiqligini aks ettiradi. Mehmonxona har bir mehmon uchun qulayroq va shaxsiylashtirilgan tajriba yaratishni maqsad qiladi."
       }
     }
   },
@@ -323,17 +303,15 @@
   },
   "GeneralServices": {
     "title": "Xizmatlar va qulayliklar",
-    "subtitle": "Sizning qulayligingiz — bizning ustuvorligimiz",
+    "subtitle": "Ohu Palace Hotel istiqomatingiz imkon qadar qulay va yoqimli bo'lishi uchun keng ko'lamli xizmatlarni taklif etadi",
     "roomStayTitle": "Yashash davridagi xizmatlar",
     "learnMore": "Batafsil",
     "laundryTitle": "Kir yuvish xizmati",
     "laundryDesc": "Kiyimlaringizni yuvish va dazmollash xizmatini taqdim etamiz — tez va sifatli. Narxni bilish va buyurtma berish haqida ma'lumot uchun administrator bilan bog'laning.",
-    "billiardTitle": "Bilyard",
-    "billiardDesc": "Mehmonxonamizning qulay muhitida bilyard o'ynashdan zavqlaning. Band kundan keyin dam olish yoki do'stlar bilan vaqt o'tkazish uchun ajoyib joy.",
     "wifiTitle": "Yuqori tezlikdagi Wi-Fi",
-    "wifiDesc": "Mehmonxona bo'ylab yuqori tezlikdagi Wi-Fi.",
+    "wifiDesc": "Mehmonxonaning butun hududida bepul yuqori tezlikdagi Wi-Fi mavjud. Internetdan xonalarda ham, umumiy foydalanish zonalarida ham foydalanishingiz mumkin.",
     "parkingTitle": "Avtoturargoh",
-    "parkingDesc": "Mehmonxonamiz mehmonlari uchun bepul avtoturargoh.",
+    "parkingDesc": "Mehmonxona mehmonlari uchun bepul va qo'riqlanadigan avtoturargoh taqdim etiladi. To'xtash joylari mehmonxona kirish eshigi yonida joylashgan bo'lib, kechayu kunduz ochiq hamda yengil avtomobillar va mikroavtobuslar uchun mos.",
     "amenitiesTitle": "Qulayliklar",
     "amenities": {
       "tv": "Televizor",
@@ -405,7 +383,21 @@
     "spaTitle": "Fitnes va SPA",
     "spaDesc": "Zamonaviy jihozlar va fitnes zal.",
     "meetingsTitle": "Uchrashuvlar va tadbirlar",
-    "meetingsDesc": "Biznes uchrashuvlari va tadbirlar uchun to'liq jihozlangan konferensiya zallari."
+    "meetingsDesc": "Biznes uchrashuvlari va tadbirlar uchun to'liq jihozlangan konferensiya zallari.",
+    "poolSaunaTitle": "Basseyn va sauna",
+    "poolSaunaDesc": "Dam oling va quvvat oling! Toza suvli va qulay haroratli keng basseyn dam olish va faol suzish uchun juda mos. Sauna zo'riqishni yozish, o'zingizni yaxshi his qilish va kuchni tiklashga yordam beradi. Shinam muhitda tana va ruh uyg'unligini his eting! Ish vaqti 10:00 dan 22:00 gacha.",
+    "breakfastTitle": "Shved stoli nonushtasi",
+    "breakfastDesc": "Ohu Palace Hotelda tong shved stoli bilan boshlanadi — bu kuningizning ideal boshlanishi! Nonushtamizda yangi mevalar, xushbo'y pishiriqlar, mazali pishloq va kolbasalar, shuningdek har qanday didga mos issiq taomlarni topasiz. Shinam muhitda nonushtadan bahramand bo'ling va butun kunga quvvat oling!",
+    "fruitTitle": "Mevalar assortimenti",
+    "fruitDesc": "Mevali ta'm portlashi: har bir bo'lakda tetiklik, tabiiy shirinlik va salomatlik. Yorqin ta'mlar palitrasi: sizning rohatingiz uchun terilgan mavsumiy mevalar. Bir laganda tropik sehr — yoz ta'midan bahramand bo'ling!",
+    "dinnerTitle": "Set-menyu bo'yicha kechki ovqat",
+    "dinnerDesc": "Maxsus ishlab chiqilgan set-menyu bo'yicha mazali kechki ovqatdan bahramand bo'ling. Istiqomat narxiga bitta birinchi taom bepul kiritilgan. Kechki ovqat har kuni 18:00 dan 21:00 gacha beriladi. Yuqori sifatli xizmatni ta'minlash uchun buyurtmani oldindan rasmiylashtirishingizni so'raymiz — oshpazlarimiz taomlarni aynan siz kelishingizga yangi masalliqlardan tayyorlaydi.",
+    "transferTitle": "Aeroport transferi",
+    "transferDesc": "Aeroportga/aeroportdan transfer xizmati bilan sayohatingizni imkon qadar qulay qiling. Haydovchimiz sizni belgilangan vaqtda kutib oladi va qulay avtomobilda mehmonxonaga yoki aeroportga xavfsiz yetkazadi. Transferni kamida 24 soat oldin, kelish yoki uchish sanasi va vaqti, reys raqami, mehmonlar soni va aloqa telefon raqamini ko'rsatgan holda band qilishingizni tavsiya etamiz. Xizmat narxini bron qilishda yoki qabul xizmatidan aniqlang.",
+    "reception24Title": "Kunu tun qabul xizmati",
+    "reception24Desc": "Qabul stoli kechayu kunduz xizmatingizda — istalgan vaqtda ro'yxatdan o'ting, yordam oling yoki so'rov qoldiring.",
+    "conciergeTitle": "Konsyerj xizmatlari",
+    "conciergeDesc": "Konsyerj xizmatimiz ekskursiyalarni bron qilish, transport va istiqomatingiz davomidagi har qanday so'rovlarda yordam beradi."
   },
   "DatePicker": {
     "months": [
@@ -462,9 +454,9 @@
         "linkText": "Gastrobarga tashrif →"
       },
       "spa": {
-        "title": "Fitnes va SPA",
-        "description": "Mashq qiling yoki shunchaki dam oling. Fitnes zalimiz to'liq jihozlangan, yopiq havzamiz esa band kundan keyin tinchlanish uchun qulay joy.",
-        "linkText": "Dam olish →"
+        "title": "Basseyn va sauna",
+        "description": "Toza va qulay haroratli suvga ega keng basseynda dam oling, saunada kuch to'plang. Har kuni 10:00 dan 22:00 gacha.",
+        "linkText": "Dam oling →"
       },
       "meetings": {
         "title": "Uchrashuvlar va tadbirlar",
@@ -505,7 +497,7 @@
       "terms": "Yashash shartlari",
       "cancellation": "Bekor qilish siyosati"
     },
-    "brandBlurb": "Safir Hotel — Farg‘ona markazida joylashgan premium mehmondo‘stlik. Qulaylik, nafislik va an’analarni his eting.",
+    "brandBlurb": "Ohu Palace Hotel — Farg‘ona markazida joylashgan premium mehmondo‘stlik. Qulaylik, nafislik va an’analarni his eting.",
     "rights": "Barcha huquqlar himoyalangan."
   },
   "ReviewsWidget": {
@@ -517,7 +509,7 @@
   },
   "ReviewsPage": {
     "title": "Mehmonlar sharhlari",
-    "subtitle": "Mehmonlarimiz Safir Hotel haqida qanday fikrda",
+    "subtitle": "Mehmonlarimiz Ohu Palace Hotel haqida qanday fikrda",
     "failedToLoad": "Sharhlarni yuklash muvaffaqiyatsiz bo'ldi. Keyinroq qayta urinib ko'ring.",
     "retry": "Qayta urinish",
     "reviewsInfo": "{count} / {total} sharhlar",
@@ -538,7 +530,7 @@
     "showTranslation": "Tarjimani ko'rsatish",
     "reviewResponse": "Sharhga javob:",
     "writeReviewTitle": "Dam olishingiz yoqdimi?",
-    "writeReviewDesc": "Taassurotlaringiz bilan o'rtoqlashing va kelajakdagi mehmonlarga Safir Hotelni tanlashda yordam bering. O'zingizga qulay platformada sharh qoldiring.",
+    "writeReviewDesc": "Taassurotlaringiz bilan o'rtoqlashing va kelajakdagi mehmonlarga Ohu Palace Hotelni tanlashda yordam bering. O'zingizga qulay platformada sharh qoldiring.",
     "writeReviewAction": "Sharh qoldirish"
   },
   "NotFound": {
@@ -547,29 +539,29 @@
     "returnHome": "Bosh sahifaga qaytish"
   },
   "Meta": {
-    "homeTitle": "Safir Hotel Farg'ona — Farg'ona shahridagi zamonaviy mehmonxona",
-    "homeDesc": "Farg'ona markazidagi Safir Hotelda haqiqiy mehmon kutish, premium xonalar va zamonaviy qulaylik. To'g'ridan-to'g'ri band qiling va 19% gacha tejang — isitilgan bassein, gastrobar va qulay joylashuv.",
-    "aboutTitle": "Biz haqimizda — Safir Hotel Farg'ona",
-    "aboutDesc": "Safir Hotel Farg'ona haqida ko'proq bilib oling: mehmondo'stlik standartlari, kirish-chiqish siyosati va joylashuv.",
-    "roomsTitle": "Xonalar va lyukslar — Safir Hotel Farg'ona",
-    "roomsDesc": "Safir Hotel Farg'onadagi 63 ta premium xona va lyuksni ko'ring. Individual iqlim nazorati, ortopedik to'shak va tez Wi-Fi.",
-    "galleryTitle": "Fotogalereya — Safir Hotel Farg'ona",
-    "galleryDesc": "Safir Hotel Farg'onaning xonalari, isitilgan basseini, gastrobari va konferens-zallarining foto-ekskursiyasini ko'ring.",
-    "servicesTitle": "Xizmatlar va qulayliklar — Safir Hotel Farg'ona",
-    "servicesDesc": "Safir Hotel Farg'onadagi premium xizmatlarni kashf eting: isitilgan bassein, SPA-hammom va faqat mehmonlar uchun eksklyuziv gastrobar.",
-    "gastrobarTitle": "Gastrobar — Safir Hotel Farg'ona",
-    "gastrobarDesc": "Safir Hotel Farg'onadagi eksklyuziv gastrobarda ajoyib taomlar va qulay muhitdan bahramand bo'ling.",
-    "spaTitle": "Fitnes va SPA — Safir Hotel Farg'ona",
-    "spaDesc": "Safir Hotel Farg'onadagi zamonaviy fitnes markazi va an'anaviy hammom-SPAda dam oling va kuchingizni tiklang.",
-    "meetingsTitle": "Konferenslar va tadbirlar — Safir Hotel Farg'ona",
-    "meetingsDesc": "Safir Hotel Farg'onadagi zamonaviy konferens-zallar va har qanday tadbir uchun professional maydonlarni band qiling.",
-    "bookingTitle": "To'g'ridan-to'g'ri band qiling va 19% gacha tejang — Safir Hotel Farg'ona",
-    "bookingDesc": "Safir Hotel Farg'onaning rasmiy saytida band qiling va darhol 10% tejang — ro'yxatdan o'tib 19% gacha tejang. Eng yaxshi to'g'ridan-to'g'ri narxlar.",
-    "contactsTitle": "Aloqa — Safir Hotel Farg'ona",
-    "contactsDesc": "Manzil: Moturudiy ko'chasi 30V/2, Farg'ona. Tel: +998 94 559 00 77. Kirish 14:00, chiqish 12:00.",
-    "reviewsTitle": "Mehmonlar sharhlari — Safir Hotel Farg'ona",
-    "reviewsDesc": "Safir Hotel Farg'onada tunagan mehmonlarning haqiqiy sharhlarini o'qing: xizmat, tozalik, joylashuv va qulaylik. O'z sharhingizni Google Maps, Yandex Xarita yoki Tripadvisor'da qoldiring.",
-    "newsTitle": "Yangiliklar — Safir Hotel Farg'ona",
-    "newsDesc": "Safir Hotel Farg'onaning eng so'nggi yangiliklari, yutuqlari va e'lonlari."
+    "homeTitle": "Ohu Palace Hotel Farg'ona — Farg'ona shahridagi zamonaviy mehmonxona",
+    "homeDesc": "Farg'ona markazidagi Ohu Palace Hotelda haqiqiy mehmon kutish, premium xonalar va zamonaviy qulaylik. To'g'ridan-to'g'ri band qiling va 19% gacha tejang — isitilgan bassein, gastrobar va qulay joylashuv.",
+    "aboutTitle": "Biz haqimizda — Ohu Palace Hotel Farg'ona",
+    "aboutDesc": "Ohu Palace Hotel Farg'ona haqida ko'proq bilib oling: mehmondo'stlik standartlari, kirish-chiqish siyosati va joylashuv.",
+    "roomsTitle": "Xonalar va lyukslar — Ohu Palace Hotel Farg'ona",
+    "roomsDesc": "Ohu Palace Hotel xonalari — shinam standart xonalardan tortib nafis lyuksgacha. Zamonaviy qulayliklar, bepul Wi-Fi va puxta o'ylangan dizayn.",
+    "galleryTitle": "Fotogalereya — Ohu Palace Hotel Farg'ona",
+    "galleryDesc": "Ohu Palace Hotel Farg'onaning xonalari, isitilgan basseini, gastrobari va konferens-zallarining foto-ekskursiyasini ko'ring.",
+    "servicesTitle": "Xizmatlar va qulayliklar — Ohu Palace Hotel Farg'ona",
+    "servicesDesc": "Ohu Palace Hotel xizmatlari: basseyn va sauna, shved stoli nonushtasi, set-menyu kechki ovqati, aeroport transferi, bepul Wi-Fi va qo'riqlanadigan avtoturargoh.",
+    "gastrobarTitle": "Gastrobar — Ohu Palace Hotel Farg'ona",
+    "gastrobarDesc": "Ohu Palace Hotel Farg'onadagi eksklyuziv gastrobarda ajoyib taomlar va qulay muhitdan bahramand bo'ling.",
+    "spaTitle": "Basseyn va sauna — Ohu Palace Hotel Fergana",
+    "spaDesc": "Ohu Palace Hotelning keng basseyni va saunasida dam oling va kuch to'plang. Har kuni 10:00 dan 22:00 gacha.",
+    "meetingsTitle": "Konferenslar va tadbirlar — Ohu Palace Hotel Farg'ona",
+    "meetingsDesc": "Ohu Palace Hotel Farg'onadagi zamonaviy konferens-zallar va har qanday tadbir uchun professional maydonlarni band qiling.",
+    "bookingTitle": "To'g'ridan-to'g'ri band qiling va 19% gacha tejang — Ohu Palace Hotel Farg'ona",
+    "bookingDesc": "Ohu Palace Hotel Farg'onaning rasmiy saytida band qiling va darhol 10% tejang — ro'yxatdan o'tib 19% gacha tejang. Eng yaxshi to'g'ridan-to'g'ri narxlar.",
+    "contactsTitle": "Aloqa — Ohu Palace Hotel Farg'ona",
+    "contactsDesc": "Manzil: Mustaqillik ko'chasi, Farg'ona. Tel: +998 95 816 10 10. Kirish 14:00, chiqish 12:00.",
+    "reviewsTitle": "Mehmonlar sharhlari — Ohu Palace Hotel Farg'ona",
+    "reviewsDesc": "Ohu Palace Hotel Farg'onada tunagan mehmonlarning haqiqiy sharhlarini o'qing: xizmat, tozalik, joylashuv va qulaylik. O'z sharhingizni Google Maps, Yandex Xarita yoki Tripadvisor'da qoldiring.",
+    "newsTitle": "Yangiliklar — Ohu Palace Hotel Farg'ona",
+    "newsDesc": "Ohu Palace Hotel Farg'onaning eng so'nggi yangiliklari, yutuqlari va e'lonlari."
   }
 }

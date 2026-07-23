@@ -54,7 +54,7 @@ export default function AboutView() {
           <div className="relative w-full overflow-hidden rounded-sm aspect-[4/3] lg:aspect-square max-h-[320px]">
             <ResponsiveImage
               src="/images/hotel/rooms/lux/king/2.webp"
-              alt="Safir Hotel Interior"
+              alt="Ohu Palace Hotel Interior"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"
@@ -193,6 +193,7 @@ export default function AboutView() {
           <HotelMap />
         </div>
         <div className="flex gap-3 mt-3">
+          {/* TODO: update map links to Ohu Palace Hotel location (currently the old Safir pin) */}
           <a
             href="https://maps.app.goo.gl/ZARm4dxEuKgBvWki8"
             target="_blank"

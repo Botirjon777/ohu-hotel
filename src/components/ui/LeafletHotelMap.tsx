@@ -8,6 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { useRoomPrices } from "@/hooks/useRoomPrices";
 
+// TODO: update to Ohu Palace Hotel's coordinates (Mustakillik Street, Fergana) — currently the old Safir location
 const HOTEL_POSITION: [number, number] = [40.3693934, 71.7868168];
 
 // Gold map pin matching the site palette
@@ -48,11 +49,11 @@ export default function LeafletHotelMap() {
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
       />
-      <Marker position={HOTEL_POSITION} icon={pinIcon} ref={markerRef} title="Safir Hotel Map Pin" alt="Safir Hotel Map Pin">
+      <Marker position={HOTEL_POSITION} icon={pinIcon} ref={markerRef} title="Ohu Palace Hotel Map Pin" alt="Ohu Palace Hotel Map Pin">
         <Popup className="hotel-map-popup" autoClose={false} closeOnClick={false}>
           <div className="w-[170px] sm:w-[220px]">
             <p className="text-sm sm:text-base text-text-dark font-medium m-0 pr-4">
-              Safir Hotel
+              Ohu Palace Hotel
             </p>
             <p className="text-[10px] sm:text-xs text-text-mid font-light mt-0.5 sm:mt-1 mb-2 sm:mb-3 leading-relaxed">
               {t("addressText")}

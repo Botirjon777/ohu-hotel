@@ -18,12 +18,12 @@
     }
   },
   "Hero": {
-    "titlePart1": "— Safir Hotel —",
+    "titlePart1": "— Ohu Palace Hotel —",
     "titleEm": "Where Comfort ",
     "titlePart2": "Meets Elegance",
     "reserveStay": "Reserve Your Stay",
     "discoverMore": "Discover More",
-    "welcomeSub": "Experience genuine hospitality and modern comfort in the heart of Fergana. Safir Hotel — a place you will want to return to."
+    "welcomeSub": "Experience genuine hospitality and modern comfort in the heart of Fergana. Ohu Palace Hotel — a place you will want to return to."
   },
   "Booking": {
     "checkIn": "Check In",
@@ -46,8 +46,8 @@
     "storyTitle1": "A Hotel Built",
     "storyTitleEm": "Around",
     "storyTitle2": "Your Comfort",
-    "description1": "Safir Hotel was founded with a clear purpose: to offer every guest a warm welcome, a well-appointed room, and attentive service. Located in a convenient part of Fergana city, we are a natural choice for both business travelers and those visiting for leisure.",
-    "description2": "Each of our 87 rooms is designed with care — comfortable beds, quality linens, modern amenities, and a calm atmosphere that lets you rest and recharge. At Safir, we believe good hospitality is about the details that make you feel at home.",
+    "description1": "Ohu Palace Hotel was founded with a clear purpose: to offer every guest a warm welcome, a well-appointed room, and attentive service. Located in a convenient part of Fergana city, we are a natural choice for both business travelers and those visiting for leisure.",
+    "description2": "Each of our 87 rooms is designed with care — comfortable beds, quality linens, modern amenities, and a calm atmosphere that lets you rest and recharge. At Ohu Palace, we believe good hospitality is about the details that make you feel at home.",
     "stats": {
       "rooms": "Rooms & Suites",
       "dining": "Dining Venues",
@@ -62,11 +62,11 @@
     "heartOfEverything": "At the Heart of Fergana",
     "subtext": "Our hotel is conveniently located in the heart of Fergana city, near major attractions and main transport arteries. You can easily reach us by car, taxi or public transport. Use the map to build the most convenient route.",
     "address": "Address",
-    "addressText": "Farg'ona shahar, Moturudiy ko'chasi, 30V/2",
+    "addressText": "Mustakillik Street, 150100, Fergana",
     "reservations": "Reservations",
-    "phone": "+998 94 559 00 77",
+    "phone": "+998 95 816 10 10",
     "email": "Email",
-    "emailAddress": "safirhotel2024@gmail.com",
+    "emailAddress": "ohupalace@gmail.com",
     "checkInOut": "Check-in / Check-out",
     "checkInOutValue": "From 14:00 / Until 12:00",
     "fromPrice": "from <b>{price} UZS</b>",
@@ -76,33 +76,25 @@
     "featuredAmenities": "Featured Amenities",
     "allAmenities": "All Amenities",
     "slides": {
-      "hotel-day": {
-        "subtitle": "Welcome to Safir",
+      "ohu-hotel": {
+        "subtitle": "Welcome to Ohu Palace",
         "title": "A Place to Feel at Home"
-      },
-      "hotel-night": {
-        "subtitle": "Evening Atmosphere",
-        "title": "A Calm Night Stay"
-      },
-      "reception": {
-        "subtitle": "First Impressions",
-        "title": "A Warm Welcome"
-      },
-      "restaurant": {
-        "subtitle": "Good Food, Good Mood",
-        "title": "Enjoy Every Meal"
       },
       "pool": {
         "subtitle": "Relax and Unwind",
-        "title": "Indoor Pool"
+        "title": "Pool and Sauna"
+      },
+      "spa": {
+        "subtitle": "Harmony of Body and Soul",
+        "title": "Sauna and Relaxation"
       },
       "breakfast": {
         "subtitle": "A Great Start",
         "title": "Buffet Breakfast"
       },
-      "billiard": {
-        "subtitle": "Leisure & Play",
-        "title": "Billiard Room"
+      "room": {
+        "subtitle": "Rest and Comfort",
+        "title": "Cozy Rooms"
       }
     },
     "title": "Designed for Your",
@@ -145,7 +137,7 @@
     "conference": "Conference",
     "backToHome": "Back to Home",
     "sections": {
-      "hotel": "Safir Hotel",
+      "hotel": "Ohu Palace Hotel",
       "conference": "Conference Halls",
       "rooms": "Rooms & Suites"
     },
@@ -175,8 +167,8 @@
     "viewRooms": "View Rooms"
   },
   "AboutPage": {
-    "title": "About Safir Hotel",
-    "welcome": "Welcome to Safir Hotel — a place where comfort and style meet a high level of service. Our hotel is located in a convenient area of Fergana city, making it an excellent choice for both business and leisure trips. We offer our guests cozy rooms, modern amenities, and an atmosphere that supports complete relaxation. At Safir Hotel, we take care of every guest by providing high-quality services such as free Wi-Fi, a restaurant, a 24-hour front desk, and other amenities that ensure a comfortable stay. Each room is furnished with attention to detail, and our varied rates are suitable for any type of traveler. Stay with us and enjoy the hospitality that will make your time at Safir Hotel truly memorable.",
+    "title": "About Ohu Palace Hotel",
+    "welcome": "Welcome to Ohu Palace Hotel — a place where comfort and style meet a high level of service. Our hotel is located in a convenient area of Fergana city, making it an excellent choice for both business and leisure trips. We offer our guests cozy rooms, modern amenities, and an atmosphere that supports complete relaxation. At Ohu Palace Hotel, we take care of every guest by providing high-quality services such as free Wi-Fi, a restaurant, a 24-hour front desk, and other amenities that ensure a comfortable stay. Each room is furnished with attention to detail, and our varied rates are suitable for any type of traveler. Stay with us and enjoy the hospitality that will make your time at Ohu Palace Hotel truly memorable.",
     "termsTitle": "Terms of stay",
     "earlyCheckIn": "Early check-in:",
     "early1": "From 00:00 to 05:59 — an additional payment of 100% of the cost per night.",
@@ -195,7 +187,7 @@
   },
   "RoomsPage": {
     "title": "Rooms & Suites",
-    "subtitle": "Find the room that suits you best — comfortable, clean, and well-equipped.",
+    "subtitle": "Every room at Ohu Palace Hotel is thought out to the smallest detail to meet the needs of even the most discerning guests.",
     "explore": "Explore Room",
     "from": "From",
     "bookNow": "Book Now",
@@ -205,47 +197,35 @@
     "size": "Size",
     "capacity": "Capacity",
     "details": {
-      "deluxe-king": {
-        "title": "Deluxe King Room",
-        "description": "Our Deluxe King Room is a great choice for couples or those who appreciate space and comfort. The room has a large double bed measuring 2.00 × 1.90 m with high quality linens, which will give you a restful and undisturbed sleep.",
-        "capacity": "2 Adults",
-        "size": "15m²"
-      },
-      "superior-king": {
-        "title": "Superior King Room",
-        "description": "The Superior King Room combines spaciousness and a refined atmosphere. A large King Size bed measuring 2.00 × 1.80 m with high-quality linens ensures a good night's rest, and the tastefully furnished interior creates a comfortable and welcoming environment.",
-        "capacity": "2 Adults",
-        "size": "25m²"
-      },
-      "superior-twin": {
-        "title": "Superior Twin Room",
-        "description": "Our Superior Twin Room is designed for the comfort of two guests. The room has two spacious single beds measuring 2.00 × 1.00 m each, with high-quality linens that will ensure a healthy and restful sleep.",
-        "capacity": "2 Adults",
-        "size": "22m²"
-      },
-      "deluxe-twin": {
-        "title": "Deluxe Twin Room",
-        "description": "Our Deluxe Twin Room is ideal for friends, colleagues or family members who prefer separate beds. The room has two single beds (1.90 × 1.00 m each) with high-quality linens that ensure a comfortable and restful night's sleep.",
-        "capacity": "2 Adults",
-        "size": "15m²"
-      },
-      "superior-family": {
-        "title": "Superior Family Room",
-        "description": "The Superior Family Room is a practical and comfortable choice for families. The spacious room includes one King Size bed (2.10 × 2.00 m) and one single bed (2.10 × 1.00 m), giving everyone their own space.",
-        "capacity": "3 Adults",
-        "size": "25m²"
-      },
-      "standart": {
+      "standard-single": {
         "title": "Standard Single Room",
-        "description": "A well-suited option for a solo traveler, featuring a comfortable 2.10 × 1.00 m bed and all the essentials for a relaxed and convenient stay.",
-        "capacity": "1 Adult",
-        "size": "15m²"
+        "description": "An ideal choice for solo travellers or business guests. This comfortable, functional room is equipped with everything you need for a pleasant stay: a cosy single bed, a work area, a flat-screen TV, free Wi-Fi and a minibar. The snug interior and well-planned space ensure a restful stay.",
+        "size": "1 single bed",
+        "capacity": "1 Guest"
       },
-      "apartment": {
-        "title": "Apartment",
-        "description": "A spacious three-room apartment designed for maximum comfort. Features separate living areas, multiple TV sets, a fully equipped kitchenette, and a premium bathroom with heated floors.",
-        "capacity": "3 Adults",
-        "size": "3 Rooms"
+      "standard-twin": {
+        "title": "Standard Twin Room",
+        "description": "A spacious, light-filled room that is perfect for friends or colleagues travelling together. It features two comfortable single beds, a work desk, modern appliances and every essential amenity. Elegant design and a cosy atmosphere create a comfortable setting for your stay.",
+        "size": "2 single beds",
+        "capacity": "2 Guests"
+      },
+      "standard-triple": {
+        "title": "Standard Triple Room",
+        "description": "A roomy option for small groups or families. The room offers three single beds along with all the appliances and amenities you need for a comfortable stay. The interior is finished in calm tones to help you relax after a busy day.",
+        "size": "3 single beds",
+        "capacity": "3 Guests"
+      },
+      "deluxe-triple": {
+        "title": "Deluxe Triple Room",
+        "description": "This room offers an elevated level of comfort and elegance. The spacious room comes with three single beds or one large bed plus a single bed, a soft seating area and modern appliances. Guests enjoy extra privileges including bathrobes, slippers and premium toiletries.",
+        "size": "3 single beds or 1 double + 1 single",
+        "capacity": "3 Guests"
+      },
+      "lux": {
+        "title": "Suite",
+        "description": "The Suite is the embodiment of refinement and luxury. The spacious apartment includes a separate bedroom with a large bed and a cosy living area. Elegant interiors, soft furniture, a work desk and modern equipment create an atmosphere of comfort and prestige. Extra amenities such as a coffee machine, upgraded toiletries and enhanced service make a stay in the Suite truly unforgettable.",
+        "size": "1 king bed",
+        "capacity": "2 Guests"
       }
     }
   },
@@ -261,19 +241,19 @@
     "oldestFirst": "Oldest First",
     "items": {
       "food-safety-cert": {
-        "title": "Safir Hotel Restaurant Receives International Food Safety Certification",
-        "excerpt": "Safir Hotel's restaurant has officially been awarded the internationally recognized ISO 22000:2019 Food Safety Management System Certification.",
-        "content": "Safir Hotel is proud to announce that the hotel's restaurant has officially been awarded the internationally recognized ISO 22000:2019 Food Safety Management System Certification.\n\nThe certification was issued by the Management Systems Certification Body of the \"Tourism Services Certification Center\" under the National Certification System of the Republic of Uzbekistan. The certificate confirms that the restaurant operations at Safir Hotel comply with the strict requirements of O'z DSt ISO 22000:2019 standards in food safety management.\n\nThis achievement reflects our ongoing commitment to providing guests with high-quality dining experiences, safe food preparation processes, and professional hospitality services. The certification covers the organization of catering services, including food preparation, storage, and food service operations.\n\nAt Safir Hotel, guest satisfaction, hygiene, and service excellence remain our highest priorities. Receiving this certification is another important milestone in strengthening trust with our guests and partners while maintaining international hospitality standards.\n\nWe sincerely thank our dedicated team for their professionalism and continuous efforts that made this accomplishment possible.\n\nStay connected with Safir Hotel for more updates and exciting developments."
+        "title": "Ohu Palace Hotel Restaurant Receives International Food Safety Certification",
+        "excerpt": "Ohu Palace Hotel's restaurant has officially been awarded the internationally recognized ISO 22000:2019 Food Safety Management System Certification.",
+        "content": "Ohu Palace Hotel is proud to announce that the hotel's restaurant has officially been awarded the internationally recognized ISO 22000:2019 Food Safety Management System Certification.\n\nThe certification was issued by the Management Systems Certification Body of the \"Tourism Services Certification Center\" under the National Certification System of the Republic of Uzbekistan. The certificate confirms that the restaurant operations at Ohu Palace Hotel comply with the strict requirements of O'z DSt ISO 22000:2019 standards in food safety management.\n\nThis achievement reflects our ongoing commitment to providing guests with high-quality dining experiences, safe food preparation processes, and professional hospitality services. The certification covers the organization of catering services, including food preparation, storage, and food service operations.\n\nAt Ohu Palace Hotel, guest satisfaction, hygiene, and service excellence remain our highest priorities. Receiving this certification is another important milestone in strengthening trust with our guests and partners while maintaining international hospitality standards.\n\nWe sincerely thank our dedicated team for their professionalism and continuous efforts that made this accomplishment possible.\n\nStay connected with Ohu Palace Hotel for more updates and exciting developments."
       },
       "quality-management-cert": {
-        "title": "Safir Hotel Achieves ISO 9001:2015 Quality Management Certification",
-        "excerpt": "Safir Hotel has officially received the internationally recognized ISO 9001:2015 Quality Management System Certification.",
-        "content": "Safir Hotel is delighted to announce that the hotel has officially received the internationally recognized ISO 9001:2015 Quality Management System Certification.\n\nThe certification was issued by the Management Systems Certification Body of the \"Tourism Services Certification Center\" under the National Certification System of the Republic of Uzbekistan. This recognition confirms that Safir Hotel's management system fully complies with the international standards established by O'z DSt ISO 9001:2015.\n\nThe certification applies to the hotel's hospitality services and demonstrates Safir Hotel's commitment to delivering consistent service quality, improving operational efficiency, and ensuring guest satisfaction at every stage of the guest experience.\n\nReceiving the ISO 9001:2015 certification is an important milestone for Safir Hotel and reflects the hotel's dedication to continuous improvement, professional management, and excellence in hospitality services.\n\nWe would like to express our sincere gratitude to our team members and partners whose hard work and commitment contributed to this achievement.\n\nSafir Hotel remains focused on providing exceptional comfort, reliable service, and world-class hospitality experiences for every guest."
+        "title": "Ohu Palace Hotel Achieves ISO 9001:2015 Quality Management Certification",
+        "excerpt": "Ohu Palace Hotel has officially received the internationally recognized ISO 9001:2015 Quality Management System Certification.",
+        "content": "Ohu Palace Hotel is delighted to announce that the hotel has officially received the internationally recognized ISO 9001:2015 Quality Management System Certification.\n\nThe certification was issued by the Management Systems Certification Body of the \"Tourism Services Certification Center\" under the National Certification System of the Republic of Uzbekistan. This recognition confirms that Ohu Palace Hotel's management system fully complies with the international standards established by O'z DSt ISO 9001:2015.\n\nThe certification applies to the hotel's hospitality services and demonstrates Ohu Palace Hotel's commitment to delivering consistent service quality, improving operational efficiency, and ensuring guest satisfaction at every stage of the guest experience.\n\nReceiving the ISO 9001:2015 certification is an important milestone for Ohu Palace Hotel and reflects the hotel's dedication to continuous improvement, professional management, and excellence in hospitality services.\n\nWe would like to express our sincere gratitude to our team members and partners whose hard work and commitment contributed to this achievement.\n\nOhu Palace Hotel remains focused on providing exceptional comfort, reliable service, and world-class hospitality experiences for every guest."
       },
       "smart-in-room-service": {
-        "title": "Safir Hotel Introduces Smart In-Room Service App for a More Comfortable Guest Experience",
-        "excerpt": "Safir Hotel is proud to introduce its new modern In-Room Service Application, created to make every guest's stay faster, easier, and more comfortable.",
-        "content": "Safir Hotel is proud to introduce its new modern In-Room Service Application, created to make every guest's stay faster, easier, and more comfortable through digital convenience and smart hospitality solutions.\n\nThe new platform allows guests to access hotel services directly from their smartphones by simply scanning the unique QR code placed inside each room. The application features a clean and user-friendly interface and is available in 10 of the world's most commonly used languages, making it convenient for both local and international travelers.\n\nWith the new in-room service system, guests can quickly communicate with hotel staff and request services without needing to call the reception desk. The application includes several practical and guest-focused features, including:\n- Wake-Up Call Request – guests can set their preferred wake-up time directly through the app, allowing the reception team to contact them at the scheduled time.\n- Taxi Request Service – guests can easily request a taxi through the platform for airport transfers, city travel, or business meetings.\n- Problem Reporting Feature – if guests experience any issue during their stay, they can instantly report it through the app for faster assistance and resolution.\n- Guest Review Section – visitors can conveniently leave feedback and share their experiences on major international platforms such as Google, Yandex, TripAdvisor, and other popular review websites.\n- Additional Hotel Services – guests can request extra amenities and services, including baby cradles, airport transfers, conference hall reservations, and more.\n\nOne of the key highlights of the platform is the fully digital restaurant menu, available 24/7. Through the app, guests can explore a wide selection of dishes and beverages offered by the hotel restaurant, including:\n- Fresh salads\n- First courses and soups\n- Hot appetizers\n- Main courses\n- Pasta and spaghetti\n- Desserts\n- Tea and coffee\n- Snacks and fast food\n- Mojitos and milkshakes\n- And many other delicious options\n\nThe launch of this digital platform reflects Safir Hotel's commitment to innovation, service quality, and modern guest expectations. By combining hospitality with technology, the hotel aims to provide a smoother, more interactive, and personalized experience for every guest.\n\nAs part of its ongoing development strategy, Safir Hotel continues to invest in smart solutions that improve convenience, efficiency, and overall guest satisfaction while maintaining the warm hospitality and professional service the hotel is known for."
+        "title": "Ohu Palace Hotel Introduces Smart In-Room Service App for a More Comfortable Guest Experience",
+        "excerpt": "Ohu Palace Hotel is proud to introduce its new modern In-Room Service Application, created to make every guest's stay faster, easier, and more comfortable.",
+        "content": "Ohu Palace Hotel is proud to introduce its new modern In-Room Service Application, created to make every guest's stay faster, easier, and more comfortable through digital convenience and smart hospitality solutions.\n\nThe new platform allows guests to access hotel services directly from their smartphones by simply scanning the unique QR code placed inside each room. The application features a clean and user-friendly interface and is available in 10 of the world's most commonly used languages, making it convenient for both local and international travelers.\n\nWith the new in-room service system, guests can quickly communicate with hotel staff and request services without needing to call the reception desk. The application includes several practical and guest-focused features, including:\n- Wake-Up Call Request – guests can set their preferred wake-up time directly through the app, allowing the reception team to contact them at the scheduled time.\n- Taxi Request Service – guests can easily request a taxi through the platform for airport transfers, city travel, or business meetings.\n- Problem Reporting Feature – if guests experience any issue during their stay, they can instantly report it through the app for faster assistance and resolution.\n- Guest Review Section – visitors can conveniently leave feedback and share their experiences on major international platforms such as Google, Yandex, TripAdvisor, and other popular review websites.\n- Additional Hotel Services – guests can request extra amenities and services, including baby cradles, airport transfers, conference hall reservations, and more.\n\nOne of the key highlights of the platform is the fully digital restaurant menu, available 24/7. Through the app, guests can explore a wide selection of dishes and beverages offered by the hotel restaurant, including:\n- Fresh salads\n- First courses and soups\n- Hot appetizers\n- Main courses\n- Pasta and spaghetti\n- Desserts\n- Tea and coffee\n- Snacks and fast food\n- Mojitos and milkshakes\n- And many other delicious options\n\nThe launch of this digital platform reflects Ohu Palace Hotel's commitment to innovation, service quality, and modern guest expectations. By combining hospitality with technology, the hotel aims to provide a smoother, more interactive, and personalized experience for every guest.\n\nAs part of its ongoing development strategy, Ohu Palace Hotel continues to invest in smart solutions that improve convenience, efficiency, and overall guest satisfaction while maintaining the warm hospitality and professional service the hotel is known for."
       }
     }
   },
@@ -323,17 +303,15 @@
   },
   "GeneralServices": {
     "title": "Services & Amenities",
-    "subtitle": "Your Comfort is Our Priority",
+    "subtitle": "Ohu Palace Hotel offers a wide range of services to make your stay as comfortable and enjoyable as possible",
     "roomStayTitle": "Services with Room Stay",
     "learnMore": "Learn More",
     "laundryTitle": "Laundry",
     "laundryDesc": "We offer laundry and ironing services for your convenience. Fast and reliable, so your clothes are always ready when you need them. To place an order and confirm the cost, please contact the administrator.",
-    "billiardTitle": "Billiard",
-    "billiardDesc": "Enjoy a game of billiards in the comfortable surroundings of our hotel. A great way to relax after a busy day or spend an evening with friends.",
     "wifiTitle": "High-speed Wi-Fi",
-    "wifiDesc": "High-speed Wi-Fi throughout the hotel.",
+    "wifiDesc": "Free high-speed Wi-Fi is available throughout the hotel. You can use the internet both in your room and in all public areas.",
     "parkingTitle": "Parking Space",
-    "parkingDesc": "Free parking for our hotel guests.",
+    "parkingDesc": "Free, secure parking is provided for hotel guests. Parking spaces are located next to the hotel entrance, are available around the clock and suit both cars and minibuses.",
     "amenitiesTitle": "Amenities",
     "amenities": {
       "tv": "TV set",
@@ -405,7 +383,21 @@
     "spaTitle": "Fitness & SPA",
     "spaDesc": "Modern equipment and a well-equipped fitness area for your workouts.",
     "meetingsTitle": "Meetings & Events",
-    "meetingsDesc": "Fully equipped conference rooms for business meetings and events."
+    "meetingsDesc": "Fully equipped conference rooms for business meetings and events.",
+    "poolSaunaTitle": "Pool & Sauna",
+    "poolSaunaDesc": "Relax and recharge! The spacious pool with clean water at a comfortable temperature is perfect for both leisure and active swimming. The sauna helps relieve tension, improve well-being and restore your energy. Feel the harmony of body and soul in a cosy atmosphere! Open daily from 10:00 to 22:00.",
+    "breakfastTitle": "Buffet Breakfast",
+    "breakfastDesc": "Mornings at Ohu Palace Hotel begin with a buffet breakfast — the perfect start to your day! You will find a variety of fresh fruit, fragrant pastries, delicious cheeses and cold cuts, as well as hot dishes for every taste. Enjoy breakfast in a cosy atmosphere and recharge for the whole day!",
+    "fruitTitle": "Fruit Assortment",
+    "fruitDesc": "A burst of fruit flavour: freshness, natural sweetness and health in every slice. A bright palette of seasonal fruit picked for your enjoyment — tropical magic on one plate, enjoy the taste of summer!",
+    "dinnerTitle": "Set-Menu Dinner",
+    "dinnerDesc": "Enjoy a delicious dinner from a specially designed set menu. One first course is included in your room rate free of charge. Dinner is served daily from 18:00 to 21:00. To ensure the best service, please place your order in advance — our chefs will prepare your dishes from fresh ingredients especially for your arrival.",
+    "transferTitle": "Airport Transfer",
+    "transferDesc": "Make your journey as comfortable as possible with our airport transfer service. Our driver will meet you at the agreed time and take you safely to the hotel or airport in a comfortable car. Please book your transfer at least 24 hours in advance, stating the date and time of arrival or departure, flight number, number of guests and a contact phone number. Please check the price when booking or with the front desk.",
+    "reception24Title": "24/7 Front Desk",
+    "reception24Desc": "Our front desk is at your service around the clock — check in, get assistance or make a request at any time of day.",
+    "conciergeTitle": "Concierge Services",
+    "conciergeDesc": "Our concierge team will help with excursion bookings, transport and any request during your stay."
   },
   "DatePicker": {
     "months": [
@@ -462,8 +454,8 @@
         "linkText": "Explore Gastrobar →"
       },
       "spa": {
-        "title": "Fitness & SPA",
-        "description": "Stay in shape or simply relax. Our fitness room is fully equipped for a solid workout, and the indoor pool is a calm place to unwind after a busy day.",
+        "title": "Pool & Sauna",
+        "description": "Relax and recharge in our spacious pool with clean, comfortably warm water, then unwind in the sauna. Open daily from 10:00 to 22:00.",
         "linkText": "Relax & Recharge →"
       },
       "meetings": {
@@ -505,7 +497,7 @@
       "terms": "Terms of Stay",
       "cancellation": "Cancellation Policy"
     },
-    "brandBlurb": "Safir Hotel — premium hospitality in the heart of Fergana. Experience comfort, elegance, and tradition.",
+    "brandBlurb": "Ohu Palace Hotel — premium hospitality in the heart of Fergana. Experience comfort, elegance, and tradition.",
     "rights": "All rights reserved."
   },
   "ReviewsWidget": {
@@ -517,7 +509,7 @@
   },
   "ReviewsPage": {
     "title": "Guest Reviews",
-    "subtitle": "What our guests say about their stay at Safir Hotel",
+    "subtitle": "What our guests say about their stay at Ohu Palace Hotel",
     "failedToLoad": "Failed to load reviews. Please try again later.",
     "retry": "Retry",
     "reviewsInfo": "{count} / {total} reviews",
@@ -538,7 +530,7 @@
     "showTranslation": "Show translation",
     "reviewResponse": "Review response:",
     "writeReviewTitle": "Enjoyed Your Stay?",
-    "writeReviewDesc": "Share your experience and help future guests choose Safir Hotel. Leave a review on your favorite platform.",
+    "writeReviewDesc": "Share your experience and help future guests choose Ohu Palace Hotel. Leave a review on your favorite platform.",
     "writeReviewAction": "Write a review"
   },
   "NotFound": {
@@ -547,29 +539,29 @@
     "returnHome": "Return to Homepage"
   },
   "Meta": {
-    "homeTitle": "Safir Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
+    "homeTitle": "Ohu Palace Hotel Fergana — Luxury Hotel in Fergana, Uzbekistan",
     "homeDesc": "Experience genuine hospitality, premium rooms, and modern comfort in the heart of Fergana. Book direct on the official site and save up to 19% — heated indoor pool, fine dining gastrobar, and a perfect central location.",
-    "aboutTitle": "About Us — Safir Hotel Fergana",
-    "aboutDesc": "Learn more about Safir Hotel Fergana. Our hospitality standards, check-in policies, guest services, and prime location in Fergana city.",
-    "roomsTitle": "Luxury Rooms & Suites — Safir Hotel Fergana",
-    "roomsDesc": "Explore our 63 premium rooms and suites. Individual climate control, orthopedic bedding, high-speed Wi-Fi, and sophisticated design.",
-    "galleryTitle": "Photo Gallery — Safir Hotel Fergana",
-    "galleryDesc": "A visual tour of Safir Hotel Fergana: rooms, heated indoor pool, gastrobar, and modern conference facilities.",
-    "servicesTitle": "Services & Amenities — Safir Hotel Fergana",
-    "servicesDesc": "Discover premium leisure at Safir Hotel Fergana: heated indoor pool, traditional steam spa hammam, and an exclusive residents-only gastrobar.",
-    "gastrobarTitle": "Gastrobar — Safir Hotel Fergana",
-    "gastrobarDesc": "Enjoy exquisite cuisine and a relaxed atmosphere at the exclusive Safir Hotel Fergana Gastrobar.",
-    "spaTitle": "Fitness & SPA — Safir Hotel Fergana",
-    "spaDesc": "Unwind and recharge at the modern fitness centre and traditional hammam spa at Safir Hotel Fergana.",
-    "meetingsTitle": "Meetings & Events — Safir Hotel Fergana",
-    "meetingsDesc": "Book professional conference rooms and event spaces for any occasion at Safir Hotel Fergana.",
-    "bookingTitle": "Book Direct & Save up to 19% — Safir Hotel Fergana",
-    "bookingDesc": "Reserve on the official Safir Hotel Fergana website and save 10% instantly — register to save up to 19%. Best direct-booking rates guaranteed.",
-    "contactsTitle": "Contacts — Safir Hotel Fergana",
-    "contactsDesc": "Safir Hotel Fergana address: Moturudiy ko'chasi 30V/2, Fergana. Phone: +998 94 559 00 77. Check-in from 14:00, check-out by 12:00.",
-    "reviewsTitle": "Guest Reviews & Ratings — Safir Hotel Fergana",
-    "reviewsDesc": "Read verified guest reviews for Safir Hotel Fergana — ratings for service, cleanliness, location, comfort, and value. Share your own experience on Google Maps, Yandex Maps, or Tripadvisor.",
-    "newsTitle": "News & Events — Safir Hotel Fergana",
-    "newsDesc": "Latest news, achievements, and announcements from Safir Hotel Fergana."
+    "aboutTitle": "About Us — Ohu Palace Hotel Fergana",
+    "aboutDesc": "Learn more about Ohu Palace Hotel Fergana. Our hospitality standards, check-in policies, guest services, and prime location in Fergana city.",
+    "roomsTitle": "Luxury Rooms & Suites — Ohu Palace Hotel Fergana",
+    "roomsDesc": "Explore the rooms and suites of Ohu Palace Hotel Fergana — from cosy standard rooms to the elegant Suite. Modern amenities, free Wi-Fi and thoughtful design.",
+    "galleryTitle": "Photo Gallery — Ohu Palace Hotel Fergana",
+    "galleryDesc": "A visual tour of Ohu Palace Hotel Fergana: rooms, heated indoor pool, gastrobar, and modern conference facilities.",
+    "servicesTitle": "Services & Amenities — Ohu Palace Hotel Fergana",
+    "servicesDesc": "Discover the services of Ohu Palace Hotel Fergana: pool and sauna, buffet breakfast, set-menu dinner, airport transfer, free Wi-Fi and secure parking.",
+    "gastrobarTitle": "Gastrobar — Ohu Palace Hotel Fergana",
+    "gastrobarDesc": "Enjoy exquisite cuisine and a relaxed atmosphere at the exclusive Ohu Palace Hotel Fergana Gastrobar.",
+    "spaTitle": "Pool & Sauna — Ohu Palace Hotel Fergana",
+    "spaDesc": "Relax and recharge in the spacious pool and sauna at Ohu Palace Hotel Fergana. Open daily from 10:00 to 22:00.",
+    "meetingsTitle": "Meetings & Events — Ohu Palace Hotel Fergana",
+    "meetingsDesc": "Book professional conference rooms and event spaces for any occasion at Ohu Palace Hotel Fergana.",
+    "bookingTitle": "Book Direct & Save up to 19% — Ohu Palace Hotel Fergana",
+    "bookingDesc": "Reserve on the official Ohu Palace Hotel Fergana website and save 10% instantly — register to save up to 19%. Best direct-booking rates guaranteed.",
+    "contactsTitle": "Contacts — Ohu Palace Hotel Fergana",
+    "contactsDesc": "Ohu Palace Hotel Fergana address: Mustakillik Street, Fergana. Phone: +998 95 816 10 10. Check-in from 14:00, check-out by 12:00.",
+    "reviewsTitle": "Guest Reviews & Ratings — Ohu Palace Hotel Fergana",
+    "reviewsDesc": "Read verified guest reviews for Ohu Palace Hotel Fergana — ratings for service, cleanliness, location, comfort, and value. Share your own experience on Google Maps, Yandex Maps, or Tripadvisor.",
+    "newsTitle": "News & Events — Ohu Palace Hotel Fergana",
+    "newsDesc": "Latest news, achievements, and announcements from Ohu Palace Hotel Fergana."
   }
 }

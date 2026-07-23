@@ -60,7 +60,7 @@ export function About() {
             <div className="w-full aspect-4/5 relative overflow-hidden">
               <ResponsiveImage
                 src="/images/slides/1.webp"
-                alt="Safir Hotel Atmosphere"
+                alt="Ohu Palace Hotel Atmosphere"
                 fill
                 className="object-cover"
                 sizes="480px"

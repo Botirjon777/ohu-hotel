@@ -11,8 +11,8 @@ export default function NotFound() {
             <Link href="/uz" className="flex items-center no-underline group">
               <div className="relative h-[70px] w-[70px] md:h-[100px] md:w-[100px] transition-transform duration-300 group-hover:scale-105">
                 <Image
-                  src="/images/logo/logo-safir.png"
-                  alt="Safir Hotel Logo"
+                  src="/images/logo/logo-ohu.png"
+                  alt="Ohu Palace Hotel Logo"
                   fill
                   className="object-contain brightness-0 invert opacity-90 drop-shadow-2xl"
                   priority

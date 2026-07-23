@@ -20,24 +20,9 @@ import { Link } from "@/i18n/navigation";
 
 const images = [
   {
-    src: "/images/hotel/general/hotel-day.webp",
-    alt: "Safir Hotel Day View",
-    id: "hotel-day",
-  },
-  {
-    src: "/images/hotel/general/hotel-night.webp",
-    alt: "Safir Hotel Night View",
-    id: "hotel-night",
-  },
-  {
-    src: "/images/hotel/general/reception.webp",
-    alt: "Hotel Reception",
-    id: "reception",
-  },
-  {
-    src: "/images/hotel/general/restaurant.webp",
-    alt: "Hotel Restaurant",
-    id: "restaurant",
+    src: "/images/hotel/general/ohu-hotel.webp",
+    alt: "Ohu Palace Hotel",
+    id: "ohu-hotel",
   },
   {
     src: "/images/hotel/general/pool.webp",
@@ -45,14 +30,19 @@ const images = [
     id: "pool",
   },
   {
+    src: "/images/hotel/general/spa.webp",
+    alt: "Hotel Sauna & Spa",
+    id: "spa",
+  },
+  {
     src: "/images/hotel/general/breakfast.webp",
     alt: "Hotel Breakfast Buffet",
     id: "breakfast",
   },
   {
-    src: "/images/hotel/general/billiard.webp",
-    alt: "Hotel Billiard Room",
-    id: "billiard",
+    src: "/images/hotel/general/room.webp",
+    alt: "Hotel Room",
+    id: "room",
   },
 ];
 

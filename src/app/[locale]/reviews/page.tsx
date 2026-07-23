@@ -16,13 +16,13 @@ export async function generateMetadata({
     openGraph: {
       title: t("reviewsTitle"),
       description: t("reviewsDesc"),
-      url: `https://safirhotel.uz/${locale}/reviews`,
+      url: `https://ohuhotel.uz/${locale}/reviews`,
       images: [
         {
-          url: "/images/hotel/general/hotel-day.webp",
+          url: "/images/hotel/general/ohu-hotel.webp",
           width: 1200,
           height: 630,
-          alt: "Safir Hotel Guest Reviews",
+          alt: "Ohu Palace Hotel Guest Reviews",
         },
       ],
     },
@@ -30,7 +30,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("reviewsTitle"),
       description: t("reviewsDesc"),
-      images: ["/images/hotel/general/hotel-day.webp"],
+      images: ["/images/hotel/general/ohu-hotel.webp"],
     },
     alternates: buildAlternates("/reviews", locale),
   };
@@ -39,9 +39,9 @@ export async function generateMetadata({
 const reviewsJsonLd = {
   "@context": "https://schema.org",
   "@type": "Hotel",
-  name: "Safir Hotel Fergana",
-  url: "https://safirhotel.uz/reviews",
-  image: "https://safirhotel.uz/images/hotel/general/hotel-day.webp",
+  name: "Ohu Palace Hotel Fergana",
+  url: "https://ohuhotel.uz/reviews",
+  image: "https://ohuhotel.uz/images/hotel/general/ohu-hotel.webp",
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "4.8",
@@ -49,11 +49,8 @@ const reviewsJsonLd = {
     bestRating: "5",
   },
   // Review profiles where guests can read and write reviews
-  sameAs: [
-    "https://www.google.com/maps/place//data=!4m3!3m2!1s0x38bb8500207fb19b:0xaf46b23a21e55fb5!12e1",
-    "https://yandex.uz/maps/org/safir_hotel/126362646807/",
-    "https://www.tripadvisor.com/Hotel_Review-g788138-d28863252-Safir_Hotel-Fergana_Fergana_Province.html",
-  ],
+  // TODO: add Ohu Palace Hotel's Google/Yandex/Tripadvisor profiles when they exist
+  sameAs: ["https://www.instagram.com/ohu_hotel/"],
 };
 
 export default function ReviewsPage() {

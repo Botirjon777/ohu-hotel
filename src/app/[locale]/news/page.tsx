@@ -16,13 +16,13 @@ export async function generateMetadata({
     openGraph: {
       title: t("newsTitle"),
       description: t("newsDesc"),
-      url: `https://safirhotel.uz/${locale}/news`,
+      url: `https://ohuhotel.uz/${locale}/news`,
       images: [
         {
-          url: "/news/safir-news-3.png",
+          url: "/news/ohu-news-3.png",
           width: 1200,
           height: 630,
-          alt: "Safir Hotel News & Events",
+          alt: "Ohu Palace Hotel News & Events",
         },
       ],
     },
@@ -30,7 +30,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("newsTitle"),
       description: t("newsDesc"),
-      images: ["/news/safir-news-3.png"],
+      images: ["/news/ohu-news-3.png"],
     },
     alternates: buildAlternates("/news", locale),
   };

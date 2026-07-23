@@ -7,9 +7,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://safirhotel.uz" },
-    { "@type": "ListItem", position: 2, name: "Services", item: "https://safirhotel.uz/services" },
-    { "@type": "ListItem", position: 3, name: "Gastrobar", item: "https://safirhotel.uz/services/gastrobar" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://ohuhotel.uz" },
+    { "@type": "ListItem", position: 2, name: "Services", item: "https://ohuhotel.uz/services" },
+    { "@type": "ListItem", position: 3, name: "Gastrobar", item: "https://ohuhotel.uz/services/gastrobar" },
   ],
 };
 
@@ -26,13 +26,13 @@ export async function generateMetadata({
     openGraph: {
       title: t("gastrobarTitle"),
       description: t("gastrobarDesc"),
-      url: `https://safirhotel.uz/${locale}/services/gastrobar`,
+      url: `https://ohuhotel.uz/${locale}/services/gastrobar`,
       images: [
         {
-          url: "/images/hotel/general/restaurant-2.webp",
+          url: "/images/hotel/general/breakfast.webp",
           width: 1200,
           height: 630,
-          alt: "Safir Hotel Gastrobar restaurant dining, Fergana",
+          alt: "Ohu Palace Hotel Gastrobar restaurant dining, Fergana",
         },
       ],
     },
@@ -40,7 +40,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("gastrobarTitle"),
       description: t("gastrobarDesc"),
-      images: ["/images/hotel/general/restaurant-2.webp"],
+      images: ["/images/hotel/general/breakfast.webp"],
     },
     alternates: buildAlternates("/services/gastrobar", locale),
   };

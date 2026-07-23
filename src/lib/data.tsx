@@ -36,103 +36,70 @@ export const newsItems: NewsItem[] = [
   {
     id: "smart-in-room-service",
     date: "2026-01-01",
-    image: "/news/safir-news-3.png",
+    image: "/news/ohu-news-3.png",
   },
   {
     id: "quality-management-cert",
     date: "2025-09-05",
-    image: "/images/hotel/general/reception.webp",
-    pdfUrl: "/news/safir-news-2.pdf",
+    image: "/images/hotel/general/ohu-hotel.webp",
+    pdfUrl: "/news/ohu-news-2.pdf",
   },
   {
     id: "food-safety-cert",
     date: "2025-09-10",
-    image: "/images/hotel/general/restaurant-2.webp",
-    pdfUrl: "/news/safir-news-1.pdf",
+    image: "/images/hotel/general/breakfast.webp",
+    pdfUrl: "/news/ohu-news-1.pdf",
   },
 ];
 
 export const stats = [
-  { num: "63", key: "rooms" },
+  { num: "87", key: "rooms" },
   { num: "4", key: "dining" },
   { num: "★★★", key: "stars" },
   { num: "∞", key: "views" },
 ];
 
+// Room type IDs come from the Hope API for hotel 507099.
+// NOTE: 5037970/5037971 mapping (deluxe-triple / lux) is inferred from booking-rules
+// ordering — verify against the Exely extranet.
+// TODO: replace the shared room.webp placeholder with real photos of each room type.
 export const roomCategories = [
   {
-    id: "deluxe-king",
-    label: "Deluxe King Room",
-    hopenId: 5051545,
-    mainImage: "/images/hotel/rooms/deluxe/king/1.webp",
-    images: [
-      "/images/hotel/rooms/deluxe/king/1.webp",
-      "/images/hotel/rooms/deluxe/king/2.webp",
-      "/images/hotel/rooms/deluxe/king/3.webp",
-    ],
-  },
-  {
-    id: "superior-king",
-    label: "Superior King Room",
-    hopenId: 5036377,
-    mainImage: "/images/hotel/rooms/lux/king/1.webp",
-    images: [
-      "/images/hotel/rooms/lux/king/1.webp",
-      "/images/hotel/rooms/lux/king/2.webp",
-      "/images/hotel/rooms/lux/king/3.webp",
-    ],
-  },
-  {
-    id: "superior-twin",
-    label: "Superior Twin Room",
-    hopenId: 5036376,
-    bestseller: true,
-    mainImage: "/images/hotel/rooms/lux/2-room/2.webp",
-    images: [
-      "/images/hotel/rooms/lux/2-room/2.webp",
-      "/images/hotel/rooms/lux/2-room/3.webp",
-    ],
-  },
-  {
-    id: "deluxe-twin",
-    label: "Deluxe Twin Room",
-    hopenId: 5036375,
-    mainImage: "/images/hotel/rooms/lux/2-room/1.webp",
-    images: [
-      "/images/hotel/rooms/lux/2-room/1.webp",
-      "/images/hotel/rooms/lux/2-room/4.webp",
-    ],
-  },
-  {
-    id: "superior-family",
-    label: "Superior Family Room",
-    hopenId: 5049207,
-    mainImage: "/images/hotel/rooms/lux/family/1.webp",
-    images: [
-      "/images/hotel/rooms/lux/family/1.webp",
-      "/images/hotel/rooms/lux/family/2.webp",
-    ],
-  },
-  {
-    id: "standart",
+    id: "standard-single",
     label: "Standard Single Room",
-    hopenId: 5047553,
-    mainImage: "/images/hotel/rooms/standart/1-room/1.webp",
-    images: [
-      "/images/hotel/rooms/standart/1-room/1.webp",
-      "/images/hotel/rooms/standart/1-room/2.webp",
-    ],
+    hopenId: 5037967,
+    mainImage: "/images/hotel/general/room.webp",
+    images: ["/images/hotel/general/room.webp"],
   },
-  // {
-  //   id: "apartment",
-  //   label: "Apartment",
-  //   hopenId: 5039999,
-  //   mainImage: "/images/hotel/rooms/lux/king/4.webp",
-  //   images: [
-  //     "/images/hotel/rooms/lux/king/4.webp",
-  //     "/images/hotel/rooms/lux/king/5.webp",
-  //   ],
-  // },
+  {
+    id: "standard-twin",
+    label: "Standard Twin Room",
+    hopenId: 5037968,
+    bestseller: true,
+    mainImage: "/images/hotel/general/room.webp",
+    images: ["/images/hotel/general/room.webp"],
+  },
+  {
+    id: "standard-triple",
+    label: "Standard Triple Room",
+    hopenId: 5037969,
+    mainImage: "/images/hotel/general/room.webp",
+    images: ["/images/hotel/general/room.webp"],
+  },
+  {
+    id: "deluxe-triple",
+    label: "Deluxe Triple Room",
+    hopenId: 5037970,
+    mainImage: "/images/hotel/general/room.webp",
+    images: ["/images/hotel/general/room.webp"],
+  },
+  {
+    id: "lux",
+    label: "Suite",
+    hopenId: 5037971,
+    mainImage: "/images/hotel/general/room.webp",
+    images: ["/images/hotel/general/room.webp"],
+  },
   {
     id: "conference",
     label: "Conference Hall",
@@ -146,16 +113,11 @@ export const roomCategories = [
 ];
 
 export const generalGallery = [
-  "/images/hotel/general/hotel-day.webp",
-  "/images/hotel/general/hotel-night.webp",
-  "/images/hotel/general/reception.webp",
-  "/images/hotel/general/reception-2.webp",
-  "/images/hotel/general/reception-3.webp",
-  "/images/hotel/general/restaurant.webp",
-  "/images/hotel/general/restaurant-2.webp",
+  "/images/hotel/general/ohu-hotel.webp",
   "/images/hotel/general/pool.webp",
+  "/images/hotel/general/spa.webp",
   "/images/hotel/general/breakfast.webp",
-  "/images/hotel/general/billiard.webp",
+  "/images/hotel/general/room.webp",
 ];
 
 export const servicesItems = [
