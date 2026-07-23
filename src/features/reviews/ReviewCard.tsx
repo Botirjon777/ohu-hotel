@@ -54,8 +54,9 @@ export function ReviewCard({ review, locale }: ReviewCardProps) {
   const [showTranslation, setShowTranslation] = useState(false);
   const t = useTranslations("ReviewsPage");
 
-  const rating = review.reviewRates[0];
-  const stars = Math.round((rating.rate / rating.maxRate) * 5);
+  // Reviews may come without rate data — fall back to zeros instead of crashing
+  const rating = review.reviewRates?.[0] ?? { rate: 0, maxRate: 10, textRate: "" };
+  const stars = rating.maxRate > 0 ? Math.round((rating.rate / rating.maxRate) * 5) : 0;
 
   const dateObj = new Date(review.date);
   const formattedDate = isNaN(dateObj.getTime())

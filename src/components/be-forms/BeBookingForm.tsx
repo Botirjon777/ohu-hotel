@@ -3,6 +3,7 @@ import React from "react";
 import {useEffect} from "react";
 import "./be-style.css";
 import {useLocale} from "next-intl";
+import { BOOKING_ENABLED } from "@/lib/config";
 
 export default function BeBookingForm() {
   const locale = useLocale();
@@ -29,6 +30,7 @@ export default function BeBookingForm() {
   };
 
   useEffect(() => {
+    if (!BOOKING_ENABLED) return;
     bookingForm(window);
 
     const observer = new MutationObserver((mutations) => {
@@ -54,6 +56,8 @@ export default function BeBookingForm() {
 
     return () => observer.disconnect();
   }, [locale]);
+
+  if (!BOOKING_ENABLED) return null;
 
   return (
       <div id="be-booking-form" />

@@ -40,9 +40,9 @@ export default function ReviewsView() {
       if (sortBy === "date-asc")
         return new Date(a.date).getTime() - new Date(b.date).getTime();
       if (sortBy === "rate-desc")
-        return b.reviewRates[0].rate - a.reviewRates[0].rate;
+        return (b.reviewRates?.[0]?.rate ?? 0) - (a.reviewRates?.[0]?.rate ?? 0);
       if (sortBy === "rate-asc")
-        return a.reviewRates[0].rate - b.reviewRates[0].rate;
+        return (a.reviewRates?.[0]?.rate ?? 0) - (b.reviewRates?.[0]?.rate ?? 0);
       return 0;
     });
   };
@@ -358,7 +358,10 @@ function WriteReviewCTA() {
 function SummaryCard({ summary }: { summary: RateSummary }) {
   const [showAll, setShowAll] = useState(false);
   const t = useTranslations("ReviewsPage");
-  const categories = summary.providerRates;
+  const categories = summary.providerRates ?? [];
+
+  // The reputation API returns no rate data while the hotel has no reviews yet
+  if (!summary.rate) return null;
   const visibleCategories = categories.slice(0, 4);
   const extraCategories = categories.slice(4);
 

@@ -11,6 +11,14 @@ import { useLocale } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import BeBookingForm from "@/components/be-forms/BeBookingForm";
+import { BOOKING_ENABLED } from "@/lib/config";
+
+// Shown while online booking is disabled (no Ohu booking-engine code yet)
+const BOOKING_DISABLED_MSG: Record<string, string> = {
+  en: "Online booking is temporarily unavailable. Please call us to reserve your stay.",
+  ru: "Онлайн-бронирование временно недоступно. Пожалуйста, позвоните нам, чтобы забронировать номер.",
+  uz: "Onlayn bron qilish vaqtincha mavjud emas. Xona band qilish uchun bizga qo'ng'iroq qiling.",
+};
 
 export default function BookingView() {
   const t = useTranslations("Booking");
@@ -77,7 +85,21 @@ export default function BookingView() {
             {/*  </div>*/}
             {/*)}*/}
             <h2 className="font-cormorant text-2xl md:text-4xl text-text-dark text-center mt-5 mb-5">{t("bookYourStay")}</h2>
-            <BeBookingForm />
+            {BOOKING_ENABLED ? (
+              <BeBookingForm />
+            ) : (
+              <div className="flex-1 flex flex-col items-center justify-center gap-4 px-5 pb-16 text-center">
+                <p className="font-jost text-text-mid max-w-md">
+                  {BOOKING_DISABLED_MSG[locale] ?? BOOKING_DISABLED_MSG.ru}
+                </p>
+                <a
+                  href="tel:+998958161010"
+                  className="font-jost text-gold text-lg tracking-[1px] border border-gold/40 px-6 py-3 hover:bg-gold hover:text-white transition-colors"
+                >
+                  +998 95 816 10 10
+                </a>
+              </div>
+            )}
           </div>
         </div>
       </section>

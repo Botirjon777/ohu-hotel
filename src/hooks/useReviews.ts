@@ -79,7 +79,7 @@ export function useRateSummary(language: string = 'ru') {
 
   useEffect(() => {
     let isMounted = true;
-    const cacheKey = `rate_summary_${language}`;
+    const cacheKey = `rate_summary_${PROPERTY_ID}_${language}`;
 
     const fetchRate = async () => {
       // Check cache first
@@ -123,7 +123,7 @@ export function useDetailedReviews(language: string = 'ru', limit: number = 10) 
 
   useEffect(() => {
     let isMounted = true;
-    const cacheKey = `detailed_reviews_${language}_${limit}`;
+    const cacheKey = `detailed_reviews_${PROPERTY_ID}_${language}_${limit}`;
 
     const fetchReviews = async () => {
       // Check cache first

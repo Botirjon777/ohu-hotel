@@ -7,6 +7,7 @@ import { GuestPicker } from "./form/GuestPicker";
 import { CustomDatePicker } from "./form/CustomDatePicker";
 import { useBookingStore } from "@/store/useBookingStore";
 import { useRouter } from "next/navigation";
+import { BOOKING_ENABLED } from "@/lib/config";
 
 export function StickyBookingBar() {
   const [show, setShow] = useState(false);
@@ -33,6 +34,8 @@ export function StickyBookingBar() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, [activePopup, isSidebarOpen]);
+
+  if (!BOOKING_ENABLED) return null;
 
   return (
     <div

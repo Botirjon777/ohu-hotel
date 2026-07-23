@@ -3,6 +3,7 @@ import React from "react";
 import {useEffect} from "react";
 import "./be-style.css";
 import {useLocale} from "next-intl";
+import { BOOKING_ENABLED } from "@/lib/config";
 
 export default function BeSearchForm({ extraClass }: { extraClass?: string }) {
   const locale = useLocale();
@@ -29,6 +30,7 @@ export default function BeSearchForm({ extraClass }: { extraClass?: string }) {
   };
 
   useEffect(() => {
+    if (!BOOKING_ENABLED) return;
     searchForm(window);
 
     const observer = new MutationObserver((mutations) => {
@@ -56,6 +58,7 @@ export default function BeSearchForm({ extraClass }: { extraClass?: string }) {
   }, [locale]);
 
   useEffect(() => {
+    if (!BOOKING_ENABLED) return;
     const blockSearch = document.querySelector('#block-search') as HTMLElement | null;
     if (!blockSearch) return;
     // Placeholder keeps the layout height when the form goes fixed,
@@ -90,6 +93,8 @@ export default function BeSearchForm({ extraClass }: { extraClass?: string }) {
       window.removeEventListener('resize', scrollFix);
     };
   }, []);
+
+  if (!BOOKING_ENABLED) return null;
 
   return (
       <div id="block-search" className={`block-search ${extraClass || ""}`}>

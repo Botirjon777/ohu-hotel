@@ -9,8 +9,8 @@ export function ReviewsWidget() {
   const t = useTranslations("ReviewsWidget");
   const { data, isLoading, error } = useRateSummary(locale);
 
-  if (isLoading || error || !data) {
-    return null; // Silent fail if loading or error to not block UI
+  if (isLoading || error || !data || !data.rate) {
+    return null; // Silent fail if loading, error, or no rating data yet to not block UI
   }
 
   return (

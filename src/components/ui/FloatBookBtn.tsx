@@ -2,10 +2,13 @@
 
 import { useTranslations } from "next-intl";
 import { usePopup } from "@/lib/PopupContext";
+import { BOOKING_ENABLED } from "@/lib/config";
 
 export function FloatBookBtn() {
   const t = useTranslations("Navbar");
   const { openPopup } = usePopup();
+
+  if (!BOOKING_ENABLED) return null;
 
   return (
     <button
